@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSM Server
+vendor: Synology Inc
+slug: synology-inc-dsm-server
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    source: http://forum.synology.com/wiki/index.php/Quick_Install_Guide:_Installing_the_Synology_Server
+sources:
+  - https://cirt.net/passwords/?vendor=Synology%20Inc

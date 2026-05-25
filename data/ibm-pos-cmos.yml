@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: POS CMOS
+vendor: IBM
+slug: ibm-pos-cmos
+credentials:
+  - username: ESSEX
+    password: N/A
+    service: console
+  - username: IPC
+    password: N/A
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

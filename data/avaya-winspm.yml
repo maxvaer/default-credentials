@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Winspm
+vendor: Avaya
+slug: avaya-winspm
+credentials:
+  - username: ""
+    password: Craftr4
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

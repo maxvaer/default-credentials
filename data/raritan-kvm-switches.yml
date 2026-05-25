@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: KVM Switches
+vendor: Raritan
+slug: raritan-kvm-switches
+credentials:
+  - username: admin
+    password: raritan
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Raritan

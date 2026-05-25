@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Bluetooth Headsets
+vendor: Motorola
+slug: motorola-bluetooth-headsets
+credentials:
+  - username: ""
+    password: "0000"
+    source: http://rarara77.googlepages.com/
+sources:
+  - https://cirt.net/passwords/?vendor=Motorola

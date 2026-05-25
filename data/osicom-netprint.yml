@@ -1,0 +1,229 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NETPrint
+vendor: Osicom
+slug: osicom-netprint
+credentials:
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000 T/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000 T/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/B
+    role: Administrator
+    service: telnet
+  - username: Manager
+    password: Manager
+    versions:
+      - 1000E/D
+    role: Administrator
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    versions:
+      - 1000E/D
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    versions:
+      - 1000E/D
+    role: User
+    service: telnet
+  - username: guest
+    password: guest
+    versions:
+      - 1000E/D
+    role: User
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/D
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/NDS
+    role: Administrator
+    service: telnet
+  - username: Manager
+    password: Manager
+    versions:
+      - 1000E/NDS
+    role: Administrator
+    service: telnet
+  - username: guest
+    password: guest
+    versions:
+      - 1000E/NDS
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    versions:
+      - 1000E/NDS
+    role: User
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    versions:
+      - 1000E/NDS
+    role: User
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1500 E/B
+    role: Administrator
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    versions:
+      - 1500 E/B
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    versions:
+      - 1500 E/B
+    role: User
+    service: telnet
+  - username: Manager
+    password: Manager
+    versions:
+      - 1500 E/B
+    role: Administrator
+    service: telnet
+  - username: guest
+    password: guest
+    versions:
+      - 1500 E/B
+    role: User
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1500E/N
+    role: Administrator
+    service: telnet
+  - username: Manager
+    password: Manager
+    versions:
+      - 1500E/N
+    role: Administrator
+    service: telnet
+  - username: guest
+    password: guest
+    versions:
+      - 1500E/N
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    versions:
+      - 1500E/N
+    role: User
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    versions:
+      - 1500E/N
+    role: User
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1500T/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 2000 T/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 2000 T/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 2000E/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 2000E/N
+    role: Administrator
+    service: telnet
+  - username: Manager
+    password: Manager
+    versions:
+      - 2000E/N
+    role: Administrator
+    service: telnet
+  - username: guest
+    password: guest
+    versions:
+      - 2000E/N
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    versions:
+      - 2000E/N
+    role: User
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    versions:
+      - 2000E/N
+    role: User
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 500 E/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 500 E/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 500 T/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 500 T/N
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Osicom

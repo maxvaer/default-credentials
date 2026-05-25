@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NRG DSm645
+vendor: Ricoh
+slug: ricoh-nrg-dsm645
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Ricoh

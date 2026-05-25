@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OfficeConnect Wireless AP
+vendor: 3COM
+slug: 3com-officeconnect-wireless-ap
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

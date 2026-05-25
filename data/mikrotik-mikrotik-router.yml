@@ -1,0 +1,10 @@
+product: Mikrotik Router
+vendor: Mikrotik
+slug: mikrotik-mikrotik-router
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/mikrotik/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/mikrotik/ftp_default_creds.py

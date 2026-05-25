@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MasterSwitch
+vendor: APC
+slug: apc-masterswitch
+credentials:
+  - username: apc
+    password: apc
+    versions:
+      - AP9210
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=APC

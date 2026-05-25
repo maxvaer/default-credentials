@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SuperStack II
+vendor: Bay Networks
+slug: bay-networks-superstack-ii
+credentials:
+  - username: security
+    password: security
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Bay%20Networks

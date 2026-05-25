@@ -1,0 +1,29 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Jasper Reports Server
+vendor: Jaspersoft Corporation
+slug: jaspersoft-corporation-jasper-reports-server
+credentials:
+  - username: superuser
+    password: superuser
+    role: Administrator
+    service: http
+    source: http://community.jaspersoft.com/documentation/jasperreports-server-install-guide-community-edition
+  - username: jasperadmin
+    password: jasperadmin
+    role: Administrator
+    service: http
+    source: http://community.jaspersoft.com/documentation/jasperreports-server-install-guide-community-edition
+  - username: joeuser
+    password: joeuser
+    role: User
+    service: http
+    notes: Sample data user
+    source: http://community.jaspersoft.com/documentation/jasperreports-server-install-guide-community-edition
+  - username: demo
+    password: demo
+    role: User
+    service: http
+    notes: Sample data user
+    source: http://community.jaspersoft.com/documentation/jasperreports-server-install-guide-community-edition
+sources:
+  - https://cirt.net/passwords/?vendor=Jaspersoft%20Corporation

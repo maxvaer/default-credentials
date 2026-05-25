@@ -1,0 +1,22 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RSX
+vendor: Digital Equipment
+slug: digital-equipment-rsx
+credentials:
+  - username: SYSTEM
+    password: SYSTEM
+    role: Administrator
+  - username: USER
+    password: USER
+    role: User
+  - username: SYSTEM
+    password: MANAGER
+    role: Administrator
+  - username: BATCH
+    password: BATCH
+    role: User
+  - username: ""
+    password: "1"
+    role: "1"
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

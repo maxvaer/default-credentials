@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Toshiba
+slug: toshiba-pc-bios
+credentials:
+  - username: N/A
+    password: 24Banc81
+    role: Administrator
+    service: console
+  - username: N/A
+    password: Toshiba
+    role: Administrator
+    service: console
+  - username: N/A
+    password: toshy99
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Toshiba

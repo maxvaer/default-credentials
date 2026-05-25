@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SQL Database Server
+vendor: PrimeBase
+slug: primebase-sql-database-server
+credentials:
+  - username: Administrator
+    password: ""
+    versions:
+      - "4.2"
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=PrimeBase

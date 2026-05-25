@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 3CRWE52196
+vendor: 3COM
+slug: 3com-3crwe52196
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

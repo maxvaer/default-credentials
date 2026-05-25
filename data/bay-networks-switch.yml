@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Switch
+vendor: Bay Networks
+slug: bay-networks-switch
+credentials:
+  - username: N/A
+    password: NetICs
+    versions:
+      - 350T
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Bay%20Networks

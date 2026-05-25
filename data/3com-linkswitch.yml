@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LinkSwitch
+vendor: 3COM
+slug: 3com-linkswitch
+credentials:
+  - username: tech
+    password: tech
+    versions:
+      - 2000/2700
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

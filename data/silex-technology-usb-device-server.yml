@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: USB Device Server
+vendor: Silex Technology
+slug: silex-technology-usb-device-server
+credentials:
+  - username: root
+    password: (non)
+    role: Administrator
+    source: http://www.silexeurope.com/en/home/support/faq/usb-device-server.html#faq25
+sources:
+  - https://cirt.net/passwords/?vendor=Silex%20Technology

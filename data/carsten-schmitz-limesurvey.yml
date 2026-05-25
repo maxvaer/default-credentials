@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LimeSurvey
+vendor: Carsten Schmitz
+slug: carsten-schmitz-limesurvey
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - "1.91"
+    role: Administrator
+    source: http://docs.limesurvey.org/Installation&structure=English+Instructions+for+LimeSurvey#Connect_to_the_administration_script_for_the_first_time
+sources:
+  - https://cirt.net/passwords/?vendor=Carsten%20Schmitz

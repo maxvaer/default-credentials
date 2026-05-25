@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HiPerARC
+vendor: 3COM
+slug: 3com-hiperarc
+credentials:
+  - username: adm
+    password: ""
+    versions:
+      - v4.1.x
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AIR-AP1231G-A-K9
+vendor: Cisco
+slug: cisco-air-ap1231g-a-k9
+credentials:
+  - username: Cisco
+    password: Cisco
+    role: Administrator
+    notes: Default SSID is tsunami. User/pass are case sensitive.
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

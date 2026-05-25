@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PowerVault
+vendor: Dell
+slug: dell-powervault
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - 136T
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

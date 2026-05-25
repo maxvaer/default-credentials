@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Image Server 2000
+vendor: 360 Systems
+slug: 360-systems-image-server-2000
+credentials:
+  - username: factory
+    password: factory
+sources:
+  - https://cirt.net/passwords/?vendor=360%20Systems

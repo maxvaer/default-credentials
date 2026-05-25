@@ -1,0 +1,15 @@
+product: ZD420 / ZD620 Desktop Printers
+vendor: Zebra Technologies
+slug: zebra-zd420-zd620
+aliases: [zd420, zd620]
+category: iot
+credentials:
+  - username: admin
+    password: "1234"
+    service: http
+    role: print server admin
+    notes: Factory default for the printer's built-in print server web admin, required for some features and WiFi configuration.
+    source: https://docs.zebra.com/us/en/printers/desktop/bm-zd620-and-zd420-desktop-printers-user-guide-ditamap/c-zd620-420-setup/t-zd620-zd420-ug-connecting-your-printer-to-a-computer/r-zd620-420-ethernet-lan-rj-45/r-zd200t-ug-print-server-user-id-and-password-defaults.html
+    verified: true
+sources:
+  - https://docs.zebra.com/us/en/printers/desktop/bm-zd620-and-zd420-desktop-printers-user-guide-ditamap/

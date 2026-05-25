@@ -1,0 +1,29 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Windows NT
+vendor: Microsoft
+slug: microsoft-windows-nt
+credentials:
+  - username: (NULL)
+    password: ""
+    role: User
+  - username: Administrator
+    password: Administrator
+    role: Administrator
+  - username: Administrator
+    password: ""
+    role: Administrator
+  - username: Guest
+    password: Guest
+    role: User
+  - username: Guest
+    password: ""
+    role: User
+  - username: IS_$hostname
+    password: IS_$hostname
+    role: User
+    notes: hostname = your server name
+  - username: User
+    password: User
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Microsoft

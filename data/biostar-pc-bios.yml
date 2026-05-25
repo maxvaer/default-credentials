@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Biostar
+slug: biostar-pc-bios
+credentials:
+  - username: N/A
+    password: Biostar
+    role: Administrator
+    service: console
+  - username: N/A
+    password: Q54arwms
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Biostar

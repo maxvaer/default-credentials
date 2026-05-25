@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 802.11b Wireless Cable/DSL router
+vendor: Netgear
+slug: netgear-80211b-wireless-cabledsl-router
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - MR814
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

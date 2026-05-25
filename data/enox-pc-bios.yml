@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Enox
+slug: enox-pc-bios
+credentials:
+  - username: N/A
+    password: xo11nE
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Enox

@@ -1,0 +1,42 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SuperStack II Switch
+vendor: 3COM
+slug: 3com-superstack-ii-switch
+credentials:
+  - username: monitor
+    password: monitor
+    versions:
+      - 1100/3300
+    role: Monitor
+    service: telnet
+  - username: manager
+    password: manager
+    versions:
+      - 1100/3300
+    role: Manager
+    service: telnet
+  - username: admin
+    password: ""
+    versions:
+      - 1100/3300
+    role: Administrator
+    service: telnet
+  - username: security
+    password: security
+    versions:
+      - 1100/3300
+    role: Administrator
+    service: telnet
+  - username: debug
+    password: synnet
+    versions:
+      - "2200"
+    service: telnet
+  - username: tech
+    password: tech
+    versions:
+      - "2700"
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

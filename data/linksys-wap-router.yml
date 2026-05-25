@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WAP Router
+vendor: Linksys
+slug: linksys-wap-router
+credentials:
+  - username: (blank)
+    password: admin
+    versions:
+      - 4 Port, 2.4GHz
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Linksys

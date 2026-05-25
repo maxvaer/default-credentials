@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ProLog
+vendor: Dictaphone
+slug: dictaphone-prolog
+credentials:
+  - username: NETOP
+    password: ""
+  - username: NETWORK
+    password: NETWORK
+  - username: PBX
+    password: PBX
+sources:
+  - https://cirt.net/passwords/?vendor=Dictaphone

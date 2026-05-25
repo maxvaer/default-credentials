@@ -1,0 +1,10 @@
+product: D-Link Router
+vendor: Dlink
+slug: dlink-d-link-router
+credentials:
+  - username: admin
+    password: admin,1234
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/dlink/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/dlink/ftp_default_creds.py

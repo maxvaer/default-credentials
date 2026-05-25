@@ -1,0 +1,10 @@
+product: Billion Router
+vendor: Billion
+slug: billion-billion-router
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/billion/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/billion/ftp_default_creds.py

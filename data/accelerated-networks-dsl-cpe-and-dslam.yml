@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSL CPE and DSLAM
+vendor: Accelerated Networks
+slug: accelerated-networks-dsl-cpe-and-dslam
+credentials:
+  - username: sysadm
+    password: anicust
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Accelerated%20Networks

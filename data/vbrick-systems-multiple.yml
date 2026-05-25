@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Multiple
+vendor: VBrick Systems
+slug: vbrick-systems-multiple
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=VBrick%20Systems

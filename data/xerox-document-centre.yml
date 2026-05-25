@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Document Centre
+vendor: Xerox
+slug: xerox-document-centre
+credentials:
+  - username: NSA
+    password: nsa
+    role: Guest
+    service: ftp
+    source: http://download.support.xerox.com/pub/docs/FlowPort2/userdocs/any-os/en/fp_dc_setup_guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Xerox

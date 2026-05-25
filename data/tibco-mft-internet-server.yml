@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MFT Internet Server
+vendor: TIBCO
+slug: tibco-mft-internet-server
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    notes: /admin
+    source: https://docs.tibco.com/pub/managed-file-transfer-internet-server/7.2.0-may-2012/MFT%20IS%20v7.2.0%20Installation%20Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=TIBCO

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "8014"
+vendor: Comcast SMC
+slug: comcast-smc-8014
+credentials:
+  - username: cusadmin
+    password: highspeed
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Comcast%20SMC

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NCR UNIX
+vendor: NCR
+slug: ncr-ncr-unix
+credentials:
+  - username: ncrm
+    password: ncrm
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=NCR

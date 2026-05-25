@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: test
+vendor: test
+slug: test-test
+credentials:
+  - username: test
+    password: test
+sources:
+  - https://cirt.net/passwords/?vendor=test

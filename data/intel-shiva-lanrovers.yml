@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Shiva Lanrovers
+vendor: Intel
+slug: intel-shiva-lanrovers
+credentials:
+  - username: root
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Intel

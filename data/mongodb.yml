@@ -1,0 +1,13 @@
+product: MongoDB
+vendor: MongoDB Inc.
+slug: mongodb
+aliases: [mongo]
+category: database
+credentials:
+  - username: ""
+    password: ""
+    notes: MongoDB ships with no authentication enabled by default. Unauthenticated access on port 27017 is the "default credential".
+    service: mongodb
+    port: 27017
+sources:
+  - https://www.mongodb.com/docs/manual/tutorial/enable-authentication/

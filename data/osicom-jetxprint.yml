@@ -1,0 +1,31 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: JETXPrint
+vendor: Osicom
+slug: osicom-jetxprint
+credentials:
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/B
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000E/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 1000T/N
+    role: Administrator
+    service: telnet
+  - username: sysadm
+    password: sysadm
+    versions:
+      - 500 E/B
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Osicom

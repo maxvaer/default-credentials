@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Interspect 610
+vendor: Check Point
+slug: check-point-interspect-610
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Check%20Point

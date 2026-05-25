@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Soundstation IP
+vendor: Polycom
+slug: polycom-soundstation-ip
+credentials:
+  - username: administrator
+    password: "* * #"
+    versions:
+      - "3000"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Polycom

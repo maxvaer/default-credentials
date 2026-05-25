@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: SuperMicro
+slug: supermicro-pc-bios
+credentials:
+  - username: N/A
+    password: ksdjfg934t
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=SuperMicro

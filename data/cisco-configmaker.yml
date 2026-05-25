@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ConfigMaker
+vendor: Cisco
+slug: cisco-configmaker
+credentials:
+  - username: cmaker
+    password: cmaker
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

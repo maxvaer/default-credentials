@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Video Communication Server
+vendor: Tandberg
+slug: tandberg-video-communication-server
+credentials:
+  - username: root
+    password: TANDBERG
+    versions:
+      - "5.0"
+    role: administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Tandberg

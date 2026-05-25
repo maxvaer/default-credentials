@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Endeleo UDM-0808-SIG
+vendor: AMX
+slug: amx-endeleo-udm-0808-sig
+credentials:
+  - username: administrator
+    password: password
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

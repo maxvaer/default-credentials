@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FibeAir
+vendor: Ceragon Networks
+slug: ceragon-networks-fibeair
+credentials:
+  - username: root
+    password: tooridu
+    versions:
+      - IP-10C
+    notes: https://twitter.com/hdmoore/status/557653328533135360
+    source: http://www.kb.cert.org/vuls/id/936356
+sources:
+  - https://cirt.net/passwords/?vendor=Ceragon%20Networks

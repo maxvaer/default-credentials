@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Request Tracker
+vendor: Best Practical Solutions
+slug: best-practical-solutions-request-tracker
+credentials:
+  - username: root
+    password: password
+    role: Administrator
+    notes: RT
+    source: http://requesttracker.wikia.com/wiki/RecoverRootPassword
+sources:
+  - https://cirt.net/passwords/?vendor=Best%20Practical%20Solutions

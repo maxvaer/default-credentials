@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NXA-WAP1000
+vendor: AMX
+slug: amx-nxa-wap1000
+credentials:
+  - username: admin
+    password: "1988"
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WLAN 11b Broadband Router
+vendor: X-Micro
+slug: x-micro-wlan-11b-broadband-router
+credentials:
+  - username: super
+    password: super
+    role: Administrator
+    service: http
+  - username: "1502"
+    password: "1502"
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=X-Micro

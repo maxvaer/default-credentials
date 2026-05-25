@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ADSL Router
+vendor: Linksys
+slug: linksys-adsl-router
+credentials:
+  - username: ""
+    password: epicrouter
+    versions:
+      - 2700v
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Linksys

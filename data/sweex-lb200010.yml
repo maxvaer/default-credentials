@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LB200010
+vendor: Sweex
+slug: sweex-lb200010
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    notes: "Default IP: 192.168.2.1"
+sources:
+  - https://cirt.net/passwords/?vendor=Sweex

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Storage Manager
+vendor: Hitachi Systems
+slug: hitachi-systems-storage-manager
+credentials:
+  - username: root
+    password: storage
+    role: Administrator
+    service: ssh
+    source: https://community.hitachivantara.com/thread/1829
+sources:
+  - https://cirt.net/passwords/?vendor=Hitachi%20Systems

@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PRTG Network Monitor
+vendor: PRTG
+slug: prtg-prtg-network-monitor
+credentials:
+  - username: prtgadmin
+    password: prtgadmin
+sources:
+  - https://cirt.net/passwords/?vendor=PRTG

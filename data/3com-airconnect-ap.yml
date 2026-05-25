@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AirConnect AP
+vendor: 3COM
+slug: 3com-airconnect-ap
+credentials:
+  - username: ""
+    password: comcomcom
+    service: snmp
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

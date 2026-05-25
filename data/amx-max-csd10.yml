@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MAX-CSD10
+vendor: AMX
+slug: amx-max-csd10
+credentials:
+  - username: administrator
+    password: password
+    role: Administrator
+    service: http
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

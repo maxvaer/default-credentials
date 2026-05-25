@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AppSwitch
+vendor: TopLayer
+slug: toplayer-appswitch
+credentials:
+  - username: siteadmin
+    password: toplayer
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=TopLayer

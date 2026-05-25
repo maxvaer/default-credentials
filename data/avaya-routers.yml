@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: routers
+vendor: Avaya
+slug: avaya-routers
+credentials:
+  - username: root
+    password: root
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

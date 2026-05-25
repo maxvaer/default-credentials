@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSL
+vendor: Flowpoint
+slug: flowpoint-dsl
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - "2000"
+    role: Administrator
+    service: telnet
+  - username: N/A
+    password: password
+    role: Administrator
+    service: telnet
+    notes: Installed by Covad
+sources:
+  - https://cirt.net/passwords/?vendor=Flowpoint

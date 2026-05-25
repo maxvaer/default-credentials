@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Classroom Assistant
+vendor: Research Machines
+slug: research-machines-classroom-assistant
+credentials:
+  - username: manager
+    password: changeme
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Research%20Machines

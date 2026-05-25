@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Iolan
+vendor: Chase Research
+slug: chase-research-iolan
+credentials:
+  - username: (blank)
+    password: iolan
+sources:
+  - https://cirt.net/passwords/?vendor=Chase%20Research

@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: XF
+vendor: Divar
+slug: divar-xf
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+    source: http://www.google.com/url?sa=t&source=web&cd=3&ved=0CBsQFjAC&url=http%3A%2F%2Fresource.boschsecurity.com%2Fdocuments%2FEX85MegapixelIP_TechnicalServiceNote_enUS_T6355740427.doc&ei=h55lTLeXCcT_lgfgkqyTDg&usg=AFQjCNGPOLSf4n0L9PAyJ8Jv7FFN0IDIVw
+  - username: viewer
+    password: ""
+    role: Administrator
+    service: http
+    source: http://www.google.com/url?sa=t&source=web&cd=3&ved=0CBsQFjAC&url=http%3A%2F%2Fresource.boschsecurity.com%2Fdocuments%2FEX85MegapixelIP_TechnicalServiceNote_enUS_T6355740427.doc&ei=h55lTLeXCcT_lgfgkqyTDg&usg=AFQjCNGPOLSf4n0L9PAyJ8Jv7FFN0IDIVw
+sources:
+  - https://cirt.net/passwords/?vendor=Divar

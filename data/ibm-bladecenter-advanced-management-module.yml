@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Bladecenter Advanced Management Module
+vendor: IBM
+slug: ibm-bladecenter-advanced-management-module
+credentials:
+  - username: USERID
+    password: PASSW0RD
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

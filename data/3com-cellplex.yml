@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CellPlex
+vendor: 3COM
+slug: 3com-cellplex
+credentials:
+  - username: tech
+    password: tech
+    versions:
+      - "7000"
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AOS/VS
+vendor: Data General
+slug: data-general-aosvs
+credentials:
+  - username: operator
+    password: operator
+    role: Administrator
+  - username: op
+    password: op
+    role: Administrator
+  - username: op
+    password: operator
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Data%20General

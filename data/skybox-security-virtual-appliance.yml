@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Virtual Appliance
+vendor: Skybox Security
+slug: skybox-security-virtual-appliance
+credentials:
+  - username: root
+    password: skyboxview
+    versions:
+      - 8.0.300
+    role: Administrator
+    notes: HTTP port 444
+    source: http://downloads.skyboxsecurity.com/files/iso/Archive/8.0.306-7.1.28-2.5-1.0.0.3/Quick_Start_Guide/SkyboxVirtual_Appliance_QuickStartGuide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Skybox%20Security

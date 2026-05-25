@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AP-2000
+vendor: Proxim
+slug: proxim-ap-2000
+credentials:
+  - username: (blank)
+    password: public
+    role: Administrator
+    notes: Default SSID is tsunami
+sources:
+  - https://cirt.net/passwords/?vendor=Proxim

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ERA
+vendor: Dell
+slug: dell-era
+credentials:
+  - username: root
+    password: calvin
+    role: Administrator
+    notes: Embedded Remote Access
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

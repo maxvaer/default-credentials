@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OCE Imagistics
+vendor: Brother Industries Ltd.
+slug: brother-industries-ltd-oce-imagistics
+credentials:
+  - username: ""
+    password: "12345678"
+    versions:
+      - cm2520, cm4520, im6020, im7520
+    role: Administrator
+  - username: ""
+    password: "00000000"
+    versions:
+      - im9220
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Brother%20Industries%20Ltd.

@@ -1,0 +1,151 @@
+product: Apache Tomcat
+vendor: Apache
+slug: apache-tomcat
+aliases:
+  - tomcat
+category: web-app
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - <=6.x
+    role: manager-gui
+    service: http
+    port: 8080
+    notes: Pre-install default in older Tomcat versions; modern installers prompt for a password.
+    source: https://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
+    verified: true
+  - username: tomcat
+    password: tomcat
+    versions:
+      - <=6.x
+    role: manager-gui
+    service: http
+    port: 8080
+    verified: true
+  - username: j2deployer
+    password: j2deployer
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: ovwebusr
+    password: OvW*busr1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: cxsdk
+    password: kdsxc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: owaspbwa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: ADMIN
+    password: ADMIN
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: xampp
+    password: xampp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: s3cret
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: QCC
+    password: QLogic66
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: vagrant
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: ""
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: Password1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: password1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: admin
+    password: tomcat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: both
+    password: tomcat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: manager
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: role1
+    password: role1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: role1
+    password: tomcat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: role
+    password: changethis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: Password1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: changethis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: password1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: r00t
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: root
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: root
+    password: toor
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: password1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: ""
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+  - username: tomcat
+    password: changethis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/tomcat_mgr_default_userpass.txt
+    verified: false
+sources:
+  - https://tomcat.apache.org/

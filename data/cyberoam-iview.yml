@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: iView
+vendor: Cyberoam
+slug: cyberoam-iview
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: https://docs.cyberoam.com/default.asp?id=344&Lang=1&SID=
+  - username: root
+    password: admin
+    role: Administrator
+    service: ssh
+    source: https://docs.cyberoam.com/default.asp?id=344&Lang=1&SID=
+sources:
+  - https://cirt.net/passwords/?vendor=Cyberoam

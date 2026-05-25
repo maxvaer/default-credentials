@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Redhat 6.2
+vendor: Red Hat, Inc
+slug: red-hat-inc-redhat-62
+credentials:
+  - username: piranha
+    password: q
+    role: User
+    service: http
+  - username: piranha
+    password: piranha
+    role: User
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Red%20Hat%2C%20Inc

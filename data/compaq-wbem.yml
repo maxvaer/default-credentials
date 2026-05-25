@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WBEM
+vendor: Compaq
+slug: compaq-wbem
+credentials:
+  - username: administrator
+    password: administrator
+    role: Administrator
+    service: http
+    notes: Port 2301 for HTTP, 2381 for HTTPS.
+sources:
+  - https://cirt.net/passwords/?vendor=Compaq

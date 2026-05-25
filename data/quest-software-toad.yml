@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TOAD
+vendor: Quest Software
+slug: quest-software-toad
+credentials:
+  - username: TOAD
+    password: TOAD
+sources:
+  - https://cirt.net/passwords/?vendor=Quest%20Software

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SNC-RZ30 Network Camera
+vendor: Sony
+slug: sony-snc-rz30-network-camera
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://www.networkcamerareviews.com/forums/about3458.html
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Sony

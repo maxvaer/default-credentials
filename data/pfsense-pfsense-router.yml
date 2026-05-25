@@ -1,0 +1,10 @@
+product: PFSense Router
+vendor: Pfsense
+slug: pfsense-pfsense-router
+credentials:
+  - username: admin
+    password: pfsense
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/pfsense/webinterface_http_form_default_creds.py
+    verified: false
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/pfsense/webinterface_http_form_default_creds.py

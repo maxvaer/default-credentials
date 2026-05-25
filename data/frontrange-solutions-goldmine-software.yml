@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: GoldMine Software
+vendor: FrontRange Solutions
+slug: frontrange-solutions-goldmine-software
+credentials:
+  - username: master
+    password: access
+sources:
+  - https://cirt.net/passwords/?vendor=FrontRange%20Solutions

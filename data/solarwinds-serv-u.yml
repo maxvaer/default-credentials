@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Serv-U
+vendor: SolarWinds
+slug: solarwinds-serv-u
+credentials:
+  - username: LocalAdministrator
+    password: "#l@$ak#.lk;0@P"
+    versions:
+      - <6.0.0.1
+    role: Administrator
+    source: http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2004-2532
+sources:
+  - https://cirt.net/passwords/?vendor=SolarWinds

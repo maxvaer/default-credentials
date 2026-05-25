@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Ascend
+slug: ascend-router
+credentials:
+  - username: N/A
+    password: ascend
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Ascend

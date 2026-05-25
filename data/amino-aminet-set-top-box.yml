@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AmiNET Set Top Box
+vendor: Amino
+slug: amino-aminet-set-top-box
+credentials:
+  - username: ""
+    password: leaves
+    role: Administrator
+    service: http
+    notes: Management Password
+    source: http://www.vsicam.com/files/documents/AmiNet/AmiNet_and_AVN_Configuration_Manual.pdf
+  - username: ""
+    password: snake
+    role: Administrator
+    service: http
+    notes: Network Config Password
+    source: http://www.vsicam.com/files/documents/AmiNet/AmiNet_and_AVN_Configuration_Manual.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Amino

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Diavel
+vendor: Ducati Motor Holding
+slug: ducati-motor-holding-diavel
+credentials:
+  - username: ""
+    password: Last 4 digits of VIN
+    versions:
+      - "2011"
+    role: Rider
+    service: console
+    source: http://www.laresblog.com/2011/04/why-cant-i-just-buy-motorcycle-without.html
+sources:
+  - https://cirt.net/passwords/?vendor=Ducati%20Motor%20Holding

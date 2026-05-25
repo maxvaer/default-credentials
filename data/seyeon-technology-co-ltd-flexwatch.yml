@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FlexWATCH
+vendor: Seyeon Technology Co., Ltd
+slug: seyeon-technology-co-ltd-flexwatch
+credentials:
+  - username: root
+    password: root
+    versions:
+      - "3.0"
+    role: Administrator
+    source: http://www.flexwatch.com/pro_down/fw_all/M4028%20-%20FlexWATCH%20User%20Manual%20Part2.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Seyeon%20Technology%20Co.%2C%20Ltd

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: P330 Stackable Switch
+vendor: Avaya
+slug: avaya-p330-stackable-switch
+credentials:
+  - username: root
+    password: root
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

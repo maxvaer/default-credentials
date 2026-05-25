@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VPN3000
+vendor: Cisco
+slug: cisco-vpn3000
+credentials:
+  - username: ""
+    password: changeit
+    role: JVM Key Store
+    notes: The JVM certificate store is a file called "cacerts" and is located in ...libsecuritycacerts.
+    source: http://160.78.48.20/vpn/software/How_to_use_Webvpn_with_Citrix_Metaframe.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

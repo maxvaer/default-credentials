@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PHPReactor
+vendor: PHPReactor
+slug: phpreactor-phpreactor
+credentials:
+  - username: core
+    password: phpreactor
+    versions:
+      - 1.2.7
+    service: http
+    source: http://freshmeat.net/projects/phpreactor/
+sources:
+  - https://cirt.net/passwords/?vendor=PHPReactor

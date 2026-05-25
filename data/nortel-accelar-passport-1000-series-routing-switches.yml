@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Accelar (Passport) 1000 series routing switches
+vendor: Nortel
+slug: nortel-accelar-passport-1000-series-routing-switches
+credentials:
+  - username: ro
+    password: ro
+    role: Read Only
+  - username: rw
+    password: rw
+    role: Read-Write
+  - username: rwa
+    password: rwa
+    role: Read Write All
+  - username: l2
+    password: l2
+    role: Layer 2 Read Write
+  - username: l3
+    password: l3
+    role: Layer 3 (and layer 2) Read Write
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

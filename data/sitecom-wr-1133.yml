@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WR-1133
+vendor: Sitecom
+slug: sitecom-wr-1133
+credentials:
+  - username: ""
+    password: damin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Sitecom

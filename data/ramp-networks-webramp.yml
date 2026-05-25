@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebRamp
+vendor: Ramp Networks
+slug: ramp-networks-webramp
+credentials:
+  - username: wradmin
+    password: trancell
+sources:
+  - https://cirt.net/passwords/?vendor=Ramp%20Networks

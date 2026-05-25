@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Hub
+vendor: Black Duck Software, Inc.
+slug: black-duck-software-inc-hub
+credentials:
+  - username: sysadmin
+    password: blackduck
+    role: Administrator
+    service: http
+    notes: port 8080
+sources:
+  - https://cirt.net/passwords/?vendor=Black%20Duck%20Software%2C%20Inc.

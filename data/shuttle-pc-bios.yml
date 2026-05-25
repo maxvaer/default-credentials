@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Shuttle
+slug: shuttle-pc-bios
+credentials:
+  - username: N/A
+    password: Spacve
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Shuttle

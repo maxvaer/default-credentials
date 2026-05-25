@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Environmental Controls ENV-VST-C
+vendor: AMX
+slug: amx-environmental-controls-env-vst-c
+credentials:
+  - username: ""
+    password: "1988"
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

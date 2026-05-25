@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VERTEX 1501
+vendor: vertex
+slug: vertex-vertex-1501
+credentials:
+  - username: root
+    password: vertex25
+    versions:
+      - "5.05"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=vertex

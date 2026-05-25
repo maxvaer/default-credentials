@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NeXTStep
+vendor: NeXT
+slug: next-nextstep
+credentials:
+  - username: me
+    password: ""
+    role: User
+  - username: root
+    password: NeXT
+    role: Administrator
+  - username: signa
+    password: signa
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=NeXT

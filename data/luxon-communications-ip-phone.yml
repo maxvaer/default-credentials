@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP Phone
+vendor: Luxon Communications
+slug: luxon-communications-ip-phone
+credentials:
+  - username: administrator
+    password: "19750407"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Luxon%20Communications

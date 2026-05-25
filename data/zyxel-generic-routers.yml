@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Generic Routers
+vendor: Zyxel
+slug: zyxel-generic-routers
+credentials:
+  - username: N/A
+    password: "1234"
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Zyxel

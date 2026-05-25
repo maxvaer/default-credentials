@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BIG-IQ
+vendor: F5
+slug: f5-big-iq
+credentials:
+  - username: root
+    password: default
+    role: Administrator
+    source: https://support.f5.com/csp/article/K13148
+sources:
+  - https://cirt.net/passwords/?vendor=F5

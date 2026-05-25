@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: aXes
+vendor: LANSA
+slug: lansa-axes
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: http://support.lansa.com/download/temp18/aXes_Rapid_Install_Instructions.pdf
+  - username: dev
+    password: dev
+    role: Administrator
+    service: http
+    source: http://support.lansa.com/download/temp18/aXes_Rapid_Install_Instructions.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=LANSA

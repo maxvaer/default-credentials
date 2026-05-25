@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BasiliX
+vendor: Mike Peters
+slug: mike-peters-basilix
+credentials:
+  - username: bsxuser
+    password: bsxpass
+    versions:
+      - 1.1.1
+    role: Administrator
+    source: http://freshmeat.net/projects/basilix/
+sources:
+  - https://cirt.net/passwords/?vendor=Mike%20Peters

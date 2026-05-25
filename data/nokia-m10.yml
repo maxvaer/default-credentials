@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: M10
+vendor: Nokia
+slug: nokia-m10
+credentials:
+  - username: Telecom
+    password: Telecom
+sources:
+  - https://cirt.net/passwords/?vendor=Nokia

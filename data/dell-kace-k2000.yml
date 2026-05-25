@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Kace K2000
+vendor: Dell
+slug: dell-kace-k2000
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: http://www.kace.com/support/kb/index.php?action=artikel&cat=60&id=864&artlang=en
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

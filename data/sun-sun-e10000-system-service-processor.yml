@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sun E10000 System Service Processor
+vendor: Sun
+slug: sun-sun-e10000-system-service-processor
+credentials:
+  - username: ssp
+    password: ssp
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Sun

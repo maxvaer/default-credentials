@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Workforce Central
+vendor: Kronos
+slug: kronos-workforce-central
+credentials:
+  - username: SuperUser
+    password: kronites
+    versions:
+      - v6
+    role: Administrator
+    service: http
+    source: http://www.scribd.com/doc/56930986/System-Administrators-Guide#outer_page_29
+sources:
+  - https://cirt.net/passwords/?vendor=Kronos

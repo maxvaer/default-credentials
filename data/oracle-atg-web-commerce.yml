@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ATG Web Commerce
+vendor: Oracle
+slug: oracle-atg-web-commerce
+credentials:
+  - username: siteadmin
+    password: siteadmin
+    role: Administrator
+    service: http
+    source: http://docs.oracle.com/cd/E24152_01/Platform.10-1/ATGMultisiteAdminGuide/html/s1505accesscontrol01.html
+    verified: true
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

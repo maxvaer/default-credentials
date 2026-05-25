@@ -1,0 +1,34 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DB2
+vendor: IBM
+slug: ibm-db2
+credentials:
+  - username: db2inst1
+    password: db2inst1
+    verified: true
+  - username: db2fenc1
+    password: db2fenc1
+    verified: true
+  - username: db2inst1
+    password: db2pass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/db2_default_userpass.txt
+    verified: false
+  - username: db2inst1
+    password: db2pw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/db2_default_userpass.txt
+    verified: false
+  - username: db2inst1
+    password: db2password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/db2_default_userpass.txt
+    verified: false
+  - username: dasusr1
+    password: dasusr1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/db2_default_userpass.txt
+    verified: false
+  - username: db2admin
+    password: db2admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/db2_default_userpass.txt
+    verified: false
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

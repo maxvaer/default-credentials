@@ -1,0 +1,53 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OS/400
+vendor: IBM
+slug: ibm-os400
+credentials:
+  - username: QSRV
+    password: QSRV
+  - username: QSRV
+    password: "11111111"
+  - username: QSRV
+    password: "22222222"
+  - username: user
+    password: USERP
+  - username: sedacm
+    password: secacm
+  - username: sysopr
+    password: sysopr
+  - username: ibm
+    password: password
+  - username: ibm
+    password: "2222"
+  - username: ibm
+    password: service
+  - username: qpgmr
+    password: qpgmr
+  - username: qsecofr
+    password: qsecofr
+  - username: qsecofr
+    password: "11111111"
+  - username: qsecofr
+    password: "22222222"
+  - username: qserv
+    password: qserv
+  - username: qsvr
+    password: qsvr
+  - username: quser
+    password: quser
+  - username: qsrv
+    password: qsrv
+  - username: qsrvbas
+    password: qsrvbas
+  - username: "11111111"
+    password: "11111111"
+  - username: "22222222"
+    password: "22222222"
+  - username: qsvr
+    password: ibmcel
+  - username: qsysopr
+    password: qsysopr
+  - username: secofr
+    password: secofr
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

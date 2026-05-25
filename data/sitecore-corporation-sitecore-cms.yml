@@ -1,0 +1,40 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sitecore CMS
+vendor: Sitecore Corporation
+slug: sitecore-corporation-sitecore-cms
+credentials:
+  - username: admin
+    password: b
+    role: Administrator
+    service: http
+    source: http://sdn.sitecore.net/upload/sdn5/tools/v53_to_v6/sitecore_cms_53_to_cms_6_database_conversion_tool-a4.pdf
+  - username: Audrey
+    password: a
+    role: author
+    service: http
+    source: http://www.procheckup.com/media/176566/pentesting_sitecore.pdf
+  - username: Bill
+    password: b
+    role: developer
+    service: http
+    source: http://www.procheckup.com/media/176566/pentesting_sitecore.pdf
+  - username: Denny
+    password: d
+    role: designer
+    service: http
+    notes: Part of demo site
+    source: http://www.procheckup.com/media/176566/pentesting_sitecore.pdf
+  - username: Lonnie
+    password: l
+    role: designer
+    service: http
+    notes: Part of demo site
+    source: http://www.procheckup.com/media/176566/pentesting_sitecore.pdf
+  - username: Minnie
+    password: m
+    role: minimal page editor
+    service: http
+    notes: Part of demo site
+    source: http://www.procheckup.com/media/176566/pentesting_sitecore.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Sitecore%20Corporation

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WLSE
+vendor: Cisco
+slug: cisco-wlse
+credentials:
+  - username: root
+    password: blender
+    role: Administrator
+  - username: wlse
+    password: wlsedb
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

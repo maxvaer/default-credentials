@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VPN CONCENTRATOR 3000 SERIES
+vendor: Cisco
+slug: cisco-vpn-concentrator-3000-series
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

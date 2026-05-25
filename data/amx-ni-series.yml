@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NI Series
+vendor: AMX
+slug: amx-ni-series
+credentials:
+  - username: NetLinx
+    password: password
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+  - username: administrator
+    password: password
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

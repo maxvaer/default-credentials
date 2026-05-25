@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: raid arrays
+vendor: Raidzone
+slug: raidzone-raid-arrays
+credentials:
+  - username: N/A
+    password: raidzone
+sources:
+  - https://cirt.net/passwords/?vendor=Raidzone

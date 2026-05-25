@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Norton Antivurs
+vendor: Symantec
+slug: symantec-norton-antivurs
+credentials:
+  - username: ""
+    password: symantec
+    versions:
+      - Corporate Edition
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Symantec

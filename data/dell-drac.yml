@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DRAC
+vendor: Dell
+slug: dell-drac
+credentials:
+  - username: root
+    password: calvin
+    role: Administrator
+    notes: Can be accessed through HTTP(S), telnet and ssh.
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

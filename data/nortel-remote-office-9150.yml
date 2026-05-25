@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Remote Office 9150
+vendor: Nortel
+slug: nortel-remote-office-9150
+credentials:
+  - username: admin
+    password: root
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

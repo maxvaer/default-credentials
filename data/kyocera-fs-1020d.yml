@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FS-1020D
+vendor: Kyocera
+slug: kyocera-fs-1020d
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Kyocera

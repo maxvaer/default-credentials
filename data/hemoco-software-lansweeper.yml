@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Lansweeper
+vendor: Hemoco Software
+slug: hemoco-software-lansweeper
+credentials:
+  - username: lansweeperuser
+    password: mysecretpassword0*
+    role: Administrator
+    source: http://www.lansweeper.com/documentation.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Hemoco%20Software

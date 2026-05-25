@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Poll It
+vendor: CGI World
+slug: cgi-world-poll-it
+credentials:
+  - username: N/A
+    password: protection
+    versions:
+      - v2.0
+    role: User/Admin over package
+    service: http
+    notes: http://example.com/ScriptName.cgi?load=login
+sources:
+  - https://cirt.net/passwords/?vendor=CGI%20World

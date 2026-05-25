@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netgear modem/router and SSR
+vendor: Cabletron
+slug: cabletron-netgear-modemrouter-and-ssr
+credentials:
+  - username: netman
+    password: ""
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cabletron

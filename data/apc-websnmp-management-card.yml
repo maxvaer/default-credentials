@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Web/SNMP Management Card
+vendor: APC
+slug: apc-websnmp-management-card
+credentials:
+  - username: apc
+    password: apc
+    versions:
+      - AP9606
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=APC

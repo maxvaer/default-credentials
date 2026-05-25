@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Internet Directory Service
+vendor: Oracle
+slug: oracle-internet-directory-service
+credentials:
+  - username: cn=orcladmin
+    password: welcome
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

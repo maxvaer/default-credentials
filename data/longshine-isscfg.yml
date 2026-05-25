@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: isscfg
+vendor: Longshine
+slug: longshine-isscfg
+credentials:
+  - username: admin
+    password: "0"
+    role: Administrator
+    service: http
+    source: http://www.tenable.com/4917.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Longshine

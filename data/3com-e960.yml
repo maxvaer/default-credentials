@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: e960
+vendor: 3COM
+slug: 3com-e960
+credentials:
+  - username: Admin
+    password: Admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

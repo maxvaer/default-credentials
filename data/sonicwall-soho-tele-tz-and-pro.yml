@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SOHO, TELE, TZ and PRO
+vendor: Sonicwall
+slug: sonicwall-soho-tele-tz-and-pro
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Sonicwall

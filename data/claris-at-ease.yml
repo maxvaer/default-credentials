@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: At-Ease
+vendor: Claris
+slug: claris-at-ease
+credentials:
+  - username: ""
+    password: familymacintosh
+sources:
+  - https://cirt.net/passwords/?vendor=Claris

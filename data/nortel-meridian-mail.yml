@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Meridian Mail
+vendor: Nortel
+slug: nortel-meridian-mail
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 10.XX
+    role: Administrator
+  - username: system
+    password: adminpwd
+    versions:
+      - 13.XX
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

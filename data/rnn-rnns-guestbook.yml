@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RNN's Guestbook
+vendor: RNN
+slug: rnn-rnns-guestbook
+credentials:
+  - username: admin
+    password: demo
+    versions:
+      - "1.2"
+    role: Administrator
+    service: http
+    notes: Stored in plaintext in the gbpass.pl file.
+sources:
+  - https://cirt.net/passwords/?vendor=RNN

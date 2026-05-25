@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IRX Router
+vendor: Livingston
+slug: livingston-irx-router
+credentials:
+  - username: "!root"
+    password: ""
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Livingston

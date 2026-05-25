@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SAP Local Database
+vendor: SAP
+slug: sap-sap-local-database
+credentials:
+  - username: SAPR3
+    password: SAP
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ROLM PBX
+vendor: Siemens Corp
+slug: siemens-corp-rolm-pbx
+credentials:
+  - username: admin
+    password: pwp
+  - username: eng
+    password: engineer
+  - username: op
+    password: op
+  - username: op
+    password: operator
+  - username: su
+    password: super
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

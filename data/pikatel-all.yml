@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: All
+vendor: Pikatel
+slug: pikatel-all
+credentials:
+  - username: DSL
+    password: DSL
+sources:
+  - https://cirt.net/passwords/?vendor=Pikatel

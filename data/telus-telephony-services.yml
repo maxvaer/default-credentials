@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Telephony Services
+vendor: Telus
+slug: telus-telephony-services
+credentials:
+  - username: (created)
+    password: telus00
+    role: User
+    notes: year 2000 passwords
+  - username: (created)
+    password: telus99
+    role: User
+    notes: year 1999 passwords
+sources:
+  - https://cirt.net/passwords/?vendor=Telus

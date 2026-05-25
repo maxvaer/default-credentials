@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: InstantWebMail (IWM)
+vendor: Smith & Bentzen
+slug: smith-bentzen-instantwebmail-iwm
+credentials:
+  - username: username
+    password: password
+    service: http
+    source: http://instantwebmail.sourceforge.net/
+sources:
+  - https://cirt.net/passwords/?vendor=Smith%20%26%20Bentzen

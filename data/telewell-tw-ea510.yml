@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TW-EA510
+vendor: Telewell
+slug: telewell-tw-ea510
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    notes: http://192.168.0.254/
+sources:
+  - https://cirt.net/passwords/?vendor=Telewell

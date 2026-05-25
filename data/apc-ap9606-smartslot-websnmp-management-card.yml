@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AP9606 SmartSlot Web/SNMP Management Card
+vendor: APC
+slug: apc-ap9606-smartslot-websnmp-management-card
+credentials:
+  - username: (any)
+    password: TENmanUFactOryPOWER
+    versions:
+      - AOS 3.2.1 and AOS 3.0.3
+sources:
+  - https://cirt.net/passwords/?vendor=APC

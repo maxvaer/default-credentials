@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Groupwise 6.0
+vendor: Novell
+slug: novell-groupwise-60
+credentials:
+  - username: servlet
+    password: manager
+sources:
+  - https://cirt.net/passwords/?vendor=Novell

@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Babylon
+vendor: Biodata
+slug: biodata-babylon
+credentials:
+  - username: ""
+    password: Babylon
+sources:
+  - https://cirt.net/passwords/?vendor=Biodata

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FactoryCast Quantum / Premium PLC Management
+vendor: Schneider Electric
+slug: schneider-electric-factorycast-quantum-premium-plc-management
+credentials:
+  - username: USER
+    password: USER
+  - username: ntpupdate
+    password: ntpupdate
+    service: ftp
+sources:
+  - https://cirt.net/passwords/?vendor=Schneider%20Electric

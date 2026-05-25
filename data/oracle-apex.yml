@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: APEX
+vendor: Oracle
+slug: oracle-apex
+credentials:
+  - username: oracle
+    password: oracle
+    role: Administrator
+    service: http
+    notes: Application Express Administration Services
+    source: https://community.oracle.com/message/9332377
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

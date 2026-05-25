@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BWA711
+vendor: Blitzz Technologies
+slug: blitzz-technologies-bwa711
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Blitzz%20Technologies

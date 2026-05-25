@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSL Router
+vendor: D-Link
+slug: d-link-dsl-router
+credentials:
+  - username: root
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

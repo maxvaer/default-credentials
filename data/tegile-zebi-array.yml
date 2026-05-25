@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Zebi Array
+vendor: Tegile
+slug: tegile-zebi-array
+credentials:
+  - username: admin
+    password: tegile
+    role: Administrator
+    source: https://40centcoffee.wordpress.com/2014/09/17/register-vcenter-server-on-tegile/
+sources:
+  - https://cirt.net/passwords/?vendor=Tegile

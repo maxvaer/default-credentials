@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wirespeed
+vendor: Westell
+slug: westell-wirespeed
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+  - username: admin
+    password: sysAdmin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Westell

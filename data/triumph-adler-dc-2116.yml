@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DC 2116
+vendor: Triumph-Adler
+slug: triumph-adler-dc-2116
+credentials:
+  - username: admin
+    password: "0"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Triumph-Adler

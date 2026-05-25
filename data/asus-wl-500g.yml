@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WL-500G
+vendor: Asus
+slug: asus-wl-500g
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Asus

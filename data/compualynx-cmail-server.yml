@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cmail Server
+vendor: Compualynx
+slug: compualynx-cmail-server
+credentials:
+  - username: administrator
+    password: asecret
+    versions:
+      - All Versions
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Compualynx

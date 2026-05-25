@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Pacesetter Router
+vendor: ADC Kentrox
+slug: adc-kentrox-pacesetter-router
+credentials:
+  - username: N/A
+    password: secret
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=ADC%20Kentrox

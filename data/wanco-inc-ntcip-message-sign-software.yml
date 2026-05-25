@@ -1,0 +1,35 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NTCIP Message Sign Software
+vendor: Wanco, Inc.
+slug: wanco-inc-ntcip-message-sign-software
+credentials:
+  - username: ""
+    password: Guest
+    versions:
+      - "2004"
+    role: Administrator
+    notes: '"Restricted user"'
+    source: http://www.scribd.com/doc/68216572/Wanco-Users-Guide-Ntcip-Message-Sign-Software-Dec-2004
+  - username: ""
+    password: Public
+    versions:
+      - "2004"
+    role: Administrator
+    notes: '"Normal user"'
+    source: http://www.scribd.com/doc/68216572/Wanco-Users-Guide-Ntcip-Message-Sign-Software-Dec-2004
+  - username: ""
+    password: ABCD
+    versions:
+      - "2004"
+    role: Administrator
+    notes: '"Normal user"'
+    source: http://www.scribd.com/doc/68216572/Wanco-Users-Guide-Ntcip-Message-Sign-Software-Dec-2004
+  - username: ""
+    password: NTCIP
+    versions:
+      - "2004"
+    role: Administrator
+    notes: '"Advanced/service user"'
+    source: http://www.scribd.com/doc/68216572/Wanco-Users-Guide-Ntcip-Message-Sign-Software-Dec-2004
+sources:
+  - https://cirt.net/passwords/?vendor=Wanco%2C%20Inc.

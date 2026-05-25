@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "1100"
+vendor: Cisco
+slug: cisco-1100
+credentials:
+  - username: ""
+    password: Cisco
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

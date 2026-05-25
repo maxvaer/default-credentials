@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Interbase
+vendor: Borland
+slug: borland-interbase
+credentials:
+  - username: (blank)
+    password: ""
+  - username: politically
+    password: correct
+sources:
+  - https://cirt.net/passwords/?vendor=Borland

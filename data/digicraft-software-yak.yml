@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Yak!
+vendor: Digicraft Software
+slug: digicraft-software-yak
+credentials:
+  - username: Yak
+    password: asd123
+    versions:
+      - 2.0.1
+    service: ftp
+    notes: Default port is 3535.
+sources:
+  - https://cirt.net/passwords/?vendor=Digicraft%20Software

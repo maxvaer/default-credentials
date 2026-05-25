@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CONTENT ENGINE
+vendor: Cisco
+slug: cisco-content-engine
+credentials:
+  - username: admin
+    password: default
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

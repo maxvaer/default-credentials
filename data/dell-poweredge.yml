@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Poweredge
+vendor: Dell
+slug: dell-poweredge
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 1655MC
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

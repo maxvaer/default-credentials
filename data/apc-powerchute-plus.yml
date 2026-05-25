@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Powerchute Plus
+vendor: APC
+slug: apc-powerchute-plus
+credentials:
+  - username: POWERCHUTE
+    password: APC
+    versions:
+      - 4.x for Netware 3.x/4.x
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=APC

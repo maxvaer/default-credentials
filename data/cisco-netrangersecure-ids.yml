@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NETRANGER/SECURE IDS
+vendor: Cisco
+slug: cisco-netrangersecure-ids
+credentials:
+  - username: netrangr
+    password: attack
+    role: Administrator
+  - username: root
+    password: attack
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

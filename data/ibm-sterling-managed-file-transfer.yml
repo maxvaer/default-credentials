@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sterling Managed File Transfer
+vendor: IBM
+slug: ibm-sterling-managed-file-transfer
+credentials:
+  - username: fg_sysadmin
+    password: password
+    role: Administrator
+    service: http
+    notes: Formerly AT&T Sterling Commerce
+    source: http://webcache.googleusercontent.com/search?q=cache:tjiEP5dFc6IJ:help.sterlingcommerce.com/SFG20/topic/T94571/SFGCreateUserAccts_5101_127332_22331.html+sterling+fg_sysadmin+password&cd=1&hl=en&ct=clnk&gl=us&client=ubuntu&source=www.google.com
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

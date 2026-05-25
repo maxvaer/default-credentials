@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Touchstone Gateway
+vendor: Arris
+slug: arris-touchstone-gateway
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Arris

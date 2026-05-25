@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Fastream IQ Web/FTP Server
+vendor: Fastream Technologies
+slug: fastream-technologies-fastream-iq-webftp-server
+credentials:
+  - username: root
+    password: ""
+    role: Administrator
+    notes: Admin interface runs on port 30000 by default.
+sources:
+  - https://cirt.net/passwords/?vendor=Fastream%20Technologies

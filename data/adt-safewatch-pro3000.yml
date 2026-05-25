@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Safewatch Pro3000
+vendor: ADT
+slug: adt-safewatch-pro3000
+credentials:
+  - username: ""
+    password: "2580"
+    role: Duress
+    notes: This is a "duress" code and likely on multiple ADT models as set by technicians.
+    source: http://krebsonsecurity.com/2013/01/does-your-alarm-have-a-default-duress-code/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=ADT

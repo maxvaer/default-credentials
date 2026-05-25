@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TINI embedded JAVA Module
+vendor: Dallas Semiconductors
+slug: dallas-semiconductors-tini-embedded-java-module
+credentials:
+  - username: root
+    password: tini
+    versions:
+      - <= 1.0
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Dallas%20Semiconductors

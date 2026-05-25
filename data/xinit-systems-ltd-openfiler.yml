@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Openfiler
+vendor: Xinit Systems Ltd.
+slug: xinit-systems-ltd-openfiler
+credentials:
+  - username: openfiler
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Xinit%20Systems%20Ltd.

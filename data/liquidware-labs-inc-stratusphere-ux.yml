@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Stratusphere UX
+vendor: Liquidware Labs, Inc.
+slug: liquidware-labs-inc-stratusphere-ux
+credentials:
+  - username: ssadmin
+    password: sspassword
+    role: Administrator
+    service: http
+    source: http://www.liquidwarelabs.com/content/pdf/documents/support/Liquidware-Labs-Stratusphere-UX-Quick-Start-Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Liquidware%20Labs%2C%20Inc.

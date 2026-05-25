@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "6616"
+vendor: SysKonnect
+slug: syskonnect-6616
+credentials:
+  - username: default.password
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=SysKonnect

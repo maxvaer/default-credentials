@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NetVanta
+vendor: Adtran
+slug: adtran-netvanta
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - "3430"
+    role: Administrator
+    service: http
+    source: http://www.adtran.com/pub/Library/Quick_Start_Guides/Public_View/NetVanta%203430%20Quick%20Start%20Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Adtran

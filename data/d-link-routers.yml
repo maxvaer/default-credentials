@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Routers
+vendor: D-Link
+slug: d-link-routers
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - DI-764
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

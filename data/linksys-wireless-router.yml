@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Router
+vendor: Linksys
+slug: linksys-wireless-router
+credentials:
+  - username: ""
+    password: admin
+    versions:
+      - WRT54G
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Linksys

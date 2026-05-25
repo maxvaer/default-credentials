@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Terminal Server
+vendor: Digital Equipment
+slug: digital-equipment-terminal-server
+credentials:
+  - username: N/A
+    password: access
+    role: User
+  - username: N/A
+    password: system
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

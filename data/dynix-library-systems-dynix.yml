@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Dynix
+vendor: Dynix Library Systems
+slug: dynix-library-systems-dynix
+credentials:
+  - username: circ
+    password: "<social sec #>"
+    role: User
+  - username: LIBRARY
+    password: ""
+    role: User
+  - username: SETUP
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dynix%20Library%20Systems

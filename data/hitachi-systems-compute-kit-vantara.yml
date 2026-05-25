@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Compute Kit (Vantara)
+vendor: Hitachi Systems
+slug: hitachi-systems-compute-kit-vantara
+credentials:
+  - username: ceconsl
+    password: cepasswd
+    role: Administrator
+    service: http
+    source: https://dukeyen.wordpress.com/tag/hitachi-vantara/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Hitachi%20Systems

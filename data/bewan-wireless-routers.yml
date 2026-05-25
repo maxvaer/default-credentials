@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Routers
+vendor: Bewan
+slug: bewan-wireless-routers
+credentials:
+  - username: bewan
+    password: bewan
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Bewan

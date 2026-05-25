@@ -1,0 +1,24 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ViewStation 4000
+vendor: Polycom
+slug: polycom-viewstation-4000
+credentials:
+  - username: (blank)
+    password: ""
+    versions:
+      - v.35
+    service: http
+  - username: ""
+    password: ""
+    versions:
+      - v.35
+    service: http
+    notes: Default password to join meetings.
+  - username: ""
+    password: x6zynd56
+    versions:
+      - v.35
+    service: http
+    notes: Password to update software on system.
+sources:
+  - https://cirt.net/passwords/?vendor=Polycom

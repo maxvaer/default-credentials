@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Gigabit Switches
+vendor: ACCTON
+slug: accton-gigabit-switches
+credentials:
+  - username: __super
+    password: (caclulated)
+    role: Administrator
+    notes: The password is based on the MAC address--see link for info. Devices sold by 3Com, Dell, SMC, Foundry and EdgeCore.
+    source: http://www.vettebak.nl/hak/
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=ACCTON

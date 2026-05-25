@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Winterm
+vendor: Dell
+slug: dell-winterm
+credentials:
+  - username: root
+    password: wyse
+    role: Administrator
+    service: console
+    source: http://www.vennercorp.com/blog/2014/09/08/what-are-the-default-wyse-admin-passwords/
+    verified: true
+  - username: VNC
+    password: winterm
+    role: Administrator
+    source: http://www.vennercorp.com/blog/2014/09/08/what-are-the-default-wyse-admin-passwords/
+    verified: true
+  - username: ""
+    password: Fireport
+    role: Administrator
+    source: http://www.vennercorp.com/blog/2014/09/08/what-are-the-default-wyse-admin-passwords/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

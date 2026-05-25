@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Attachmate Gateway
+vendor: Attachmate
+slug: attachmate-attachmate-gateway
+credentials:
+  - username: N/A
+    password: PASSWORD
+    role: Administrator
+    service: console
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Attachmate

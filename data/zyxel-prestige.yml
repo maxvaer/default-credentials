@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Prestige
+vendor: Zyxel
+slug: zyxel-prestige
+credentials:
+  - username: ""
+    password: "1234"
+    versions:
+      - 660HW
+    notes: Default IP 192.168.1.1
+  - username: admin
+    password: "1234"
+    versions:
+      - P-2302R
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Zyxel

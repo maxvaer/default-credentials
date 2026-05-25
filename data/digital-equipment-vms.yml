@@ -1,0 +1,121 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VMS
+vendor: Digital Equipment
+slug: digital-equipment-vms
+credentials:
+  - username: SYSMAINT
+    password: SERVICE
+  - username: NETSERVER
+    password: NETSERVER
+  - username: SYSMAINT
+    password: SYSMAINT
+  - username: SYS
+    password: SYS
+  - username: STUDENT
+    password: STUDENT
+  - username: RJE
+    password: RJE
+  - username: REPORT
+    password: REPORT
+  - username: PRIV
+    password: PRIV
+  - username: POSTMASTER
+    password: POSTMASTER
+  - username: OPERVAX
+    password: OPERVAX
+  - username: NEWS
+    password: NEWS
+  - username: NEWINGRES
+    password: NEWINGRES
+  - username: NETWORK
+    password: NETWORK
+  - username: VMS
+    password: VMS
+  - username: SYSMAINT
+    password: DIGITAL
+  - username: SYSTEM
+    password: SYSTEM
+  - username: SYSTEM
+    password: MANAGER
+  - username: SYSTEM
+    password: OPERATOR
+  - username: SYSTEM
+    password: SYSLIB
+  - username: SYSTEST
+    password: UETP
+  - username: SYSTEST_CLIG
+    password: SYSTEST_CLIG
+  - username: SYSTEST_CLIG
+    password: SYSTEST
+  - username: TELEDEMO
+    password: TELEDEMO
+  - username: TEST
+    password: TEST
+  - username: UETP
+    password: UETP
+  - username: USER
+    password: PASSWORD
+  - username: USERP
+    password: USERP
+  - username: VAX
+    password: VAX
+  - username: FIELD
+    password: DIGITAL
+  - username: ALLIN1
+    password: ALLIN1
+  - username: ALLIN1MAIL
+    password: ALLIN1MAIL
+  - username: ALLINONE
+    password: ALLINONE
+  - username: BACKUP
+    password: BACKUP
+  - username: DCL
+    password: DCL
+  - username: DECMAIL
+    password: DECMAIL
+  - username: DECNET
+    password: DECNET
+  - username: DECNET
+    password: NONPRIV
+  - username: DEFAULT
+    password: USER
+  - username: DEFAULT
+    password: DEFAULT
+  - username: DEMO
+    password: DEMO
+  - username: FIELD
+    password: FIELD
+  - username: FIELD
+    password: SERVICE
+  - username: FIELD
+    password: TEST
+  - username: NETPRIV
+    password: NETPRIV
+  - username: GUEST
+    password: GUEST
+  - username: HELP
+    password: HELP
+  - username: HELPDESK
+    password: HELPDESK
+  - username: HOST
+    password: HOST
+  - username: INFO
+    password: INFO
+  - username: INGRES
+    password: INGRES
+  - username: LINK
+    password: LINK
+  - username: MAILER
+    password: MAILER
+  - username: MBMANAGER
+    password: MBMANAGER
+  - username: MBWATCH
+    password: MBWATCH
+  - username: NETCON
+    password: NETCON
+  - username: NETMGR
+    password: NETMGR
+  - username: NETNONPRIV
+    password: NETNONPRIV
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: phpLiteAdmin
+vendor: phpLiteAdmin
+slug: phpliteadmin-phpliteadmin
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+    service: http
+    source: https://bitbucket.org/phpliteadmin/public/wiki/Configuration
+sources:
+  - https://cirt.net/passwords/?vendor=phpLiteAdmin

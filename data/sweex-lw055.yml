@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LW055
+vendor: Sweex
+slug: sweex-lw055
+credentials:
+  - username: sweex
+    password: mysweex
+    role: Administrator
+    notes: "Default IP: 192.168.50.1"
+sources:
+  - https://cirt.net/passwords/?vendor=Sweex

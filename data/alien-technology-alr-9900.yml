@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ALR-9900
+vendor: Alien Technology
+slug: alien-technology-alr-9900
+credentials:
+  - username: root
+    password: alien
+    role: Administrator
+    notes: "Undocumented telnet ports: 23,2323."
+    source: http://seclists.org/fulldisclosure/2010/May/63
+    verified: true
+  - username: alien
+    password: alien
+    role: Administrator
+    notes: "Undocumented telnet ports: 23,2323."
+    source: http://seclists.org/fulldisclosure/2010/May/63
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Alien%20Technology

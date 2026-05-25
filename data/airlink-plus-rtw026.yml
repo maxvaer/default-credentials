@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RTW026
+vendor: AirLink Plus
+slug: airlink-plus-rtw026
+credentials:
+  - username: ""
+    password: admin
+    versions:
+      - V0.80.0010 (firmware)
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=AirLink%20Plus

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Hosting Controller
+vendor: Hosting Controller
+slug: hosting-controller-hosting-controller
+credentials:
+  - username: AdvWebadmin
+    password: advcomm500349
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Hosting%20Controller

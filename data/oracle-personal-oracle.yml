@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Personal Oracle
+vendor: Oracle
+slug: oracle-personal-oracle
+credentials:
+  - username: PO8
+    password: PO8
+    versions:
+      - "8"
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

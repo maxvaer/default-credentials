@@ -1,0 +1,31 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SX2000
+vendor: Mitel Networks
+slug: mitel-networks-sx2000
+credentials:
+  - username: system
+    password: sx2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+  - username: installer
+    password: sx2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+  - username: maint1
+    password: sx2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+  - username: maint2
+    password: sx2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+  - username: 1nstaller
+    password: 5X2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+  - username: s1stem
+    password: 5X2000
+    role: Administrator
+    source: http://www.tek-tips.com/viewthread.cfm?qid=1036643
+sources:
+  - https://cirt.net/passwords/?vendor=Mitel%20Networks

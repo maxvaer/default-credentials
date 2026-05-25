@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Joss Technology
+slug: joss-technology-pc-bios
+credentials:
+  - username: N/A
+    password: 57gbzb
+    role: Administrator
+    service: console
+  - username: N/A
+    password: technolgi
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Joss%20Technology

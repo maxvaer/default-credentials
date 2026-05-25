@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: R/3
+vendor: SAP
+slug: sap-r3
+credentials:
+  - username: SAP*
+    password: PASS
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

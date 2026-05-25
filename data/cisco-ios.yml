@@ -1,0 +1,32 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IOS
+vendor: Cisco
+slug: cisco-ios
+credentials:
+  - username: N/A
+    password: c
+    versions:
+      - 2600 series
+    notes: but these are common misconfigurations
+  - username: private ReadWrite access
+    password: secret
+    role: Read-Write
+    service: snmp
+  - username: ripeop
+    password: ""
+  - username: cisco
+    password: cisco
+  - username: enable
+    password: cisco
+  - username: N/A
+    password: cc
+  - username: N/A
+    password: cisco
+  - username: N/A
+    password: Cisco router
+  - username: public ReadOnly access
+    password: secret
+    role: Read
+    service: snmp
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

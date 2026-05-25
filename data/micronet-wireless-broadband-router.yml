@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Broadband Router
+vendor: Micronet
+slug: micronet-wireless-broadband-router
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - SP916BM
+    role: Administrator
+    service: http
+    source: http://archives.neohapsis.com/archives/bugtraq/2004-10/0078.html
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Micronet

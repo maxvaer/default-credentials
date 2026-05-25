@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Restrictor
+vendor: GuardOne
+slug: guardone-restrictor
+credentials:
+  - username: N/A
+    password: guardone
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=GuardOne

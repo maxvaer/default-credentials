@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DBMan
+vendor: Gossamer Threads Inc.
+slug: gossamer-threads-inc-dbman
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+  - username: author
+    password: author
+  - username: guest
+    password: guest
+sources:
+  - https://cirt.net/passwords/?vendor=Gossamer%20Threads%20Inc.

@@ -1,0 +1,119 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netware
+vendor: Novell
+slug: novell-netware
+credentials:
+  - username: SUPERVISOR
+    password: NF
+  - username: POST
+    password: ""
+  - username: SUPERVISOR
+    password: NFI
+  - username: SUPERVISOR
+    password: NETFRAME
+  - username: SABRE
+    password: ""
+  - username: ROUTER
+    password: ""
+  - username: ROOT
+    password: ROOT
+  - username: ROOT
+    password: ""
+  - username: PRINTER
+    password: PRINTER
+  - username: PRINTER
+    password: ""
+  - username: PRINT
+    password: PRINT
+  - username: PRINT
+    password: ""
+  - username: POST
+    password: POST
+  - username: LASERWRITER
+    password: ""
+  - username: SUPERVISOR
+    password: HARRIS
+  - username: SUPERVISOR
+    password: SUPERVISOR
+  - username: SUPERVISOR
+    password: ""
+  - username: SUPERVISOR
+    password: SYSTEM
+  - username: TEST
+    password: TEST
+  - username: TEST
+    password: ""
+  - username: USER_TEMPLATE
+    password: ""
+  - username: USER_TEMPLATE
+    password: USER_TEMPLATE
+  - username: WANGTEK
+    password: ""
+  - username: WANGTEK
+    password: WANGTEK
+  - username: WINDOWS_PASSTHRU
+    password: WINDOWS_PASSTHRU
+  - username: WINDOWS_PASSTHRU
+    password: ""
+  - username: WINSABRE
+    password: SABRE
+  - username: WINSABRE
+    password: WINSABRE
+  - username: MAIL
+    password: ""
+  - username: ADMIN
+    password: admin
+  - username: ADMIN
+    password: ""
+  - username: ARCHIVIST
+    password: ""
+  - username: ARCHIVIST
+    password: ARCHIVIST
+  - username: BACKUP
+    password: ""
+  - username: BACKUP
+    password: BACKUP
+  - username: CHEY_ARCHSVR
+    password: CHEY_ARCHSVR
+  - username: CHEY_ARCHSVR
+    password: ""
+  - username: FAX
+    password: FAX
+  - username: FAX
+    password: ""
+  - username: FAXUSER
+    password: FAXUSER
+  - username: FAXUSER
+    password: ""
+  - username: FAXWORKS
+    password: ""
+  - username: FAXWORKS
+    password: FAXWORKS
+  - username: GATEWAY
+    password: GATEWAY
+  - username: GATEWAY
+    password: ""
+  - username: GUEST
+    password: TSEUG
+  - username: GUEST
+    password: GUESTGUEST
+  - username: GUEST
+    password: GUESTGUE
+  - username: GUEST
+    password: GUEST
+  - username: GUEST
+    password: ""
+  - username: HPLASER
+    password: ""
+  - username: HPLASER
+    password: HPLASER
+  - username: LASER
+    password: ""
+  - username: LASER
+    password: LASER
+  - username: LASERWRITER
+    password: LASERWRITER
+  - username: MAIL
+    password: MAIL
+sources:
+  - https://cirt.net/passwords/?vendor=Novell

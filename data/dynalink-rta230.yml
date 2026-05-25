@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RTA230
+vendor: Dynalink
+slug: dynalink-rta230
+credentials:
+  - username: userNotUsed
+    password: userNotU
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dynalink

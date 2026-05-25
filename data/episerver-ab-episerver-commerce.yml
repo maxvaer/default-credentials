@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: EPiServer Commerce
+vendor: EPiServer AB
+slug: episerver-ab-episerver-commerce
+credentials:
+  - username: admin
+    password: store
+    versions:
+      - "1.0"
+    role: Administrator
+    service: http
+    source: http://world.episerver.com/Documentation/Items/Installation-Instructions/EPiServer-Commerce/Installation-Instructions---EPiServer-Commerce/#First%20Time%20Login
+sources:
+  - https://cirt.net/passwords/?vendor=EPiServer%20AB

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Lattitude CMOS
+vendor: Dell
+slug: dell-lattitude-cmos
+credentials:
+  - username: ""
+    password: nz0u4bbe
+    versions:
+      - CPi
+    notes: enter password, then press control + enter.
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DD-WRT
+vendor: NewMedia-NET GmbH
+slug: newmedia-net-gmbh-dd-wrt
+credentials:
+  - username: root
+    password: admin
+    versions:
+      - v23 SP1
+    role: Administrator
+    service: http
+    notes: HTTP, telnet and SSH.
+    source: http://www.dd-wrt.com/wiki/index.php/Index:FAQ#What.27s_the_default_username_and_password.3F
+sources:
+  - https://cirt.net/passwords/?vendor=NewMedia-NET%20GmbH

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Concord
+slug: concord-pc-bios
+credentials:
+  - username: N/A
+    password: last
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Concord

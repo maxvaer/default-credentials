@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MorphoManager
+vendor: IDEMIA
+slug: idemia-morphomanager
+credentials:
+  - username: administrator
+    password: password
+    role: Administrator
+    service: http
+    source: http://service.morphotrak.com/content/Documents/MorphoManager%20Quick%20Install%20Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=IDEMIA

@@ -1,0 +1,10 @@
+product: Stardot Camera
+vendor: Stardot
+slug: stardot-stardot-camera
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/stardot/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/stardot/ftp_default_creds.py

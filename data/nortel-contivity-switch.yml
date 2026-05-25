@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Contivity Switch
+vendor: Nortel
+slug: nortel-contivity-switch
+credentials:
+  - username: admin
+    password: setup
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

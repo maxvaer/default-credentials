@@ -1,0 +1,10 @@
+product: Honeywell Camera
+vendor: Honeywell
+slug: honeywell-honeywell-camera
+credentials:
+  - username: admin
+    password: "1234"
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/honeywell/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/honeywell/ftp_default_creds.py

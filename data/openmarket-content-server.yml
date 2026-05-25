@@ -1,0 +1,56 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Content Server
+vendor: OpenMarket
+slug: openmarket-content-server
+credentials:
+  - username: Coco
+    password: hello
+    service: http
+  - username: Bobo
+    password: hello
+    service: http
+  - username: Flo
+    password: hello
+    service: http
+  - username: Joe
+    password: hello
+    service: http
+  - username: Moe
+    password: hello
+    service: http
+  - username: admin
+    password: demo
+    role: Administrator
+    service: http
+  - username: user_analyst
+    password: demo
+    service: http
+  - username: user_approver
+    password: demo
+    service: http
+  - username: user_author
+    password: demo
+    service: http
+  - username: user_checker
+    password: demo
+    service: http
+  - username: user_designer
+    password: demo
+    service: http
+  - username: user_editor
+    password: demo
+    service: http
+  - username: user_expert
+    password: demo
+    service: http
+  - username: user_marketer
+    password: demo
+    service: http
+  - username: user_pricer
+    password: demo
+    service: http
+  - username: user_publisher
+    password: demo
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=OpenMarket

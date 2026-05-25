@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FirePass Maintenance Console
+vendor: F5
+slug: f5-firepass-maintenance-console
+credentials:
+  - username: maintenance
+    password: ""
+    role: Administrator
+    source: https://support.f5.com/csp/article/K13148
+sources:
+  - https://cirt.net/passwords/?vendor=F5

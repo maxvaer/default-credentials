@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Linux LILO Default
+vendor: Debian
+slug: debian-linux-lilo-default
+credentials:
+  - username: N/A
+    password: tatercounter2000
+    versions:
+      - "2.2"
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Debian

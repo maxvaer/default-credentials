@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Thintune
+vendor: eSeSIX Computer GmbH
+slug: esesix-computer-gmbh-thintune
+credentials:
+  - username: root
+    password: jstwo
+    versions:
+      - 2.4.38-32-D
+    role: Administrator
+    notes: Connecting on port 25072.
+sources:
+  - https://cirt.net/passwords/?vendor=eSeSIX%20Computer%20GmbH

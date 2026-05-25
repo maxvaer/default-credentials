@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Mag20
+vendor: Exabyte
+slug: exabyte-mag20
+credentials:
+  - username: anonymous
+    password: Exabyte
+    service: ftp
+    source: http://www.exabyte.com/support/products/tad-getmanual.cfm?id=723
+sources:
+  - https://cirt.net/passwords/?vendor=Exabyte

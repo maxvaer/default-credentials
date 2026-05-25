@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Silkworm
+vendor: Brocade
+slug: brocade-silkworm
+credentials:
+  - username: admin
+    password: brocade1
+    versions:
+      - 300e
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Brocade

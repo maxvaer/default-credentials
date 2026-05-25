@@ -1,0 +1,10 @@
+product: Hikvision Camera
+vendor: Hikvision
+slug: hikvision-hikvision-camera
+credentials:
+  - username: admin
+    password: "12345"
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/hikvision/ssh_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/hikvision/ssh_default_creds.py

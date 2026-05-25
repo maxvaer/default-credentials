@@ -1,0 +1,62 @@
+product: CMS400.NET
+vendor: Ektron
+slug: ektron-cms400net
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: builtin
+    password: builtin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: jedit
+    password: jedit
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: jmember
+    password: jmember
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: Admin2
+    password: Admin2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: tbrown
+    password: tbrown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: jsmith
+    password: jsmith
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: vs
+    password: vs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: EkExplorerUser
+    password: EkExplorerUser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: Explorer
+    password: Explorer
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: member@example.com
+    password: member@example.com
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: north
+    password: north
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: supermember
+    password: supermember
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+  - username: west
+    password: west
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt
+    verified: false
+sources:
+  - https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/cms400net_default_userpass.txt

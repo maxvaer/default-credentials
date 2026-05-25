@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WGR-250
+vendor: Gateway
+slug: gateway-wgr-250
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Gateway

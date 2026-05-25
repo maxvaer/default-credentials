@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TextPortal
+vendor: TextPortal
+slug: textportal-textportal
+credentials:
+  - username: god1
+    password: "12345"
+  - username: god2
+    password: "12345"
+sources:
+  - https://cirt.net/passwords/?vendor=TextPortal

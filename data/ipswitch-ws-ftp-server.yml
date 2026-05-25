@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WS_FTP Server
+vendor: Ipswitch
+slug: ipswitch-ws-ftp-server
+credentials:
+  - username: XXSESS_MGRYY
+    password: X#1833
+    role: Administrator
+    notes: "User's RealName: Local Session Manager"
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Ipswitch

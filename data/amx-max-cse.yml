@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MAX-CSE
+vendor: AMX
+slug: amx-max-cse
+credentials:
+  - username: administrator
+    password: password
+    role: Administrator
+    service: http
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

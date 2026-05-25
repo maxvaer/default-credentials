@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Topaz Prism
+vendor: Mercury Interactive
+slug: mercury-interactive-topaz-prism
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Mercury%20Interactive

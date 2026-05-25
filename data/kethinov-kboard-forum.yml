@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Kboard Forum
+vendor: Kethinov
+slug: kethinov-kboard-forum
+credentials:
+  - username: root
+    password: password
+    versions:
+      - 0.3.x
+    role: Administrator
+    source: http://freshmeat.net/projects/kboardforum/
+sources:
+  - https://cirt.net/passwords/?vendor=Kethinov

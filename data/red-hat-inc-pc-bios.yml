@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Red Hat, Inc
+slug: red-hat-inc-pc-bios
+credentials:
+  - username: N/A
+    password: AMIAMI
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMIDECOD
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Red%20Hat%2C%20Inc

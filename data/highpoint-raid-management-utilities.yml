@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RAID Management Utilities
+vendor: HighPOint
+slug: highpoint-raid-management-utilities
+credentials:
+  - username: RAID
+    password: hpt
+    role: Administrator
+    service: http
+    notes: http://127.0.0.1:7412
+    source: http://www.hptmac.com/image/PDF/RAID_Managment_Software_Download.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=HighPOint

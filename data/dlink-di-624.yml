@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DI-624+
+vendor: Dlink
+slug: dlink-di-624
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dlink

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Prestige 652HW-31
+vendor: Zyxel
+slug: zyxel-prestige-652hw-31
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Zyxel

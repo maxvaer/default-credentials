@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SE515
+vendor: Siemens Corp
+slug: siemens-corp-se515
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

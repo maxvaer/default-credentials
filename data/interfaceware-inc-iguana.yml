@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Iguana
+vendor: iNTERFACEWARE Inc.
+slug: interfaceware-inc-iguana
+credentials:
+  - username: admn
+    password: password
+    role: Administrator
+    service: http
+    source: http://help.interfaceware.com/kb/767
+sources:
+  - https://cirt.net/passwords/?vendor=iNTERFACEWARE%20Inc.

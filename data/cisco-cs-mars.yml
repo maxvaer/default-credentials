@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CS-MARS
+vendor: Cisco
+slug: cisco-cs-mars
+credentials:
+  - username: pnadmin
+    password: pnadmin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

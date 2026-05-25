@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netscreen
+vendor: Juniper
+slug: juniper-netscreen
+credentials:
+  - username: netscreen
+    password: netscreen
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Juniper

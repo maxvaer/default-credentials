@@ -1,0 +1,42 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IRIX
+vendor: Silicon Graphics
+slug: silicon-graphics-irix
+credentials:
+  - username: 6.x
+    password: ""
+    role: Multi
+    notes: lp
+  - username: 6.x
+    password: ""
+    role: Multi
+    notes: guest
+  - username: 4Dgifts
+    password: 4Dgifts
+    role: Administrator
+  - username: 4Dgifts
+    password: ""
+    role: Administrator
+  - username: demos
+    password: ""
+    role: Administrator
+  - username: Ezsetup
+    password: ""
+    role: Administrator
+  - username: field
+    password: field
+    role: Administrator
+  - username: OutOfBox
+    password: ""
+    role: Administrator
+  - username: tour
+    password: tour
+    role: Administrator
+  - username: tutor
+    password: ""
+    role: Administrator
+  - username: tutor
+    password: tutor
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Silicon%20Graphics

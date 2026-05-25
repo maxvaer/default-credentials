@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MI424WR
+vendor: Verizon
+slug: verizon-mi424wr
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    notes: The router password may have been changed to the serial number of the router
+    source: http://www22.verizon.com/Support/Residential/Internet/fiosinternet/networking/setup/vzmi424/120428.htm
+sources:
+  - https://cirt.net/passwords/?vendor=Verizon

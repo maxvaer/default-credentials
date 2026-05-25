@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Insight Manager
+vendor: Compaq
+slug: compaq-insight-manager
+credentials:
+  - username: anonymous
+    password: ""
+    role: User
+  - username: user
+    password: public
+    role: User
+  - username: operator
+    password: operator
+  - username: administrator
+    password: administrator
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Compaq

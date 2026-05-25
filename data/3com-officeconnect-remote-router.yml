@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OfficeConnect Remote Router
+vendor: 3COM
+slug: 3com-officeconnect-remote-router
+credentials:
+  - username: root
+    password: "!root"
+    versions:
+      - 812 ADSL, 840 SDSL
+    role: Administrator
+    service: telnet
+    source: http://support.3com.com/infodeli/tools/remote/ocradsl/20/812_cli20.pdfhttp://support.3com.com/infodeli/tools/remote/ocremote/brouters/840/2sysadmin.htm
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

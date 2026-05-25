@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HandyTone 486/488/496 VoIP Analog Telephone Adaptor
+vendor: GrandStream
+slug: grandstream-handytone-486488496-voip-analog-telephone-adaptor
+credentials:
+  - username: End User
+    password: 123 (or blank)
+    role: Administrator
+    service: http
+  - username: Administrator
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=GrandStream

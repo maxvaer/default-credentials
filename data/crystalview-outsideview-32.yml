@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OutsideView 32
+vendor: Crystalview
+slug: crystalview-outsideview-32
+credentials:
+  - username: N/A
+    password: Crystal
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Crystalview

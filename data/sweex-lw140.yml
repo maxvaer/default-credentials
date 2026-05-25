@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LW140
+vendor: Sweex
+slug: sweex-lw140
+credentials:
+  - username: ""
+    password: mysweex
+    role: Administrator
+    notes: "Default IP: 192.168.0.200"
+sources:
+  - https://cirt.net/passwords/?vendor=Sweex

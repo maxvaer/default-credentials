@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ban Man Pro
+vendor: AdComplete.com
+slug: adcompletecom-ban-man-pro
+credentials:
+  - username: Admin1
+    password: Admin1
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=AdComplete.com

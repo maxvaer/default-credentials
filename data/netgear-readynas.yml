@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ReadyNAS
+vendor: Netgear
+slug: netgear-readynas
+credentials:
+  - username: admin
+    password: netgear1
+    versions:
+      - Duo/NV+
+    role: Administrator
+    service: http
+    source: http://www.readynas.com/download/documentation/HM/Duov1_NV%2Bv1_HW_en_06Dec11.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

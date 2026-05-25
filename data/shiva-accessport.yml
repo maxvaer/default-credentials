@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AccessPort
+vendor: Shiva
+slug: shiva-accessport
+credentials:
+  - username: hello
+    password: hello
+sources:
+  - https://cirt.net/passwords/?vendor=Shiva

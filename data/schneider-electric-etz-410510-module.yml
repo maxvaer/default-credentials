@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ETZ 410/510 Module
+vendor: Schneider Electric
+slug: schneider-electric-etz-410510-module
+credentials:
+  - username: USER
+    password: USER
+    source: http://www.global-download.schneider-electric.com/85257849002EB8CB/all/EA0E0F24F9F8C79585257876007D8F88/$File/35004734_k01_000_05.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Schneider%20Electric

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: M1424WR
+vendor: Actiontec
+slug: actiontec-m1424wr
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+    notes: http://192.168.1.1/
+    source: http://onlinehelp.verizon.net/consumer/bin/pdf/NetworkSteps/ConfiguringActiontecM1424WRSecurity2.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Actiontec

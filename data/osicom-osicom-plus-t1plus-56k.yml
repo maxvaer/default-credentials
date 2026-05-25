@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Osicom Plus T1/PLUS 56k
+vendor: Osicom
+slug: osicom-osicom-plus-t1plus-56k
+credentials:
+  - username: write
+    password: private
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Osicom

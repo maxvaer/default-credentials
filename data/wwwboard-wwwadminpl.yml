@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WWWADMIN.PL
+vendor: WWWBoard
+slug: wwwboard-wwwadminpl
+credentials:
+  - username: WebAdmin
+    password: WebBoard
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=WWWBoard

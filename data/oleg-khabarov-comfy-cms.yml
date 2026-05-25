@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Comfy CMS
+vendor: Oleg Khabarov
+slug: oleg-khabarov-comfy-cms
+credentials:
+  - username: username
+    password: password
+    role: Administrator
+    service: http
+    notes: |-
+      http://0.0.0.0:3000/admin 
+      ComfortableMexicanSofa
+    source: https://github.com/comfy/comfortable-mexican-sofa/wiki/Installation-and-Quick-Start-Guide#quick-start-guide
+sources:
+  - https://cirt.net/passwords/?vendor=Oleg%20Khabarov

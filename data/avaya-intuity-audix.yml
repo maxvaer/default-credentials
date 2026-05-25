@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Intuity Audix
+vendor: Avaya
+slug: avaya-intuity-audix
+credentials:
+  - username: Craft
+    password: crftpw
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Open-Xchange Server
+vendor: Open-Xchange Inc.
+slug: open-xchange-inc-open-xchange-server
+credentials:
+  - username: mailadmin
+    password: secret
+    versions:
+      - "5"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Open-Xchange%20Inc.

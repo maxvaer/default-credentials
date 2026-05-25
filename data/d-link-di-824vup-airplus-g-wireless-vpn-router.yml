@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DI-824VUP Airplus G Wireless VPN Router
+vendor: D-Link
+slug: d-link-di-824vup-airplus-g-wireless-vpn-router
+credentials:
+  - username: Admin
+    password: ""
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

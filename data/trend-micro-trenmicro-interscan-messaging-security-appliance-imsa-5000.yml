@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Trenmicro InterScan Messaging Security Appliance (IMSA) 5000
+vendor: Trend Micro
+slug: trend-micro-trenmicro-interscan-messaging-security-appliance-imsa-5000
+credentials:
+  - username: root
+    password: trendimsa1.0
+    versions:
+      - "1.0"
+    role: Administrator
+    notes: |-
+      Webconsole URL: http://[IP address]:8081/IMSS.html
+      Webconsole URL: https://[IP Address]:8445/IMSS.html
+      Default IP: 192.168.252.1/24
+sources:
+  - https://cirt.net/passwords/?vendor=Trend%20Micro

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Multiserver
+vendor: "Enhydra "
+slug: enhydra-multiserver
+credentials:
+  - username: admin
+    password: enhydra
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Enhydra%20

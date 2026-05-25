@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PowerLogic Ethernet Communications Card
+vendor: Schneider Electric
+slug: schneider-electric-powerlogic-ethernet-communications-card
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Schneider%20Electric

@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AR-6004
+vendor: Edimax
+slug: edimax-ar-6004
+credentials:
+  - username: admin
+    password: "1234"
+sources:
+  - https://cirt.net/passwords/?vendor=Edimax

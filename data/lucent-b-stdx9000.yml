@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: B-STDX9000
+vendor: Lucent
+slug: lucent-b-stdx9000
+credentials:
+  - username: (any 3 chars)
+    password: cascade
+sources:
+  - https://cirt.net/passwords/?vendor=Lucent

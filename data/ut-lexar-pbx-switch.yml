@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PBX Switch
+vendor: UT Lexar
+slug: ut-lexar-pbx-switch
+credentials:
+  - username: lexar
+    password: ""
+    role: Maintenance
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=UT%20Lexar

@@ -1,0 +1,10 @@
+product: GeoVision Camera
+vendor: Geovision
+slug: geovision-geovision-camera
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/geovision/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/geovision/ftp_default_creds.py

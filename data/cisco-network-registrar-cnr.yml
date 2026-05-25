@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Network Registrar (CNR)
+vendor: Cisco
+slug: cisco-network-registrar-cnr
+credentials:
+  - username: admin
+    password: changeme
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

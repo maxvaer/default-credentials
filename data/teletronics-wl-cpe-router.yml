@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WL-CPE Router
+vendor: Teletronics
+slug: teletronics-wl-cpe-router
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    source: http://www.teletronics.com/CPR_UM_V216.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Teletronics

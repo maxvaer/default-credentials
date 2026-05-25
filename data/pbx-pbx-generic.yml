@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PBX (Generic)
+vendor: PBX
+slug: pbx-pbx-generic
+credentials:
+  - username: tech
+    password: nician
+sources:
+  - https://cirt.net/passwords/?vendor=PBX

@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Loglogic Appliance
+vendor: Loglogic
+slug: loglogic-loglogic-appliance
+credentials:
+  - username: toor
+    password: logapp
+    role: Administrator
+    service: ssh
+  - username: root
+    password: logapp
+    role: Administrator
+    service: ssh
+sources:
+  - https://cirt.net/passwords/?vendor=Loglogic

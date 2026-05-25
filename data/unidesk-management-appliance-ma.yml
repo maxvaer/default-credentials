@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Management Appliance (MA)
+vendor: Unidesk
+slug: unidesk-management-appliance-ma
+credentials:
+  - username: Administrator
+    password: Unidesk1
+    role: Administrator
+    service: http
+    source: http://www.unidesk.com/support/learn/2.7.0/administer/manage_appliances/admin_ma_config
+sources:
+  - https://cirt.net/passwords/?vendor=Unidesk

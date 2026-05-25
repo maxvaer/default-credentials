@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: GE344000-01
+vendor: Actiontec
+slug: actiontec-ge344000-01
+credentials:
+  - username: ""
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Actiontec

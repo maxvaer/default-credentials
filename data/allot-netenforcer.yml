@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netenforcer
+vendor: Allot
+slug: allot-netenforcer
+credentials:
+  - username: root
+    password: bagabu
+    role: Administrator
+  - username: admin
+    password: allot
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Allot

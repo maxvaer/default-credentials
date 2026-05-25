@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Banman Pro
+vendor: AdComplete.com
+slug: adcompletecom-banman-pro
+credentials:
+  - username: Admin1
+    password: Admin1
+    versions:
+      - "12"
+    role: Administrator
+    service: http
+    source: http://www.banmanpro.com/installnet40.asp
+sources:
+  - https://cirt.net/passwords/?vendor=AdComplete.com

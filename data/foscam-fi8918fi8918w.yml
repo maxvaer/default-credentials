@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FI8918/FI8918W
+vendor: Foscam
+slug: foscam-fi8918fi8918w
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+    source: http://foscam.com/Private/ProductFiles/FI8918W%20user%20manual-v36.00.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Foscam

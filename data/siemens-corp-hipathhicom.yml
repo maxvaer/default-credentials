@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Hipath/Hicom
+vendor: Siemens Corp
+slug: siemens-corp-hipathhicom
+credentials:
+  - username: "18140815"
+    password: "18140815"
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

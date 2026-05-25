@@ -1,0 +1,10 @@
+product: Grandstream Camera
+vendor: Grandstream
+slug: grandstream-grandstream-camera
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/grandstream/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/grandstream/ftp_default_creds.py

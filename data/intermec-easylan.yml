@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: EasyLAN
+vendor: Intermec
+slug: intermec-easylan
+credentials:
+  - username: ""
+    password: intermec
+    versions:
+      - 10i2
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Intermec

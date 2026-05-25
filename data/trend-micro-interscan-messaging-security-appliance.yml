@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Interscan Messaging Security Appliance
+vendor: Trend Micro
+slug: trend-micro-interscan-messaging-security-appliance
+credentials:
+  - username: admin
+    password: imsa7.0
+    versions:
+      - "7"
+    role: Administrator
+    source: http://www.trendmicro.com/ftp/documentation/guides/IMSA-QSG.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Trend%20Micro

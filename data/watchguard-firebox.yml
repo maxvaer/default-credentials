@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FireBox
+vendor: WatchGuard
+slug: watchguard-firebox
+credentials:
+  - username: (blank)
+    password: wg
+sources:
+  - https://cirt.net/passwords/?vendor=WatchGuard

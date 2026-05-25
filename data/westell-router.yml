@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Westell
+slug: westell-router
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - 6100, 327w, 2200
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Westell

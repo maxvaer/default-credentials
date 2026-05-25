@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: phpMyAdmin
+vendor: phpMyAdmin
+slug: phpmyadmin-phpmyadmin
+credentials:
+  - username: root
+    password: ""
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=phpMyAdmin

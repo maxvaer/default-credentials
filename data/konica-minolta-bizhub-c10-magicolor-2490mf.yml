@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Bizhub C10, magicolor 2490MF
+vendor: Konica Minolta
+slug: konica-minolta-bizhub-c10-magicolor-2490mf
+credentials:
+  - username: ""
+    password: MagiMFP
+    role: Administrator
+    service: http
+    source: http://www.kn.nl/data/handleiding/182185/Reference%20Guide%20Magicolor%202490MF.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Konica%20Minolta

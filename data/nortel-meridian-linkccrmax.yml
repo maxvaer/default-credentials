@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Meridian Link/CCR/Max
+vendor: Nortel
+slug: nortel-meridian-linkccrmax
+credentials:
+  - username: disttech
+    password: disttech
+  - username: disttech
+    password: etas
+  - username: ccrusr
+    password: ccrusr
+  - username: service
+    password: smile
+  - username: mlusr
+    password: mlusr
+  - username: maint
+    password: maint
+  - username: trmcnfg
+    password: trmcnfg
+  - username: disttech
+    password: 4tas
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Peribit
+vendor: Juniper
+slug: juniper-peribit
+credentials:
+  - username: admin
+    password: peribit
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Juniper

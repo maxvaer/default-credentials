@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Packard Bell
+slug: packard-bell-pc-bios
+credentials:
+  - username: N/A
+    password: bell9
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Packard%20Bell

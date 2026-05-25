@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: 3COM
+slug: 3com-router
+credentials:
+  - username: ""
+    password: ""
+    versions:
+      - 3000/5000 Series
+    role: Administrator
+    notes: 3COM Solution ID 3KB6942
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

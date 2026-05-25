@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HSE
+vendor: Cisco
+slug: cisco-hse
+credentials:
+  - username: root
+    password: blender
+    role: Administrator
+  - username: hsa
+    password: hsadb
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

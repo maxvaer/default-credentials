@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebGUI
+vendor: Rizen
+slug: rizen-webgui
+credentials:
+  - username: Admin
+    password: 123qwe
+    role: Administrator
+    source: http://freshmeat.net/projects/webgui/
+sources:
+  - https://cirt.net/passwords/?vendor=Rizen

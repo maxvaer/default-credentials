@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Aficio
+vendor: Ricoh
+slug: ricoh-aficio
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - 3035, 3228, 2075
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Ricoh

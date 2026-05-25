@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: (All)
+vendor: Aironet
+slug: aironet-all
+credentials:
+  - username: (blank)
+    password: ""
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Aironet

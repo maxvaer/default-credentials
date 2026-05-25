@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Groupwise 5.5 Enhancement Pack
+vendor: Novell
+slug: novell-groupwise-55-enhancement-pack
+credentials:
+  - username: servlet
+    password: manager
+sources:
+  - https://cirt.net/passwords/?vendor=Novell

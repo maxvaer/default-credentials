@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RAS
+vendor: Patton
+slug: patton-ras
+credentials:
+  - username: superuser
+    password: superuser
+    versions:
+      - "2"
+  - username: monitor
+    password: monitor
+    versions:
+      - "2"
+sources:
+  - https://cirt.net/passwords/?vendor=Patton

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 320/360 VoIP Business Phone
+vendor: Snom
+slug: snom-320360-voip-business-phone
+credentials:
+  - username: Administrator
+    password: "0000"
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Snom

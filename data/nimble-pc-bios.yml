@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Nimble
+slug: nimble-pc-bios
+credentials:
+  - username: N/A
+    password: xdfk9874t3
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Nimble

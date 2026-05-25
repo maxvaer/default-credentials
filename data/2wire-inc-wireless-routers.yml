@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Routers
+vendor: 2Wire, Inc.
+slug: 2wire-inc-wireless-routers
+credentials:
+  - username: http
+    password: ""
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=2Wire%2C%20Inc.

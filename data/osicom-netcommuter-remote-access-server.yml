@@ -1,0 +1,27 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NETCommuter Remote Access Server
+vendor: Osicom
+slug: osicom-netcommuter-remote-access-server
+credentials:
+  - username: sysadm
+    password: sysadm
+    role: Administrator
+    service: telnet
+  - username: Manager
+    password: Manager
+    role: Administrator
+    service: telnet
+  - username: guest
+    password: guest
+    role: User
+    service: telnet
+  - username: echo
+    password: echo
+    role: User
+    service: telnet
+  - username: debug
+    password: d.e.b.u.g
+    role: User
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Osicom

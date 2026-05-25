@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VP-ASP Shopping Cart
+vendor: VPASP
+slug: vpasp-vp-asp-shopping-cart
+credentials:
+  - username: vpasp
+    password: vpasp
+    role: Administrator
+    service: http
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=VPASP

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NAS (Multiple)
+vendor: QNAP
+slug: qnap-nas-multiple
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: https://www.qnap-singapore.com/faqs/forgot-admin-username-and-password/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=QNAP

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 500GB ETHERNET DISK MINI
+vendor: LaCie
+slug: lacie-500gb-ethernet-disk-mini
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=LaCie

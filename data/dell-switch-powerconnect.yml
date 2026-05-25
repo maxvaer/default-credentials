@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Switch PowerConnect
+vendor: Dell
+slug: dell-switch-powerconnect
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

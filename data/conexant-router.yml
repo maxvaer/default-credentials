@@ -1,0 +1,21 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Conexant
+slug: conexant-router
+credentials:
+  - username: admin
+    password: epicrouter
+    role: Administrator
+  - username: admin
+    password: amigosw1
+    role: Administrator
+    notes: Distributed by Amigo
+  - username: admin
+    password: password
+    role: Administrator
+  - username: admin
+    password: conexant
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Conexant

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Video Surveillance Manager (VSM)
+vendor: Cisco
+slug: cisco-video-surveillance-manager-vsm
+credentials:
+  - username: root
+    password: secur4u
+    role: Administrator
+    source: http://www.cisco.com/c/en/us/td/docs/security/physical_security/video_surveillance/network/vsm/6_3/user_guide/cvsm_6_3/overview.html#wp1035089
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

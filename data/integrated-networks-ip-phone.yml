@@ -1,0 +1,25 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP Phone
+vendor: Integrated Networks
+slug: integrated-networks-ip-phone
+credentials:
+  - username: Administrator
+    password: "19750407"
+    versions:
+      - IN1002
+    role: Administrator
+    service: http
+  - username: Administrator
+    password: "12345678"
+    versions:
+      - IN1002
+    role: Administrator
+    service: http
+  - username: Administrator
+    password: "1234"
+    versions:
+      - IN1002
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Integrated%20Networks

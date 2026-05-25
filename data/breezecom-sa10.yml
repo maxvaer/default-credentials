@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SA10
+vendor: Breezecom
+slug: breezecom-sa10
+credentials:
+  - username: (blank)
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=Breezecom

@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WRG614
+vendor: Netgear
+slug: netgear-wrg614
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+  - username: admin
+    password: admin
+    versions:
+      - "6"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

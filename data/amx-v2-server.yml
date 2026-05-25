@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: V2 Server
+vendor: AMX
+slug: amx-v2-server
+credentials:
+  - username: Administrator
+    password: vision2
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

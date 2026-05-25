@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SunOS
+vendor: Sun
+slug: sun-sunos
+credentials:
+  - username: root
+    password: t00lk1t
+    role: Administrator
+    notes: Default root password set by the Solaris Security Toolkit (JASS) v0.3 toolkit upon execution of the default hardening scripts.
+sources:
+  - https://cirt.net/passwords/?vendor=Sun

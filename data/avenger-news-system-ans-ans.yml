@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ANS
+vendor: Avenger News System (ANS)
+slug: avenger-news-system-ans-ans
+credentials:
+  - username: ""
+    password: Administrative
+    service: http
+    notes: "default string: admin:aaLR8vE.jjhss:root@127.0.0.1pass file is located at ans_data/ans.passwd (relative to ans.pl location)"
+sources:
+  - https://cirt.net/passwords/?vendor=Avenger%20News%20System%20(ANS)

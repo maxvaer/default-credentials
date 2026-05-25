@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NessusWeb
+vendor: Chuming Chen
+slug: chuming-chen-nessusweb
+credentials:
+  - username: administrator
+    password: adminpass
+    role: Administrator
+    service: http
+    notes: Located at /NessusWeb
+sources:
+  - https://cirt.net/passwords/?vendor=Chuming%20Chen

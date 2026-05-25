@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NetMRI
+vendor: Netcordia
+slug: netcordia-netmri
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Netcordia

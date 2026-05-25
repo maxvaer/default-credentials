@@ -1,0 +1,16 @@
+product: 10/100 Print Server
+vendor: Zebra Technologies
+slug: zebra-technologies-10100-print-server
+aliases: [zebranet 10/100]
+category: iot
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    service: http
+    notes: Factory default for the ZebraNet 10/100 internal print server web admin.
+    source: https://www.zebra.com/content/dam/external-dam/knowledge-base/000016127/ZebraNet%20Password.pdf
+    verified: true
+sources:
+  - https://www.zebra.com/content/dam/external-dam/knowledge-base/000016127/ZebraNet%20Password.pdf
+  - https://cirt.net/passwords/?vendor=Zebra%20Technologies

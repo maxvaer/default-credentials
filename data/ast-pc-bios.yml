@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: AST
+slug: ast-pc-bios
+credentials:
+  - username: N/A
+    password: SnuFG5
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=AST

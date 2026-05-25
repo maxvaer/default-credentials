@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Honeywall
+vendor: Honeynet Project
+slug: honeynet-project-honeywall
+credentials:
+  - username: root
+    password: honey
+    versions:
+      - roo (1.2)
+    role: Administrator
+  - username: roo
+    password: honey
+    versions:
+      - roo (1.2)
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Honeynet%20Project

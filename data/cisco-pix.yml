@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PIX
+vendor: Cisco
+slug: cisco-pix
+credentials:
+  - username: N/A
+    password: cisco
+    role: UID = pix
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

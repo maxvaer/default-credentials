@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cisco Unity
+vendor: Cisco
+slug: cisco-cisco-unity
+credentials:
+  - username: EAdmin<systemid>
+    password: ""
+  - username: UNITY_<servername>
+    password: ""
+  - username: UAMIS_<servername>
+    password: ""
+  - username: UOMNI_<servername>
+    password: ""
+  - username: UVPIM_<servername>
+    password: ""
+  - username: ESubscriber
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

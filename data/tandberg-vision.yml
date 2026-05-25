@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vision
+vendor: Tandberg
+slug: tandberg-vision
+credentials:
+  - username: ""
+    password: GWrv
+    versions:
+      - 5000/2500/2000/800
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Tandberg

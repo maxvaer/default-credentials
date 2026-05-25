@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: StoreOnce
+vendor: Hewlett-Packard
+slug: hewlett-packard-storeonce
+credentials:
+  - username: HPSupport
+    password: badg3r5
+    role: Administrator
+    service: ssh
+    notes: "Also known as HP D2D. More info: http://www.securityweek.com/hp-confirms-backdoor-storeonce-backup-product-line"
+    source: http://www.lolware.net/hpstorage.html
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

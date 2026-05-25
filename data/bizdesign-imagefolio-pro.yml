@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ImageFolio Pro
+vendor: BizDesign
+slug: bizdesign-imagefolio-pro
+credentials:
+  - username: Admin
+    password: ImageFolio
+    versions:
+      - "2.2"
+    role: Administrator
+    service: http
+    notes: default admin page is:/cgi-bin/admin/admin.cgi
+sources:
+  - https://cirt.net/passwords/?vendor=BizDesign

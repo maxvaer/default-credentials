@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CiscoWorks 2000
+vendor: Cisco
+slug: cisco-ciscoworks-2000
+credentials:
+  - username: guest
+    password: ""
+    role: User
+  - username: admin
+    password: cisco
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

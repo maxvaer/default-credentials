@@ -1,0 +1,10 @@
+product: IQInvision Camera
+vendor: Iqinvision
+slug: iqinvision-iqinvision-camera
+credentials:
+  - username: root
+    password: system
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/iqinvision/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/iqinvision/ftp_default_creds.py

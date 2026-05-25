@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ThinWeb Manager (MSS-VIA)
+vendor: Lantronix
+slug: lantronix-thinweb-manager-mss-via
+credentials:
+  - username: ""
+    password: access
+    versions:
+      - "1.0"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Lantronix

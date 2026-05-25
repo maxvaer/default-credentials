@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VPN Series
+vendor: Zyxel
+slug: zyxel-vpn-series
+credentials:
+  - username: zyfwp
+    password: PrOw!aN_fXp
+    versions:
+      - ZLD V4.60
+    role: Administrator
+    service: http
+    notes: CVE-2020-29583
+    source: https://www.zyxel.com/support/CVE-2020-29583.shtml
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Zyxel

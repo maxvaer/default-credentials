@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MKi9100
+vendor: Parrot
+slug: parrot-mki9100
+credentials:
+  - username: ""
+    password: "0000"
+    notes: Pairing Code
+sources:
+  - https://cirt.net/passwords/?vendor=Parrot

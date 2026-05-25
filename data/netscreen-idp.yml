@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IDP
+vendor: Netscreen
+slug: netscreen-idp
+credentials:
+  - username: admin
+    password: netscreen
+    versions:
+      - 2.0p1
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Netscreen

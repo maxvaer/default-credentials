@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: phpAddressBook
+vendor: CoronaMatrix
+slug: coronamatrix-phpaddressbook
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - "2.1"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=CoronaMatrix

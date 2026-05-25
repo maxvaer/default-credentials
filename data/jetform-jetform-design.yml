@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Jetform Design
+vendor: Jetform
+slug: jetform-jetform-design
+credentials:
+  - username: Jetform
+    password: ""
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Jetform

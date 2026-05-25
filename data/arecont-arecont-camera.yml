@@ -1,0 +1,10 @@
+product: Arecont Camera
+vendor: Arecont
+slug: arecont-arecont-camera
+credentials:
+  - username: admin
+    password: ","
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/arecont/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/arecont/ftp_default_creds.py

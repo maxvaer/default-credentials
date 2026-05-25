@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SRW224
+vendor: Linksys
+slug: linksys-srw224
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    notes: "Default management URL: http://192.168.1.254"
+sources:
+  - https://cirt.net/passwords/?vendor=Linksys

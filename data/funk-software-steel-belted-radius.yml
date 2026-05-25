@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Steel Belted Radius
+vendor: Funk Software
+slug: funk-software-steel-belted-radius
+credentials:
+  - username: admin
+    password: radius
+    versions:
+      - "450"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Funk%20Software

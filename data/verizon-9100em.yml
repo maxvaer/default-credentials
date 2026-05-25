@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 9100EM
+vendor: Verizon
+slug: verizon-9100em
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    notes: The router password may have been changed to the serial number of the router
+    source: http://www22.verizon.com/Support/Residential/Internet/fiosinternet/networking/setup/vz9100em/124043.htm
+sources:
+  - https://cirt.net/passwords/?vendor=Verizon

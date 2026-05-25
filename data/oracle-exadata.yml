@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Exadata
+vendor: Oracle
+slug: oracle-exadata
+credentials:
+  - username: ilom-admin
+    password: ilom-admin
+    role: Administrator
+    source: http://seclists.org/fulldisclosure/2012/Nov/229
+    verified: true
+  - username: ilom-operator
+    password: ilom-operator
+    role: Operator
+    source: http://seclists.org/fulldisclosure/2012/Nov/229
+    verified: true
+  - username: nm2user
+    password: nm2user
+    role: User
+    source: http://seclists.org/fulldisclosure/2012/Nov/229
+    verified: true
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

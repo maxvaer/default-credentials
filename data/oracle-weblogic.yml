@@ -1,0 +1,22 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebLogic
+vendor: Oracle
+slug: oracle-weblogic
+credentials:
+  - username: system
+    password: password
+    role: Administrator
+    service: http
+    notes: Login located at /console
+  - username: weblogic
+    password: weblogic
+    role: Administrator
+    service: http
+    notes: Login located at /console
+  - username: weblogic
+    password: weblogic
+    versions:
+      - 9.0 Beta (Diablo)
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

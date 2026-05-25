@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PIX FIREWALL
+vendor: Cisco
+slug: cisco-pix-firewall
+credentials:
+  - username: ""
+    password: cisco
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

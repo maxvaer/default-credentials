@@ -1,0 +1,28 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IRIS
+vendor: Digital Equipment
+slug: digital-equipment-iris
+credentials:
+  - username: accounting
+    password: accounting
+    role: Administrator
+  - username: boss
+    password: boss
+    role: Administrator
+  - username: demo
+    password: demo
+    role: User
+  - username: manager
+    password: manager
+    role: Administrator
+  - username: PDP11
+    password: PDP11
+    role: User
+  - username: PDP8
+    password: PDP8
+    role: User
+  - username: software
+    password: software
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

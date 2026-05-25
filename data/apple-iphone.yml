@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: iPhone
+vendor: Apple
+slug: apple-iphone
+credentials:
+  - username: root
+    password: alpine
+    role: Administrator
+  - username: mobile
+    password: dottie
+sources:
+  - https://cirt.net/passwords/?vendor=Apple

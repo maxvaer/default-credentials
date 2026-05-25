@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IQeye
+vendor: IQinVision
+slug: iqinvision-iqeye
+credentials:
+  - username: root
+    password: system
+    versions:
+      - 510, 511 and 700 Series
+    role: Administrator
+    source: http://www.iqeye.com/iqeye/images/uploads/File/manuals/Quick-Install.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=IQinVision

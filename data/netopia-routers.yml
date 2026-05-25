@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: routers
+vendor: Netopia
+slug: netopia-routers
+credentials:
+  - username: factory
+    password: (see note)
+    role: Administrator
+    service: telnet
+    notes: Factory password can be generated with linked password.
+    source: http://packetstormsecurity.org/files/91948/Netopia-Routers-Factory-Password-Generator.html
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Netopia

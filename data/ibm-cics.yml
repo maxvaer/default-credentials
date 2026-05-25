@@ -1,0 +1,27 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CICS
+vendor: IBM
+slug: ibm-cics
+credentials:
+  - username: SYSA
+    password: SYSA
+  - username: PROG
+    password: PROG
+  - username: OPER
+    password: OPER
+  - username: $SRV
+    password: $SRV
+  - username: VCSRV
+    password: VCSRV
+  - username: PRODCICS
+    password: PRODCICS
+  - username: POST
+    password: BASE
+  - username: CICSUSER
+    password: CISSUS
+  - username: DBDCCICS
+    password: DBDCCIC
+  - username: FORSE
+    password: FORSE
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

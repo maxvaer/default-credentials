@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: XTM
+vendor: WatchGuard
+slug: watchguard-xtm
+credentials:
+  - username: admin
+    password: readwrite
+    role: Administrator
+    service: http
+    source: http://www.watchguard.com/help/docs/wsm/xtm_11/en-us/content/en-us/basicadmin/factory_default_about_c.html
+    verified: true
+  - username: status
+    password: readonly
+    role: Restricted User
+    service: http
+    source: http://www.watchguard.com/help/docs/wsm/xtm_11/en-us/content/en-us/basicadmin/factory_default_about_c.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=WatchGuard

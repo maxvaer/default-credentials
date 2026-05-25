@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ADSL Routers
+vendor: Microcom
+slug: microcom-adsl-routers
+credentials:
+  - username: admin
+    password: epicrouter
+    role: Administrator
+  - username: user
+    password: password
+    role: User
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Microcom

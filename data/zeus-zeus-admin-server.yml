@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Zeus Admin Server
+vendor: Zeus
+slug: zeus-zeus-admin-server
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - 4.1r2
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Zeus

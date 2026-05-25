@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Rapier G6 Switch
+vendor: Allied Telesyn
+slug: allied-telesyn-rapier-g6-switch
+credentials:
+  - username: ""
+    password: manager
+    role: friend
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Allied%20Telesyn

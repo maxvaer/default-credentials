@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FM2008
+vendor: Asante
+slug: asante-fm2008
+credentials:
+  - username: superuser
+    password: asante
+    versions:
+      - "01.06"
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Asante

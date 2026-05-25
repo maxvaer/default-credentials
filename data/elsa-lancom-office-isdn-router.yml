@@ -1,0 +1,20 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LANCom Office ISDN Router
+vendor: Elsa
+slug: elsa-lancom-office-isdn-router
+credentials:
+  - username: N/A
+    password: cisco
+    versions:
+      - 800/1000/1100
+    role: Administrator
+    service: telnet
+  - username: N/A
+    password: ""
+    versions:
+      - 800/1000/1100
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Elsa

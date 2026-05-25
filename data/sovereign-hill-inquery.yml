@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: InQuery
+vendor: Sovereign Hill
+slug: sovereign-hill-inquery
+credentials:
+  - username: Admin
+    password: shs
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Sovereign%20Hill

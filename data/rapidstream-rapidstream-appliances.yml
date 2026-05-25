@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RapidStream Appliances
+vendor: RapidStream
+slug: rapidstream-rapidstream-appliances
+credentials:
+  - username: rsadmin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=RapidStream

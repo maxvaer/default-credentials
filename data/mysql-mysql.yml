@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MySQL
+vendor: MySQL
+slug: mysql-mysql
+credentials:
+  - username: root
+    password: ""
+    role: Administrator
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=MySQL

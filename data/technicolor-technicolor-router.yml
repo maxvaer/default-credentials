@@ -1,0 +1,10 @@
+product: Technicolor Router
+vendor: Technicolor
+slug: technicolor-technicolor-router
+credentials:
+  - username: admin
+    password: admin,admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/technicolor/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/technicolor/ftp_default_creds.py

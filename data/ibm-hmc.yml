@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HMC
+vendor: IBM
+slug: ibm-hmc
+credentials:
+  - username: root
+    password: passw0rd
+    role: Administrator
+    source: http://pic.dhe.ibm.com/infocenter/powersys/v3r1m5/index.jsp?topic=/iphai_p5/whychgprepwds.htm
+  - username: hscroot
+    password: abc123
+    role: Administrator
+    source: http://pic.dhe.ibm.com/infocenter/powersys/v3r1m5/index.jsp?topic=/iphai_p5/whychgprepwds.htm
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

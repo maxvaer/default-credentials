@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Passport 8000 Series Switch
+vendor: Nortel
+slug: nortel-passport-8000-series-switch
+credentials:
+  - username: ""
+    password: ro
+    role: Read Only
+  - username: ""
+    password: rw
+    role: Read-Write
+  - username: ""
+    password: rwa
+    role: Read-Write-All
+  - username: ""
+    password: l1
+    role: Level 1
+  - username: ""
+    password: l2
+    role: Level 2
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

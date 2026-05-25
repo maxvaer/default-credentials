@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: eZ Publish
+vendor: eZ Systems
+slug: ez-systems-ez-publish
+credentials:
+  - username: admin
+    password: publish
+    role: Administrator
+    service: http
+    source: https://doc.ez.no/eZ-Publish/User-manual/4.x/The-administration-interface/The-login-page
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=eZ%20Systems

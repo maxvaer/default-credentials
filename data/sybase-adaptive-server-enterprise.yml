@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Adaptive Server Enterprise
+vendor: Sybase
+slug: sybase-adaptive-server-enterprise
+credentials:
+  - username: 12.x
+    password: ""
+    role: Multi
+    notes: sa
+sources:
+  - https://cirt.net/passwords/?vendor=Sybase

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vigor2200USB
+vendor: Draytek Corp
+slug: draytek-corp-vigor2200usb
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Draytek%20Corp

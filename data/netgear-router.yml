@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Netgear
+slug: netgear-router
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - DG814
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

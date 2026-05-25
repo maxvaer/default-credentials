@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Web Help Desk
+vendor: SolarWinds
+slug: solarwinds-web-help-desk
+credentials:
+  - username: whd
+    password: whd
+    role: PostgreSQL
+    source: http://www.solarwinds.com/documentation/WebHelpDesk/docs/WHDAdminGuide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=SolarWinds

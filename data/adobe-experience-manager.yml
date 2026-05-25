@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Experience Manager
+vendor: Adobe
+slug: adobe-experience-manager
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: https://helpx.adobe.com/experience-manager/using/datasourcepool.html
+sources:
+  - https://cirt.net/passwords/?vendor=Adobe

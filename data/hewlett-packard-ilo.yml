@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: iLo
+vendor: Hewlett-Packard
+slug: hewlett-packard-ilo
+credentials:
+  - username: Admin
+    password: Admin
+    role: Administrator
+    service: http
+  - username: Oper
+    password: Oper
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

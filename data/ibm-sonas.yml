@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SONAS
+vendor: IBM
+slug: ibm-sonas
+credentials:
+  - username: USERID
+    password: PASSWORD
+    source: http://pic.dhe.ibm.com/infocenter/sonasic/sonas1ic/index.jsp?topic=%2Fcom.ibm.sonas.doc%2Fcreate_sol.html
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

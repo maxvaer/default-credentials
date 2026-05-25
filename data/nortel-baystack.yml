@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BayStack
+vendor: Nortel
+slug: nortel-baystack
+credentials:
+  - username: ""
+    password: secure
+    versions:
+      - 310/303
+    role: Administrator
+  - username: ""
+    password: ""
+    versions:
+      - 310/303
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

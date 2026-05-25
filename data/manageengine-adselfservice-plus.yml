@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ADSelfService Plus
+vendor: ManageEngine
+slug: manageengine-adselfservice-plus
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://www.manageengine.com/products/self-service-password/help/admin-guide/index.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=ManageEngine

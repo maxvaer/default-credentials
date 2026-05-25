@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Volition
+vendor: 3M
+slug: 3m-volition
+credentials:
+  - username: volition
+    password: ""
+    versions:
+      - VOL-0215
+    role: Administrator
+    source: http://multimedia.3m.com/mws/mediawebserver?6666660Zjcf6lVs6EVs666xa9COrrrrQ-
+sources:
+  - https://cirt.net/passwords/?vendor=3M

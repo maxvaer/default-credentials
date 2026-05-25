@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebOffice
+vendor: Polycom
+slug: polycom-weboffice
+credentials:
+  - username: ""
+    password: ACCORD
+    versions:
+      - 7.0.1
+    role: Administrator
+    source: http://www.polycom.com/common/pw_cmp_updateDocKeywords/0,1687,6312,00.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Polycom

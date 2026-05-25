@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Converge
+vendor: ClearOne Communications
+slug: clearone-communications-converge
+credentials:
+  - username: ClearOne
+    password: RAV
+    versions:
+      - 560/590
+    role: Administrator
+    service: http
+    source: http://www.clearone.com/uploads/resource/800_153_560_Rev1_0_Converge560_590Man-0.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=ClearOne%20Communications

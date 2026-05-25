@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Kentico CMS for ASP.NET
+vendor: Kentico Software
+slug: kentico-software-kentico-cms-for-aspnet
+credentials:
+  - username: administrator
+    password: ""
+    role: Administrator
+    source: http://www.kentico.com/downloads/kenticocms_quickguide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Kentico%20Software

@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SSL VPN
+vendor: Barracuda
+slug: barracuda-ssl-vpn
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://www.barracudanetworks.com/ns/downloads/Quick_Start_Guides/QSG_Barracuda_SSLVPN_US.pdf
+  - username: ssladmin
+    password: ssladmin
+    role: Administrator
+    service: http
+    notes: Via WAN interface.
+    source: http://www.barracudanetworks.com/ns/downloads/Quick_Start_Guides/QSG_Barracuda_SSLVPN_US.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Barracuda

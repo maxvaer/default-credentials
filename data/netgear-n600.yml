@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: N600
+vendor: Netgear
+slug: netgear-n600
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

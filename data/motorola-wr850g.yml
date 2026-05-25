@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WR850G
+vendor: Motorola
+slug: motorola-wr850g
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Motorola

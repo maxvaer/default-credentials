@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PICK O/S
+vendor: Semaphore
+slug: semaphore-pick-os
+credentials:
+  - username: DESQUETOP
+    password: N/A
+  - username: DS
+    password: N/A
+  - username: DSA
+    password: N/A
+  - username: PHANTOM
+    password: N/A
+sources:
+  - https://cirt.net/passwords/?vendor=Semaphore

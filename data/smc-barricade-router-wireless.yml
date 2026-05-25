@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Barricade Router (wireless)
+vendor: SMC
+slug: smc-barricade-router-wireless
+credentials:
+  - username: ""
+    password: ""
+    versions:
+      - 7004VWBR
+    role: Administrator
+    notes: To reset power press reset button on back panel.  To reset password and defaults, press and hold reset button for at least five seconds -- all front pannel LEDs will come on when unit is reset.  Default router IP address is "192.168.2.1" or "192.168.2.1:88"  There is no field for User ID, leave the password field blank and select the "LOGIN" button.
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=SMC

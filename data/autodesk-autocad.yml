@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Autocad
+vendor: Autodesk
+slug: autodesk-autocad
+credentials:
+  - username: autocad
+    password: autocad
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Autodesk

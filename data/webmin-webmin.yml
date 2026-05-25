@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Webmin
+vendor: Webmin
+slug: webmin-webmin
+credentials:
+  - username: admin
+    password: hp.com
+    role: Administrator
+    service: http
+    notes: This is for the HP-UX default install of Webmin.
+sources:
+  - https://cirt.net/passwords/?vendor=Webmin

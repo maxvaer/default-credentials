@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Various
+vendor: Motorola
+slug: motorola-various
+credentials:
+  - username: service
+    password: smile
+  - username: setup
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=Motorola

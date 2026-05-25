@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Fastwire Bank Transfer
+vendor: Fastwire
+slug: fastwire-fastwire-bank-transfer
+credentials:
+  - username: fastwire
+    password: fw
+sources:
+  - https://cirt.net/passwords/?vendor=Fastwire

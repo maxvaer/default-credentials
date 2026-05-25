@@ -1,0 +1,67 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: AMI
+slug: ami-pc-bios
+credentials:
+  - username: N/A
+    password: AM
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI
+    role: Administrator
+    service: console
+  - username: N/A
+    password: A.M.I
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI_SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI?SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: aammii
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI!SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI.KEY
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI.KEZ
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMI~
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMIPSWD
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AMISETUP
+    role: Administrator
+    service: console
+  - username: N/A
+    password: BIOSPASS
+    role: Administrator
+    service: console
+  - username: N/A
+    password: CMOSPWD
+    role: Administrator
+    service: console
+  - username: N/A
+    password: HEWITT RAND
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=AMI

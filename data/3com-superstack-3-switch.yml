@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Superstack 3 switch
+vendor: 3COM
+slug: 3com-superstack-3-switch
+credentials:
+  - username: recover
+    password: recover
+    versions:
+      - "4900"
+    role: Administrator
+    service: console
+    source: http://support.3com.com/infodeli/tools/switches/ss3/4900/dha1770-0aaa04/htm/support/problemsolving/cliproblems.htm
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

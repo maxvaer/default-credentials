@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ACEswitch
+vendor: Alteon
+slug: alteon-aceswitch
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 180e
+    role: Administrator
+    service: http
+  - username: admin
+    password: ""
+    versions:
+      - 180e
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Alteon

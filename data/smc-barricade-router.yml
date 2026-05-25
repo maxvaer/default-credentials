@@ -1,0 +1,21 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Barricade Router
+vendor: SMC
+slug: smc-barricade-router
+credentials:
+  - username: Admin
+    password: Barricade
+    role: Administrator
+  - username: ""
+    password: "0000"
+    versions:
+      - 7004ABR
+    role: Administrator
+  - username: ""
+    password: smcadmin
+    versions:
+      - 7004VBR V.2
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=SMC

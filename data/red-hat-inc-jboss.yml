@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: JBOSS
+vendor: Red Hat, Inc
+slug: red-hat-inc-jboss
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: http://docs.jboss.org/jbossas/guides/installguide/r1/en/html_single/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Red%20Hat%2C%20Inc

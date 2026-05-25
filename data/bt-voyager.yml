@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Voyager
+vendor: BT
+slug: bt-voyager
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - "240"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=BT

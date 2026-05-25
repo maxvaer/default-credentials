@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TaskFreak
+vendor: Stan Ozier
+slug: stan-ozier-taskfreak
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - 0.6.4
+    role: Administrator
+    service: http
+    source: http://taskfreak.com/
+sources:
+  - https://cirt.net/passwords/?vendor=Stan%20Ozier

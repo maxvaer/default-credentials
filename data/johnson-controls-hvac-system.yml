@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HVAC System
+vendor: Johnson Controls
+slug: johnson-controls-hvac-system
+credentials:
+  - username: johnson
+    password: control
+sources:
+  - https://cirt.net/passwords/?vendor=Johnson%20Controls

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Safecom
+slug: safecom-router
+credentials:
+  - username: admin
+    password: epicrouter
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Safecom

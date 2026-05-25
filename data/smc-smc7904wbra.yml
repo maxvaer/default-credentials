@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SMC7904WBRA
+vendor: SMC
+slug: smc-smc7904wbra
+credentials:
+  - username: ""
+    password: smcadmin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=SMC

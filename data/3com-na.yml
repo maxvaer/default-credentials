@@ -1,0 +1,28 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: N/A
+vendor: 3COM
+slug: 3com-na
+credentials:
+  - username: monitor
+    password: monitor
+    service: telnet
+  - username: adm
+    password: ""
+    service: telnet
+  - username: admin
+    password: synnet
+    service: telnet
+  - username: write
+    password: synnet
+    service: telnet
+  - username: security
+    password: security
+    service: telnet
+  - username: manager
+    password: manager
+    service: telnet
+  - username: read
+    password: synnet
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

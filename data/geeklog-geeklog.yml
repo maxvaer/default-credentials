@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Geeklog
+vendor: Geeklog
+slug: geeklog-geeklog
+credentials:
+  - username: username
+    password: password
+    versions:
+      - 1.3.x
+sources:
+  - https://cirt.net/passwords/?vendor=Geeklog

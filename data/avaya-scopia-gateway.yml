@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Scopia Gateway
+vendor: Avaya
+slug: avaya-scopia-gateway
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+    source: https://downloads.avaya.com/css/P8/documents/100181785
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

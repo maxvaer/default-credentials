@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: US Robotics ADSL Router
+vendor: 3COM
+slug: 3com-us-robotics-adsl-router
+credentials:
+  - username: ""
+    password: "12345"
+    versions:
+      - "8550"
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

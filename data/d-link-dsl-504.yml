@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSL-504
+vendor: D-Link
+slug: d-link-dsl-504
+credentials:
+  - username: ""
+    password: private
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

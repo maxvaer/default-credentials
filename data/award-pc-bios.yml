@@ -1,0 +1,223 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: AWARD
+slug: award-pc-bios
+credentials:
+  - username: N/A
+    password: setup
+    role: Administrator
+    service: console
+  - username: N/A
+    password: djonet
+    role: Administrator
+    service: console
+  - username: N/A
+    password: efmukl
+    role: Administrator
+    service: console
+  - username: N/A
+    password: g6PJ
+    role: Administrator
+    service: console
+  - username: N/A
+    password: h6BB
+    role: Administrator
+    service: console
+  - username: N/A
+    password: HELGA-S
+    role: Administrator
+    service: console
+  - username: N/A
+    password: HEWITT RAND
+    role: Administrator
+    service: console
+  - username: N/A
+    password: HLT
+    role: Administrator
+    service: console
+  - username: N/A
+    password: j09F
+    role: Administrator
+    service: console
+  - username: N/A
+    password: j322
+    role: Administrator
+    service: console
+  - username: N/A
+    password: j64
+    role: Administrator
+    service: console
+  - username: N/A
+    password: lkw peter
+    role: Administrator
+    service: console
+  - username: N/A
+    password: PASSWORD
+    role: Administrator
+    service: console
+  - username: N/A
+    password: SER
+    role: Administrator
+    service: console
+  - username: N/A
+    password: ""
+    role: CONDO
+    service: console
+  - username: N/A
+    password: SKY_FOX
+    role: Administrator
+    service: console
+  - username: N/A
+    password: SWITCHES_SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: Sxyz
+    role: Administrator
+    service: console
+  - username: N/A
+    password: SZYX
+    role: Administrator
+    service: console
+  - username: N/A
+    password: t0ch20x
+    role: Administrator
+    service: console
+  - username: N/A
+    password: t0ch88
+    role: Administrator
+    service: console
+  - username: N/A
+    password: TTPTHA
+    role: Administrator
+    service: console
+  - username: N/A
+    password: TzqF
+    role: Administrator
+    service: console
+  - username: N/A
+    password: wodj
+    role: Administrator
+    service: console
+  - username: N/A
+    password: ZAAADA
+    role: Administrator
+    service: console
+  - username: N/A
+    password: zbaaaca
+    role: Administrator
+    service: console
+  - username: N/A
+    password: zjaaadc
+    role: Administrator
+    service: console
+  - username: N/A
+    password: aLLy
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AWARD_SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: SW_AWARD
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AWARD?SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: lkwpeter
+    role: Administrator
+    service: console
+  - username: N/A
+    password: j262
+    role: Administrator
+    service: console
+  - username: N/A
+    password: j256
+    role: Administrator
+    service: console
+  - username: N/A
+    password: ?award
+    role: Administrator
+    service: console
+  - username: N/A
+    password: "1322222"
+    role: Administrator
+    service: console
+  - username: N/A
+    password: "256256"
+    role: Administrator
+    service: console
+  - username: N/A
+    password: "589589"
+    role: Administrator
+    service: console
+  - username: N/A
+    password: "589721"
+    role: Administrator
+    service: console
+  - username: N/A
+    password: admin
+    role: Administrator
+    service: console
+  - username: N/A
+    password: alfarome
+    role: Administrator
+    service: console
+  - username: N/A
+    password: Award
+    role: Administrator
+    service: console
+  - username: N/A
+    password: aPAf
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AWARD SW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: award.sw
+    role: Administrator
+    service: console
+  - username: N/A
+    password: award_?
+    role: Administrator
+    service: console
+  - username: N/A
+    password: award_ps
+    role: Administrator
+    service: console
+  - username: N/A
+    password: AWARD_PW
+    role: Administrator
+    service: console
+  - username: N/A
+    password: awkward
+    role: Administrator
+    service: console
+  - username: N/A
+    password: BIOS
+    role: Administrator
+    service: console
+  - username: N/A
+    password: biosstar
+    role: Administrator
+    service: console
+  - username: N/A
+    password: biostar
+    role: Administrator
+    service: console
+  - username: N/A
+    password: CONCAT
+    role: Administrator
+    service: console
+  - username: N/A
+    password: condo
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=AWARD

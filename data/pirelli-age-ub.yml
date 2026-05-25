@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Age UB
+vendor: Pirelli
+slug: pirelli-age-ub
+credentials:
+  - username: admin
+    password: microbusiness
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Pirelli

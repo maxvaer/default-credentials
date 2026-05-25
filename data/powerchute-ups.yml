@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: UPS
+vendor: Powerchute
+slug: powerchute-ups
+credentials:
+  - username: pwrchute
+    password: pwrchute
+sources:
+  - https://cirt.net/passwords/?vendor=Powerchute

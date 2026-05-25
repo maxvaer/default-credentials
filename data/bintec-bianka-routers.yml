@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Bianka Routers
+vendor: Bintec
+slug: bintec-bianka-routers
+credentials:
+  - username: admin
+    password: bintec
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Bintec

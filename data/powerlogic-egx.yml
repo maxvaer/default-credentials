@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: EGX
+vendor: POWERLOGIC
+slug: powerlogic-egx
+credentials:
+  - username: Administrator
+    password: Gateway
+    role: Administrator
+    source: http://www.merlingerin.com/C12570CB00504485/all/83A902802C60F942412570D9003ABDC1/$File/63230-319-204.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=POWERLOGIC

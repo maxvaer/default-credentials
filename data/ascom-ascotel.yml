@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ascotel
+vendor: Ascom
+slug: ascom-ascotel
+credentials:
+  - username: ""
+    password: 3ascotel
+    role: Administrator
+    source: https://pbxweb.aastra.com/extra/support/attachments/KnowledgeBase/00887/Ascotel_2050_with_AIP6400_.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Ascom

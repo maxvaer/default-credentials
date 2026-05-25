@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Access Gateway
+vendor: Citrix Systems, Inc.
+slug: citrix-systems-inc-access-gateway
+credentials:
+  - username: nsroot
+    password: nsroot
+    role: Administrator
+    source: http://support.citrix.com/proddocs/topic/access-gateway-hig-appliances/ag-using-setup-wizard-tsk.html
+  - username: root
+    password: rootadmin
+    versions:
+      - "4.6"
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Citrix%20Systems%2C%20Inc.

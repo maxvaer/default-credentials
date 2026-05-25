@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Motive Chrous
+vendor: Hewlett-Packard
+slug: hewlett-packard-motive-chrous
+credentials:
+  - username: admin
+    password: isee
+    service: http
+    notes: Port 5060
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

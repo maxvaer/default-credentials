@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Jeebles Directory
+vendor: Jeebles Technology
+slug: jeebles-technology-jeebles-directory
+credentials:
+  - username: ""
+    password: admin
+    versions:
+      - 2.9.60
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Jeebles%20Technology

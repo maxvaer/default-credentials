@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Slingshot
+vendor: TIBCO
+slug: tibco-slingshot
+credentials:
+  - username: admin
+    password: changeit
+    role: Administrator
+    service: http
+    source: https://docs.tibco.com/pub/slingshot/1.9.3/doc/pdf/TIB_slingshot_1.9.3_installation.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=TIBCO

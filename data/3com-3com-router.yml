@@ -1,0 +1,10 @@
+product: 3Com Router
+vendor: 3com
+slug: 3com-3com-router
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/3com/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/3com/ftp_default_creds.py

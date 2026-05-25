@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Firewall
+vendor: Elron
+slug: elron-firewall
+credentials:
+  - username: (hostname/ipaddress)
+    password: sysadmin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Elron

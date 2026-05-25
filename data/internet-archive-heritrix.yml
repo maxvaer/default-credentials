@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Heritrix
+vendor: Internet Archive
+slug: internet-archive-heritrix
+credentials:
+  - username: admin
+    password: letmein
+    versions:
+      - 1.6.0
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Internet%20Archive

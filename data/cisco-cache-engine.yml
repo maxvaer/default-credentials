@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CACHE ENGINE
+vendor: Cisco
+slug: cisco-cache-engine
+credentials:
+  - username: admin
+    password: diamond
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

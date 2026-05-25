@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Network Camera
+vendor: Panasonic
+slug: panasonic-network-camera
+credentials:
+  - username: admin
+    password: "12345"
+    versions:
+      - WV-NS202A
+    role: Administrator
+    service: http
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Panasonic

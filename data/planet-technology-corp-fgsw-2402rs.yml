@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FGSW-2402RS
+vendor: PLANET Technology Corp.
+slug: planet-technology-corp-fgsw-2402rs
+credentials:
+  - username: admin
+    password: ISPMODE
+    role: Administrator
+    service: serial
+  - username: admin
+    password: "[^_^]"
+    role: Administrator
+    service: serial
+    notes: This makes the admin password blank.
+sources:
+  - https://cirt.net/passwords/?vendor=PLANET%20Technology%20Corp.

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: XG1021
+vendor: Zcomax
+slug: zcomax-xg1021
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Zcomax

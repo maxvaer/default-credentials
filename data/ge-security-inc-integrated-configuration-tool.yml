@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Integrated Configuration Tool
+vendor: GE Security, Inc.
+slug: ge-security-inc-integrated-configuration-tool
+credentials:
+  - username: install
+    password: install
+    role: Administrator
+    service: http
+    source: http://www.qdigital.us/soporte/CasiRusco/Casirusco-documentation/controllers/460972001B.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=GE%20Security%2C%20Inc.

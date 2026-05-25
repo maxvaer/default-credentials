@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ultraseek
+vendor: Verity
+slug: verity-ultraseek
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Verity

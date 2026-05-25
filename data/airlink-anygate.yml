@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AnyGate
+vendor: Airlink
+slug: airlink-anygate
+credentials:
+  - username: ""
+    password: admin
+    versions:
+      - GW-200
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Airlink

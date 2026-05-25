@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RO002
+vendor: Sweex
+slug: sweex-ro002
+credentials:
+  - username: rdc123
+    password: rdc123
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Sweex

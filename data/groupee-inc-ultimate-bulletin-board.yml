@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ultimate Bulletin Board
+vendor: Groupee, Inc.
+slug: groupee-inc-ultimate-bulletin-board
+credentials:
+  - username: Admin5
+    password: 4tugboat
+    role: Administrator
+    service: http
+    notes: UBB
+sources:
+  - https://cirt.net/passwords/?vendor=Groupee%2C%20Inc.

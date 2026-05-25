@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Meridian PBX
+vendor: Nortel
+slug: nortel-meridian-pbx
+credentials:
+  - username: spcl
+    password: "0"
+    service: serial
+    notes: AUTH codes in LD 8
+  - username: login
+    password: "0000"
+    service: serial
+    notes: AUTH codes in LD 8
+  - username: spcl
+    password: "0000"
+    service: serial
+    notes: AUTH codes in LD 8
+  - username: login
+    password: "0"
+    service: serial
+    notes: AUTH codes in LD 8
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

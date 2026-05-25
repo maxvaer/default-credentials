@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NXR-ZGW-PRO/-ZRP-PRO
+vendor: AMX
+slug: amx-nxr-zgw-pro-zrp-pro
+credentials:
+  - username: Admin
+    password: "1988"
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

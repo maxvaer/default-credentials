@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Leading Edge
+slug: leading-edge-pc-bios
+credentials:
+  - username: N/A
+    password: MASTER
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Leading%20Edge

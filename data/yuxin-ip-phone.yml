@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP Phone
+vendor: Yuxin
+slug: yuxin-ip-phone
+credentials:
+  - username: User
+    password: "1234"
+    versions:
+      - YWH10/YWH100/YWH200/YWH300
+    role: Administrator
+    service: http
+  - username: User
+    password: "19750407"
+    versions:
+      - YWH10/YWH100/YWH200/YWH300
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Yuxin

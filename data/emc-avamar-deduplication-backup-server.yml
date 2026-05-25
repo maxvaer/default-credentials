@@ -1,0 +1,47 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Avamar Deduplication Backup Server
+vendor: EMC
+slug: emc-avamar-deduplication-backup-server
+credentials:
+  - username: MCUser
+    password: MCUser1
+    role: Administrator
+    service: http
+    source: https://community.emc.com/message/525389
+  - username: backuponly
+    password: backuponly1
+    service: http
+    source: https://community.emc.com/message/525389
+  - username: restoreonly
+    password: restoreonly1
+    service: http
+    source: https://community.emc.com/message/525389
+  - username: backuprestore
+    password: backuprestore1
+    service: http
+    source: https://community.emc.com/message/525389
+  - username: root
+    password: 8RttoTriz
+    service: http
+    source: https://community.emc.com/message/525389
+  - username: viewuser
+    password: viewuser1
+    role: View
+    source: https://community.emc.com/message/525389
+  - username: root
+    password: changeme
+    role: Administrator
+    service: ssh
+    source: https://community.emc.com/message/525389
+  - username: admin
+    password: changeme
+    role: Administrator
+    service: ssh
+    source: https://community.emc.com/message/525389
+  - username: dpn
+    password: changeme
+    role: Administrator
+    service: ssh
+    source: https://community.emc.com/message/525389
+sources:
+  - https://cirt.net/passwords/?vendor=EMC

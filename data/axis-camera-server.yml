@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Camera Server
+vendor: Axis
+slug: axis-camera-server
+credentials:
+  - username: root
+    password: pass
+    versions:
+      - 2100/2120/2420
+    role: Administrator
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Axis

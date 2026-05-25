@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: System 88
+vendor: Unknown
+slug: unknown-system-88
+credentials:
+  - username: test
+    password: test
+    role: User
+    service: console
+  - username: operator
+    password: operator
+    role: Administrator
+    service: console
+  - username: overseer
+    password: overseer
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Unknown

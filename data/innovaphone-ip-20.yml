@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP 20
+vendor: Innovaphone
+slug: innovaphone-ip-20
+credentials:
+  - username: admin
+    password: ip20
+    role: Administrator
+    source: http://www.annexnet.cz/New_PDF/innovaphone/gwe_manual.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Innovaphone

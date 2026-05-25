@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NB1300
+vendor: Netcomm
+slug: netcomm-nb1300
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+  - username: user
+    password: password
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Netcomm

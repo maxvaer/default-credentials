@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP2006 SIP Phone
+vendor: Telappliant
+slug: telappliant-ip2006-sip-phone
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Telappliant

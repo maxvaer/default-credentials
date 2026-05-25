@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SAN Storage
+vendor: Overland Storage
+slug: overland-storage-san-storage
+credentials:
+  - username: root
+    password: Password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Overland%20Storage

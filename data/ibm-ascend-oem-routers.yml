@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ascend OEM Routers
+vendor: IBM
+slug: ibm-ascend-oem-routers
+credentials:
+  - username: N/A
+    password: ascend
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

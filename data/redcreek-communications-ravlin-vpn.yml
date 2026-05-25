@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ravlin VPN
+vendor: Redcreek Communications
+slug: redcreek-communications-ravlin-vpn
+credentials:
+  - username: ""
+    password: "1234"
+  - username: ""
+    password: private
+    service: snmp
+    notes: SNMP read/write string is "private"
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Redcreek%20Communications

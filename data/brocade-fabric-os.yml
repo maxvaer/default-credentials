@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Fabric OS
+vendor: Brocade
+slug: brocade-fabric-os
+credentials:
+  - username: root
+    password: fibranne
+    versions:
+      - 3.x
+    role: Administrator
+  - username: admin
+    password: password
+    versions:
+      - 3.x
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Brocade

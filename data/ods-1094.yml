@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "1094"
+vendor: ODS
+slug: ods-1094
+credentials:
+  - username: ods
+    password: ods
+sources:
+  - https://cirt.net/passwords/?vendor=ODS

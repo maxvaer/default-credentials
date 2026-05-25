@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: QDI
+slug: qdi-pc-bios
+credentials:
+  - username: N/A
+    password: QDI
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=QDI

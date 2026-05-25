@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Afico 3025
+vendor: Ricoh
+slug: ricoh-afico-3025
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Ricoh

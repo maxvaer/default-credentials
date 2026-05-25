@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DV2020
+vendor: Davolink
+slug: davolink-dv2020
+credentials:
+  - username: user
+    password: user
+    role: Administrator
+    notes: "Default LAN IP: 192.168.1.1"
+    source: http://www.zultrax.com/forward-port/davolink-dv-2020.htm
+sources:
+  - https://cirt.net/passwords/?vendor=Davolink

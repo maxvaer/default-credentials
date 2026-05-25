@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SG R70
+vendor: Check Point
+slug: check-point-sg-r70
+credentials:
+  - username: admin
+    password: adminadmin
+    role: Administrator
+    service: http
+    notes: https://192.168.1.1/
+sources:
+  - https://cirt.net/passwords/?vendor=Check%20Point

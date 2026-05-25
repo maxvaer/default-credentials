@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Niagara
+vendor: Tridium
+slug: tridium-niagara
+credentials:
+  - username: (system passphrase)
+    password: niagara
+    versions:
+      - "4"
+    role: Administrator
+    source: https://www.tridium.com/~/media/tridium/library/documents/niagara%204%20hardening%20guide.ashx?la=en
+sources:
+  - https://cirt.net/passwords/?vendor=Tridium

@@ -1,0 +1,131 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HP 2000/3000 MPE/xx
+vendor: Hewlett-Packard
+slug: hewlett-packard-hp-20003000-mpexx
+credentials:
+  - username: MGR
+    password: INTX3
+  - username: MGR
+    password: XLSERVER
+  - username: MGR
+    password: SECURITY
+  - username: MGR
+    password: TELESUP
+  - username: MGR
+    password: HPDESK
+  - username: MGR
+    password: CCC
+  - username: MGR
+    password: CNAS
+  - username: MGR
+    password: WORD
+  - username: MGR
+    password: COGNOS
+  - username: MGR
+    password: ROBELLE
+  - username: MGR
+    password: HPOFFICE
+  - username: MGR
+    password: HPONLY
+  - username: MGR
+    password: HPP187
+  - username: MGR
+    password: HPP189
+  - username: MGR
+    password: HPP196
+  - username: ADVMAIL
+    password: HP
+  - username: MGR
+    password: ITF3000
+  - username: MGR
+    password: NETBASE
+  - username: MGR
+    password: REGO
+  - username: MGR
+    password: RJE
+  - username: MGR
+    password: CONV
+  - username: OPERATOR
+    password: SYS
+  - username: OPERATOR
+    password: DISC
+  - username: OPERATOR
+    password: SYSTEM
+  - username: OPERATOR
+    password: SUPPORT
+  - username: OPERATOR
+    password: COGNOS
+  - username: PCUSER
+    password: SYS
+  - username: RSBCMON
+    password: SYS
+  - username: SPOOLMAN
+    password: HPOFFICE
+  - username: WP
+    password: HPOFFICE
+  - username: MGR
+    password: CAROLIAN
+  - username: ADVMAIL
+    password: ""
+    role: HPOFFICE
+    notes: DATA
+  - username: FIELD
+    password: SUPPORT
+  - username: FIELD
+    password: MGR
+  - username: FIELD
+    password: SERVICE
+  - username: FIELD
+    password: MANAGER
+  - username: FIELD
+    password: ""
+    role: HPP187
+    notes: SYS
+  - username: FIELD
+    password: LOTUS
+  - username: FIELD
+    password: ""
+    role: HPWORD
+    notes: PUB
+  - username: FIELD
+    password: HPONLY
+  - username: HELLO
+    password: MANAGER.SYS
+  - username: HELLO
+    password: MGR.SYS
+  - username: HELLO
+    password: FIELD.SUPPORT
+  - username: HELLO
+    password: OP.OPERATOR
+  - username: MAIL
+    password: MAIL
+  - username: MAIL
+    password: TELESUP
+  - username: MGR
+    password: VESOFT
+  - username: MGR
+    password: SYS
+  - username: MGE
+    password: VESOFT
+  - username: MANAGER
+    password: TELESUP
+  - username: MANAGER
+    password: COGNOS
+  - username: MANAGER
+    password: HPOFFICE
+  - username: MANAGER
+    password: ITF3000
+  - username: MANAGER
+    password: SECURITY
+  - username: MANAGER
+    password: SYS
+  - username: MANAGER
+    password: TCH
+  - username: MAIL
+    password: MPE
+  - username: MAIL
+    password: HPOFFICE
+  - username: MAIL
+    password: REMOTE
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FileSecure
+vendor: Seclore
+slug: seclore-filesecure
+credentials:
+  - username: root
+    password: changeonfirstlogin
+    role: Administrator
+    service: http
+  - username: sa
+    password: changeonfirstlogin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Seclore

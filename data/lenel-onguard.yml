@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OnGuard
+vendor: Lenel
+slug: lenel-onguard
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    notes: TCP 9999
+sources:
+  - https://cirt.net/passwords/?vendor=Lenel

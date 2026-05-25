@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AmpJuke
+vendor: AmpJuke
+slug: ampjuke-ampjuke
+credentials:
+  - username: admin
+    password: pass
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=AmpJuke

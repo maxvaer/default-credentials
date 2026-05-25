@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Plesk
+vendor: Parallels
+slug: parallels-plesk
+credentials:
+  - username: admin
+    password: setup
+    versions:
+      - 6, 7
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Parallels

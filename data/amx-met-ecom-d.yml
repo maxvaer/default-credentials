@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MET-ECOM/-D
+vendor: AMX
+slug: amx-met-ecom-d
+credentials:
+  - username: admin
+    password: "1988"
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Database
+vendor: Oracle
+slug: oracle-database
+credentials:
+  - username: admin
+    password: welcome
+    versions:
+      - OC4J 10g (10.1.3) Developer Preview
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

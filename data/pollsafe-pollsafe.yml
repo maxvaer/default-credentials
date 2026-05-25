@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Pollsafe
+vendor: Pollsafe
+slug: pollsafe-pollsafe
+credentials:
+  - username: SMDR
+    password: SECONDARY
+sources:
+  - https://cirt.net/passwords/?vendor=Pollsafe

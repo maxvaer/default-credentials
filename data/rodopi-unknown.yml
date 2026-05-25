@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Unknown
+vendor: Rodopi
+slug: rodopi-unknown
+credentials:
+  - username: Rodopi
+    password: Rodopi
+sources:
+  - https://cirt.net/passwords/?vendor=Rodopi

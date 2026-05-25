@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Scopia
+vendor: Avaya
+slug: avaya-scopia
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: https://downloads.avaya.com/css/P8/documents/100173462
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

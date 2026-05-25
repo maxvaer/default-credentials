@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WorldVision/OneWorld
+vendor: JD Edwards
+slug: jd-edwards-worldvisiononeworld
+credentials:
+  - username: JDE
+    password: JDE
+    versions:
+      - All(?)
+    role: Admin/SECOFR
+    service: console
+  - username: JDE
+    password: JDE
+    versions:
+      - All(?)
+    role: Admin/SECOFR
+sources:
+  - https://cirt.net/passwords/?vendor=JD%20Edwards

@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VP-ASP Shopping Cart
+vendor: Virtual Programming
+slug: virtual-programming-vp-asp-shopping-cart
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - "5.0"
+    role: Administrator
+  - username: vpasp
+    password: vpasp
+    versions:
+      - "5.0"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Virtual%20Programming

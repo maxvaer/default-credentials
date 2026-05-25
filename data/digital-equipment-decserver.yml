@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DecServer
+vendor: Digital Equipment
+slug: digital-equipment-decserver
+credentials:
+  - username: N/A
+    password: ACCESS
+    role: Administrator
+  - username: N/A
+    password: SYSTEM
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

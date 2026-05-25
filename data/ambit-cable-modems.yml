@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cable Modems
+vendor: Ambit
+slug: ambit-cable-modems
+credentials:
+  - username: user
+    password: user
+  - username: root
+    password: root
+sources:
+  - https://cirt.net/passwords/?vendor=Ambit

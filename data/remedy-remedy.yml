@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Remedy
+vendor: Remedy
+slug: remedy-remedy
+credentials:
+  - username: Demo
+    password: ""
+    versions:
+      - Multi
+  - username: ARAdmin
+    password: AR#Admin#
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Remedy

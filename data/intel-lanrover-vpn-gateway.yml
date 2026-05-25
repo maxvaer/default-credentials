@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LanRover VPN Gateway
+vendor: Intel
+slug: intel-lanrover-vpn-gateway
+credentials:
+  - username: N/A
+    password: isolation
+    versions:
+      - < 6.0
+    role: Administrator
+  - username: N/A
+    password: shiva
+    versions:
+      - 6.0 >
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Intel

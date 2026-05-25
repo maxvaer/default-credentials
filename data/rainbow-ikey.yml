@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IKEY
+vendor: Rainbow
+slug: rainbow-ikey
+credentials:
+  - username: ""
+    password: rainbow
+    versions:
+      - "1000"
+    role: Administrator
+    notes: password = pin
+  - username: ""
+    password: PASSWORD
+    versions:
+      - "2000"
+sources:
+  - https://cirt.net/passwords/?vendor=Rainbow

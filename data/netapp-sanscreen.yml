@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SANscreen
+vendor: NetApp
+slug: netapp-sanscreen
+credentials:
+  - username: admin
+    password: admin123
+    role: Administrator
+    service: http
+    notes: Now owned by Blue Coat Systems.
+sources:
+  - https://cirt.net/passwords/?vendor=NetApp

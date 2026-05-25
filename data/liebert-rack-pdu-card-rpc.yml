@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Rack PDU Card (RPC)
+vendor: Liebert
+slug: liebert-rack-pdu-card-rpc
+credentials:
+  - username: Liebert
+    password: Liebert
+    role: Administrator
+    service: http
+    source: http://www.emersonnetworkpower.com/documentation/en-us/products/acpower/rackpdu/documents/sl-20826.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Liebert

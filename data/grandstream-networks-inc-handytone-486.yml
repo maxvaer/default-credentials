@@ -1,0 +1,21 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HandyTone-486
+vendor: Grandstream Networks, Inc
+slug: grandstream-networks-inc-handytone-486
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 1.1.0.31
+    role: Administrator
+    service: http
+    source: http://www.grandstream.com/user_manuals/HandyTone-486UserManual.pdf
+  - username: End User
+    password: "123"
+    versions:
+      - 1.1.0.31
+    role: User
+    service: http
+    source: http://www.grandstream.com/user_manuals/HandyTone-486UserManual.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Grandstream%20Networks%2C%20Inc

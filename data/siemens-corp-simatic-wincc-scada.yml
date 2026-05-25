@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Simatic WinCC SCADA
+vendor: Siemens Corp
+slug: siemens-corp-simatic-wincc-scada
+credentials:
+  - username: WinCCConnect
+    password: 2WSXcder
+    notes: http://www.wired.com/threatlevel/2010/07/siemens-scada/
+    source: http://iadt.siemens.ru/forum/viewtopic.php?p=2974&sid=58cedcf3a0fc7a0b6c61c7bc46530928
+  - username: WinCCAdmin
+    password: 2WSXcde
+    role: Administrator
+    notes: http://www.wired.com/threatlevel/2010/07/siemens-scada/
+    source: http://iadt.siemens.ru/forum/viewtopic.php?p=2974&sid=58cedcf3a0fc7a0b6c61c7bc46530928
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

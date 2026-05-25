@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RabbitMQ Management Plugin
+vendor: "Pivotal Software, Inc. "
+slug: pivotal-software-inc-rabbitmq-management-plugin
+credentials:
+  - username: guest
+    password: guest
+    role: Administrator
+    service: http
+    notes: Port 15672
+    source: https://www.rabbitmq.com/management.html
+sources:
+  - https://cirt.net/passwords/?vendor=Pivotal%20Software%2C%20Inc.%20

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ariadne
+vendor: Muze
+slug: muze-ariadne
+credentials:
+  - username: admin
+    password: muze
+    versions:
+      - 2.2.1
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Muze

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PostgreSQL
+vendor: PostgreSQL
+slug: postgresql-postgresql
+credentials:
+  - username: postgres
+    password: ""
+    role: Administrator
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=PostgreSQL

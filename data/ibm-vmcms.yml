@@ -1,0 +1,185 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VM/CMS
+vendor: IBM
+slug: ibm-vmcms
+credentials:
+  - username: MAINT
+    password: MAINT
+  - username: OPERATIONS
+    password: OPERATIONS
+  - username: OPERATNS
+    password: OPERATNS
+  - username: CMSBATCH
+    password: CMSBATCH
+  - username: VTAM
+    password: VTAM
+  - username: Operator
+    password: Operator
+  - username: $ALOC$
+    password: ""
+  - username: ADMIN
+    password: ""
+  - username: AP2SVP
+    password: ""
+  - username: APL2PP
+    password: ""
+  - username: AUTOLOG1
+    password: ""
+  - username: BATCH
+    password: ""
+  - username: BATCH1
+    password: ""
+  - username: BATCH2
+    password: ""
+  - username: CCC
+    password: ""
+  - username: CMSBATCH
+    password: ""
+  - username: CMSUSER
+    password: ""
+  - username: CPNUC
+    password: ""
+  - username: CPRM
+    password: ""
+  - username: CSPUSER
+    password: ""
+  - username: CVIEW
+    password: ""
+  - username: DATAMOVE
+    password: ""
+  - username: DEMO1
+    password: ""
+  - username: DEMO2
+    password: ""
+  - username: DEMO3
+    password: ""
+  - username: DEMO4
+    password: ""
+  - username: DIRECT
+    password: ""
+  - username: DIRMAINT
+    password: ""
+  - username: DISKCNT
+    password: ""
+  - username: EREP
+    password: ""
+  - username: FSFADMIN
+    password: ""
+  - username: FSFTASK1
+    password: ""
+  - username: FSFTASK2
+    password: ""
+  - username: GCS
+    password: ""
+  - username: IDMS
+    password: ""
+  - username: IDMSSE
+    password: ""
+  - username: IIPS
+    password: ""
+  - username: IPFSERV
+    password: ""
+  - username: ISPVM
+    password: ""
+  - username: IVPM1
+    password: ""
+  - username: IVPM2
+    password: ""
+  - username: MAINT
+    password: ""
+  - username: MOESERV
+    password: ""
+  - username: NEVIEW
+    password: ""
+  - username: OLTSEP
+    password: ""
+  - username: OP1
+    password: ""
+  - username: OPERATNS
+    password: ""
+  - username: OPERATOR
+    password: ""
+  - username: PDMREMI
+    password: ""
+  - username: PENG
+    password: ""
+  - username: PROCAL
+    password: ""
+  - username: PRODBM
+    password: ""
+  - username: PROMAIL
+    password: ""
+  - username: PSFMAINT
+    password: ""
+  - username: PVM
+    password: ""
+  - username: RDM470
+    password: ""
+  - username: ROUTER
+    password: ""
+  - username: RSCS
+    password: ""
+  - username: RSCSV2
+    password: ""
+  - username: SAVSYS
+    password: ""
+  - username: SFCMI
+    password: ""
+  - username: SFCNTRL
+    password: ""
+  - username: SMART
+    password: ""
+  - username: SQLDBA
+    password: ""
+  - username: SQLUSER
+    password: ""
+  - username: SYSADMIN
+    password: ""
+  - username: SYSCKP
+    password: ""
+  - username: SYSDUMP1
+    password: ""
+  - username: SYSERR
+    password: ""
+  - username: SYSWRM
+    password: ""
+  - username: TDISK
+    password: ""
+  - username: TEMP
+    password: ""
+  - username: TSAFVM
+    password: ""
+  - username: VASTEST
+    password: ""
+  - username: VM3812
+    password: ""
+  - username: VMARCH
+    password: ""
+  - username: VTAM
+    password: ""
+  - username: VTAMUSER
+    password: ""
+  - username: VMASMON
+    password: ""
+  - username: VSEMAN
+    password: ""
+  - username: VSEMAINT
+    password: ""
+  - username: VSEIPO
+    password: ""
+  - username: VMUTIL
+    password: ""
+  - username: VMTLIBR
+    password: ""
+  - username: VMTAPE
+    password: ""
+  - username: VMMAP
+    password: ""
+  - username: VMBSYSAD
+    password: ""
+  - username: VMBACKUP
+    password: ""
+  - username: VMASSYS
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

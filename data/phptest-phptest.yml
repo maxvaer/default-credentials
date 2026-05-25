@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: phpTest
+vendor: phpTest
+slug: phptest-phptest
+credentials:
+  - username: admin
+    password: "1234"
+    versions:
+      - 0.5.6
+    role: Administrator
+    service: http
+  - username: guest
+    password: guest
+    versions:
+      - 0.5.6
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=phpTest

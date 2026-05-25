@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LAN-Cell Gateway GPRS-401
+vendor: Proxicast
+slug: proxicast-lan-cell-gateway-gprs-401
+credentials:
+  - username: ""
+    password: "1234"
+    role: Administrator
+    service: http
+    notes: Default LAN IP 192.168.1.1.
+    source: http://www.proxicast.com/support/files/GPRS-QuickStartGuide.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Proxicast

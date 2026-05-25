@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SQL Server 2000
+vendor: Microsoft
+slug: microsoft-sql-server-2000
+credentials:
+  - username: sa
+    password: ""
+    versions:
+      - SP3
+  - username: sa
+    password: ""
+    versions:
+      - SP3
+    role: System Administrator
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Microsoft

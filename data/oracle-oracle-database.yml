@@ -1,0 +1,2270 @@
+product: Oracle Database
+vendor: Oracle
+slug: oracle-oracle-database
+credentials:
+  - username: brio_admin
+    password: brio_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: brugernavn
+    password: adgangskode
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: brukernavn
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bsc
+    password: bsc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bug_reports
+    password: bug_reports
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: calvin
+    password: hobbes
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: catalog
+    password: catalog
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cct
+    password: cct
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemo82
+    password: cdemo82
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemo82
+    password: cdemo83
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemo82
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemocor
+    password: cdemocor
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemorid
+    password: cdemorid
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdemoucb
+    password: cdemoucb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cdouglas
+    password: cdouglas
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ce
+    password: ce
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: centra
+    password: centra
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: central
+    password: central
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cids
+    password: cids
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cis
+    password: cis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cis
+    password: zwerg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cisinfo
+    password: cisinfo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cisinfo
+    password: zwerg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: clark
+    password: cloth
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cn
+    password: cn
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: company
+    password: company
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: compiere
+    password: compiere
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cqschemauser
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cquserdbuser
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: crp
+    password: crp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cs
+    password: cs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csc
+    password: csc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csd
+    password: csd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cse
+    password: cse
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csf
+    password: csf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csi
+    password: csi
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csl
+    password: csl
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csmig
+    password: csmig
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csp
+    password: csp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: csr
+    password: csr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: css
+    password: css
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ctxdemo
+    password: ctxdemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ctxsys
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ctxsys
+    password: ctxsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ctxsys
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cua
+    password: cua
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cue
+    password: cue
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cuf
+    password: cuf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cug
+    password: cug
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cui
+    password: cui
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cun
+    password: cun
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cup
+    password: cup
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cus
+    password: cus
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: cz
+    password: cz
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dbi
+    password: mumblefratz
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hr
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hr
+    password: hr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hri
+    password: hri
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hvst
+    password: hvst
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hxc
+    password: hxc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hxt
+    password: hxt
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iba
+    password: iba
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ibe
+    password: ibe
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ibp
+    password: ibp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ibu
+    password: ibu
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iby
+    password: iby
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: icdbown
+    password: icdbown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: icx
+    password: icx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: idemo_user
+    password: idemo_user
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ieb
+    password: ieb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iec
+    password: iec
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iem
+    password: iem
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ieo
+    password: ieo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ies
+    password: ies
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ieu
+    password: ieu
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iex
+    password: iex
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ifssys
+    password: ifssys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: igc
+    password: igc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: igf
+    password: igf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: igi
+    password: igi
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: igs
+    password: igs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: igw
+    password: igw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: imageuser
+    password: imageuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: imc
+    password: imc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: imedia
+    password: imedia
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: imt
+    password: imt
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: internal
+    password: oracle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: internal
+    password: sys_stnt
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: inv
+    password: inv
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ipa
+    password: ipa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ipd
+    password: ipd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: iplanet
+    password: iplanet
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: isc
+    password: isc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: itg
+    password: itg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ja
+    password: ja
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jake
+    password: passwo4
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: je
+    password: je
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jg
+    password: jg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jill
+    password: passwo2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jl
+    password: jl
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jmuser
+    password: jmuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: john
+    password: john
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jones
+    password: steel
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jtf
+    password: jtf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jtm
+    password: jtm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jts
+    password: jts
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: jward
+    password: airoplane
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: kwalker
+    password: kwalker
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: l2ldemo
+    password: l2ldemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: lbacsys
+    password: lbacsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: librarian
+    password: shelves
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: manprod
+    password: manprod
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mark
+    password: passwo3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mascarm
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: master
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddata
+    password: mddata
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddemo
+    password: mddemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddemo_clerk
+    password: clerk
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddemo_clerk
+    password: mgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddemo_mgr
+    password: mddemo_mgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mdsys
+    password: mdsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: me
+    password: me
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mfg
+    password: mfg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mgr
+    password: mgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mgwuser
+    password: mgwuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: migrate
+    password: migrate
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: miller
+    password: miller
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mmo2
+    password: mmo2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mmo2
+    password: mmo3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mmo2
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: modtest
+    password: yes
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: moreau
+    password: moreau
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mrp
+    password: mrp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: msc
+    password: msc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: msd
+    password: msd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mso
+    password: mso
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: msr
+    password: msr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mts_user
+    password: mts_password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mtssys
+    password: mtssys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mwa
+    password: mwa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mxagent
+    password: mxagent
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: names
+    password: names
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: neotix_sys
+    password: neotix_sys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: nneul
+    password: nneulpass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: nom_utilisateur
+    password: mot_de_passe
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: nomeutente
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: nome_utilizador
+    password: senha
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: nume_utilizator
+    password: parol
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oas_public
+    password: oas_public
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ocitest
+    password: ocitest
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ocm_db_admin
+    password: ocm_db_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: odm
+    password: odm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: odm_mtr
+    password: mtrpw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ods
+    password: ods
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ods_server
+    password: ods_server
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: odscommon
+    password: odscommon
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oe
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oe
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oe
+    password: oe
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oemadm
+    password: oemadm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oemrep
+    password: oemrep
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: okb
+    password: okb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: okc
+    password: okc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oke
+    password: oke
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oki
+    password: oki
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oko
+    password: oko
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: okr
+    password: okr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oks
+    password: oks
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: okx
+    password: okx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: olapdba
+    password: olapdba
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: olapsvr
+    password: instance
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: olapsvr
+    password: olapsvr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: olapsys
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: olapsys
+    password: olapsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: omwb_emulation
+    password: oracle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ont
+    password: ont
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oo
+    password: oo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: openspirit
+    password: openspirit
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: opi
+    password: opi
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oracache
+    password: oracache
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oracle
+    password: oracle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oradba
+    password: oradbapass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oraprobe
+    password: oraprobe
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: oraregsys
+    password: oraregsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orasso
+    password: orasso
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orasso_ds
+    password: orasso_ds
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orasso_pa
+    password: orasso_pa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orasso_ps
+    password: orasso_ps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orasso_public
+    password: orasso_public
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orastat
+    password: orastat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: orcladmin
+    password: welcome
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ordcommon
+    password: ordcommon
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: data_schema
+    password: laskjdf098ksdaf09
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dbsnmp
+    password: dbsnmp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dbvision
+    password: dbvision
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ddic
+    password: "199220706"
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: demo
+    password: demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: demo8
+    password: demo8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: demo9
+    password: demo9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: des
+    password: des
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: des2k
+    password: des2k
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dev2000_demos
+    password: dev2000_demos
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: diane
+    password: passwo1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dip
+    password: dip
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: discoverer_admin
+    password: discoverer_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dmsys
+    password: dmsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dpf
+    password: dpfpass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dsgateway
+    password: dsgateway
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dssys
+    password: dssys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: dtsp
+    password: dtsp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: eaa
+    password: eaa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: eam
+    password: eam
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: earlywatch
+    password: support
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: east
+    password: east
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ec
+    password: ec
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ecx
+    password: ecx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ejb
+    password: ejb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ejsadmin
+    password: ejsadmin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ejsadmin
+    password: ejsadmin_password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: emp
+    password: emp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: eng
+    password: eng
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: eni
+    password: eni
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: estoreuser
+    password: estore
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: event
+    password: event
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: evm
+    password: evm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: example
+    password: example
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: exfsys
+    password: exfsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: extdemo
+    password: extdemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: extdemo2
+    password: extdemo2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fa
+    password: fa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fem
+    password: fem
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fii
+    password: fii
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: finance
+    password: finance
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: finprod
+    password: finprod
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: flm
+    password: flm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fnd
+    password: fnd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: foo
+    password: bar
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fpt
+    password: fpt
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: frm
+    password: frm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: frosty
+    password: snowman
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fte
+    password: fte
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: fv
+    password: fv
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gl
+    password: gl
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gma
+    password: gma
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gmd
+    password: gmd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gme
+    password: gme
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gmf
+    password: gmf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gmi
+    password: gmi
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gml
+    password: gml
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gmp
+    password: gmp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gms
+    password: gms
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gpfd
+    password: gpfd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gpld
+    password: gpld
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: gr
+    password: gr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hades
+    password: hades
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hcpark
+    password: hcpark
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hlw
+    password: hlw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: hr
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: abm
+    password: abm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: adams
+    password: wood
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: adldemo
+    password: adldemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: admin
+    password: jetspeed
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: admin
+    password: welcome
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: administrator
+    password: admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: administrator
+    password: administrator
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ahl
+    password: ahl
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ahm
+    password: ahm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ak
+    password: ak
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: alhro
+    password: xxx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: alhrw
+    password: xxx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: alr
+    password: alr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ams
+    password: ams
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: amv
+    password: amv
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: andy
+    password: swordfish
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: anonymous
+    password: anonymous
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ap
+    password: ap
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applmgr
+    password: applmgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsys
+    password: applsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsys
+    password: apps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsys
+    password: fnd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsyspub
+    password: applsyspub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsyspub
+    password: pub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applsyspub
+    password: fndpub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applysyspub
+    password: fndpub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: applysyspub
+    password: pub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: apps
+    password: apps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: apps_mrc
+    password: apps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: appuser
+    password: apppassword
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aq
+    password: aq
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aqdemo
+    password: aqdemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aqjava
+    password: aqjava
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aquser
+    password: aquser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ar
+    password: ar
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: asf
+    password: asf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: asg
+    password: asg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: asl
+    password: asl
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aso
+    password: aso
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: asp
+    password: asp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ast
+    password: ast
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: atm
+    password: sampleatm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: audiouser
+    password: audiouser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aurora$jis$utility$
+    password: invalid
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: aurora$orb$unauthenticated
+    password: invalid
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ax
+    password: ax
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: az
+    password: az
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bc4j
+    password: bc4j
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ben
+    password: ben
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bic
+    password: bic
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bil
+    password: bil
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bim
+    password: bim
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bis
+    password: bis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: biv
+    password: biv
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bix
+    password: bix
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: blake
+    password: paper
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: blewis
+    password: blewis
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: bom
+    password: bom
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sysman
+    password: sysman
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: d_syspw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: systempass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: system
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: manag3r
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracl3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racl3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracle8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracle9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracle9i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racle9i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racl39i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tahiti
+    password: tahiti
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: talbot
+    password: mt6ch5
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tdos_icsap
+    password: tdos_icsap
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tec
+    password: tectec
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: test
+    password: passwd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: test
+    password: test
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: test_user
+    password: test_user
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: testpilot
+    password: testpilot
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: thinsample
+    password: thinsamplepw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tibco
+    password: tibco
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tip37
+    password: tip37
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tracesvr
+    password: trace
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: travel
+    password: travel
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tsdev
+    password: tsdev
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: tsuser
+    password: tsuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: turbine
+    password: turbine
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ultimate
+    password: ultimate
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: um_admin
+    password: um_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: um_client
+    password: um_client
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user
+    password: user
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user_name
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user0
+    password: user0
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user1
+    password: user1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user2
+    password: user2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user3
+    password: user3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user4
+    password: user4
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user5
+    password: user5
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user6
+    password: user6
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user7
+    password: user7
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user8
+    password: user8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: user9
+    password: user9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: utility
+    password: utility
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: usuario
+    password: clave
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: utlbstatu
+    password: utlestat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vea
+    password: vea
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: veh
+    password: veh
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vertex_login
+    password: vertex_login
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: videouser
+    password: videouser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vif_developer
+    password: vif_dev_pwd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: viruser
+    password: viruser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vpd_admin
+    password: akf7d98s2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vrr1
+    password: vrr1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vrr1
+    password: vrr2
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: vrr1
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: webcal01
+    password: webcal01
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: webdb
+    password: webdb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: webread
+    password: webread
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: websys
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: webuser
+    password: your_pass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: west
+    password: west
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wfadmin
+    password: wfadmin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wh
+    password: wh
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wip
+    password: wip
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wkadmin
+    password: wkadmin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wkproxy
+    password: wkproxy
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wkproxy
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wksys
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wkproxy
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wksys
+    password: wksys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wkuser
+    password: wkuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wk_test
+    password: wk_test
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wms
+    password: wms
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wmsys
+    password: wmsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wob
+    password: wob
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wps
+    password: wps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wsh
+    password: wsh
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wsm
+    password: wsm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: www
+    password: www
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: wwwuser
+    password: wwwuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xademo
+    password: xademo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xdb
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xdp
+    password: xdp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xla
+    password: xla
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xnc
+    password: xnc
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xni
+    password: xni
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xnm
+    password: xnm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xnp
+    password: xnp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xns
+    password: xns
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xprt
+    password: xprt
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: xtr
+    password: xtr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: mddemo_mgr
+    password: mgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: d_systpw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: oracle8i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racle8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racle9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racle8i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racl38
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racl39
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: system
+    password: 0racl38i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racle8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racle9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racle8i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racl38
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racl39
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racl38i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ordplugins
+    password: ordplugins
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ordsys
+    password: ordsys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ose$http$admin
+    password: invalid password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ose$http$admin
+    password: invalid
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: osm
+    password: osm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: osp22
+    password: osp22
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ota
+    password: ota
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: outln
+    password: outln
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: owa
+    password: owa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: owa_public
+    password: owa_public
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: owf_mgr
+    password: owf_mgr
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: owner
+    password: owner
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ozf
+    password: ozf
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ozp
+    password: ozp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ozs
+    password: ozs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pa
+    password: pa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: panama
+    password: panama
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: patrol
+    password: patrol
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: paul
+    password: paul
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: perfstat
+    password: perfstat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: perstat
+    password: perstat
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pjm
+    password: pjm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: planning
+    password: planning
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: plex
+    password: plex
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: plsql
+    password: supersecret
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pm
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pm
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pm
+    password: pm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pmi
+    password: pmi
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pn
+    password: pn
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: po
+    password: po
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: po7
+    password: po7
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: po8
+    password: po8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: poa
+    password: poa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pom
+    password: pom
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal_demo
+    password: portal_demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal_sso_ps
+    password: portal_sso_ps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30
+    password: portal30
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30
+    password: portal31
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_admin
+    password: portal30_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_demo
+    password: portal30_demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_ps
+    password: portal30_ps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_public
+    password: portal30_public
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_sso
+    password: portal30_sso
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_sso_admin
+    password: portal30_sso_admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_sso_ps
+    password: portal30_sso_ps
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: portal30_sso_public
+    password: portal30_sso_public
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pos
+    password: pos
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: powercartuser
+    password: powercartuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: primary
+    password: primary
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: psa
+    password: psa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: psb
+    password: psb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: psp
+    password: psp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pubsub
+    password: pubsub
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pubsub1
+    password: pubsub1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: pv
+    password: pv
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qa
+    password: qa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qdba
+    password: qdba
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qp
+    password: qp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs
+    password: qs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_adm
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_adm
+    password: qs_adm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_adm
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cb
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cb
+    password: qs_cb
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cb
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cbadm
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cbadm
+    password: qs_cbadm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cbadm
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cs
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cs
+    password: qs_cs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_cs
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_es
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_es
+    password: qs_es
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_es
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_os
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_os
+    password: qs_os
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_os
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_ws
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_ws
+    password: qs_ws
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: qs_ws
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: re
+    password: re
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rep_manager
+    password: demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rep_owner
+    password: demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rep_owner
+    password: rep_owner
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rep_user
+    password: demo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: repadmin
+    password: repadmin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: reports_user
+    password: oem_temp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: reports
+    password: reports
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rg
+    password: rg
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rhx
+    password: rhx
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rla
+    password: rla
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rlm
+    password: rlm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rmail
+    password: rmail
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rman
+    password: rman
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: rrs
+    password: rrs
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sample
+    password: sample
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sap
+    password: sapr3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sap
+    password: "06071992"
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sapr3
+    password: sap
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: scott
+    password: tiger
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: scott
+    password: tigger
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sdos_icsap
+    password: sdos_icsap
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: secdemo
+    password: secdemo
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: serviceconsumer1
+    password: serviceconsumer1
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sh
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sh
+    password: sh
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sh
+    password: unknown
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: siteminder
+    password: siteminder
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: si_informtn_schema
+    password: si_informtn_schema
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: slide
+    password: slidepw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: spierson
+    password: spierson
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: ssp
+    password: ssp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: starter
+    password: starter
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: strat_user
+    password: strat_passwd
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: swpro
+    password: swpro
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: swuser
+    password: swuser
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sympa
+    password: sympa
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: change_on_install
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: d_syspw
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: manager
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: sys
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: syspass
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: manag3r
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracl3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racle
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racl3
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracle8
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracle9
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracle8i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: oracle9i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racle9i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sys
+    password: 0racl39i
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sysadm
+    password: sysadm
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sysadmin
+    password: sysadmin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+  - username: sysman
+    password: oem_temp
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt
+    verified: false
+sources:
+  - https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/oracle_default_userpass.txt

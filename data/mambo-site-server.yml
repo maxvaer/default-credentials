@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Site Server
+vendor: Mambo
+slug: mambo-site-server
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 4.x
+    role: Administrator
+    service: http
+    source: http://sourceforge.org/projects/mambo
+sources:
+  - https://cirt.net/passwords/?vendor=Mambo

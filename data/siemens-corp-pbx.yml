@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PBX
+vendor: Siemens Corp
+slug: siemens-corp-pbx
+credentials:
+  - username: ""
+    password: uboot
+    versions:
+      - "8818"
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

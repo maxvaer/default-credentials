@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AIX
+vendor: IBM
+slug: ibm-aix
+credentials:
+  - username: guest
+    password: ""
+    role: User
+  - username: guest
+    password: guest
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

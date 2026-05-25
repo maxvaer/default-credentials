@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Omniswitch
+vendor: Xylan
+slug: xylan-omniswitch
+credentials:
+  - username: admin
+    password: switch
+    role: Administrator
+    service: telnet
+  - username: diag
+    password: switch
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Xylan

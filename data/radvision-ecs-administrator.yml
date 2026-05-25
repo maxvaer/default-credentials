@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ECS Administrator
+vendor: Radvision
+slug: radvision-ecs-administrator
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Radvision

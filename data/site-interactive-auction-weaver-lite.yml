@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Auction Weaver Lite
+vendor: Site Interactive
+slug: site-interactive-auction-weaver-lite
+credentials:
+  - username: admin
+    password: pass
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Site%20Interactive

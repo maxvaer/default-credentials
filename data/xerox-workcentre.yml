@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WorkCentre
+vendor: Xerox
+slug: xerox-workcentre
+credentials:
+  - username: admin
+    password: x-admin
+    versions:
+      - M118/M118i
+    role: Administrator
+    service: http
+  - username: admin
+    password: "1111"
+    versions:
+      - M20i
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Xerox

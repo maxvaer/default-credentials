@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NXA-WAPZD1000 (Zone Director)
+vendor: AMX
+slug: amx-nxa-wapzd1000-zone-director
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

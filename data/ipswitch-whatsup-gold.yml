@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WhatsUp Gold
+vendor: Ipswitch
+slug: ipswitch-whatsup-gold
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: http://www.ipswitch.com/support/whatsup/guide/v700/7browsera3.html
+  - username: guest
+    password: ""
+    role: Guest
+    service: http
+    source: http://www.ipswitch.com/support/whatsup/guide/v700/7browsera3.html
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Ipswitch

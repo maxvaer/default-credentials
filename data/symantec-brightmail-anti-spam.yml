@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Brightmail Anti-Spam
+vendor: Symantec
+slug: symantec-brightmail-anti-spam
+credentials:
+  - username: root
+    password: brightmail
+    notes: This is the MySQL account's password.
+sources:
+  - https://cirt.net/passwords/?vendor=Symantec

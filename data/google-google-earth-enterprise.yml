@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Google Earth Enterprise
+vendor: Google
+slug: google-google-earth-enterprise
+credentials:
+  - username: geapacheuser
+    password: geeadmin
+    role: Administrator
+    service: http
+    notes: See https://johnjhacking.com/blog/gee-exploitation/ for additional information
+    source: https://www.opengee.org/geedocs/5.2.2/answer/3470759.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Google

@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SiteServer
+vendor: Microsoft
+slug: microsoft-siteserver
+credentials:
+  - username: LDAP_Anonymous
+    password: LdapPassword_1
+    versions:
+      - 3.x
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Microsoft

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vibe
+vendor: Novell
+slug: novell-vibe
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: https://www.novell.com/documentation/vibe32/vibe32_admin/data/brchh4k.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Novell

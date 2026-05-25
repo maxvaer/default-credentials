@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Typo3
+vendor: Typo3 Association
+slug: typo3-association-typo3
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Typo3%20Association

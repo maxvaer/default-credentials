@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SMC2652W
+vendor: SMC
+slug: smc-smc2652w
+credentials:
+  - username: default
+    password: WLAN_AP
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=SMC

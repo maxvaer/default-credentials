@@ -1,0 +1,10 @@
+product: Netcore Router
+vendor: Netcore
+slug: netcore-netcore-router
+credentials:
+  - username: admin
+    password: admin,guest
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/netcore/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/netcore/ftp_default_creds.py

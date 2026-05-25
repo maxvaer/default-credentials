@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Eagle
+vendor: Telelec
+slug: telelec-eagle
+credentials:
+  - username: eagle
+    password: eagle
+sources:
+  - https://cirt.net/passwords/?vendor=Telelec

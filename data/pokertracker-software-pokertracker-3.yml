@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PokerTracker 3
+vendor: PokerTracker Software
+slug: pokertracker-software-pokertracker-3
+credentials:
+  - username: postgres
+    password: svcPASS83
+    versions:
+      - 3.00 Build 5
+    role: Administrator
+    source: http://www.pokertracker.com/products/PT3/docs/PokerTracker3_Quick_Start_Guide.pdf
+  - username: postgres
+    password: dbpass
+    versions:
+      - 3.00 Build 5
+    role: Administrator
+    source: http://www.pokertracker.com/products/PT3/docs/PokerTracker3_Quick_Start_Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=PokerTracker%20Software

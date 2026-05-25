@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Arrowpoint
+vendor: Cisco-Arrowpoint
+slug: cisco-arrowpoint-arrowpoint
+credentials:
+  - username: admin
+    password: system
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco-Arrowpoint

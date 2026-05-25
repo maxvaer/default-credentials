@@ -1,0 +1,10 @@
+product: D-Link Camera
+vendor: Dlink
+slug: dlink-d-link-camera
+credentials:
+  - username: admin
+    password: admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/dlink/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/dlink/ftp_default_creds.py

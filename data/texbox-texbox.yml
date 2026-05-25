@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TexBox
+vendor: TexBox
+slug: texbox-texbox
+credentials:
+  - username: ""
+    password: "123"
+    service: http
+    notes: URL for manager is http://host/cc
+sources:
+  - https://cirt.net/passwords/?vendor=TexBox

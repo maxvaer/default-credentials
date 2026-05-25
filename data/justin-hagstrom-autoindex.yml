@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AutoIndex
+vendor: Justin Hagstrom
+slug: justin-hagstrom-autoindex
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 1.3.2
+    role: Administrator
+    source: http://autoindex.sourceforge.net/
+  - username: test
+    password: test
+    versions:
+      - 1.3.2
+    source: http://autoindex.sourceforge.net/
+sources:
+  - https://cirt.net/passwords/?vendor=Justin%20Hagstrom

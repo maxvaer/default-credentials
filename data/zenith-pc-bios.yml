@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Zenith
+slug: zenith-pc-bios
+credentials:
+  - username: N/A
+    password: 3098z
+    role: Administrator
+    service: console
+  - username: N/A
+    password: Zenith
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Zenith

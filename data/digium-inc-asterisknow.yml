@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AsteriskNOW
+vendor: Digium, Inc.
+slug: digium-inc-asterisknow
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    notes: Only for Live CD or disk image.
+sources:
+  - https://cirt.net/passwords/?vendor=Digium%2C%20Inc.

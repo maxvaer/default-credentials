@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Webmin
+vendor: Hewlett-Packard
+slug: hewlett-packard-webmin
+credentials:
+  - username: admin
+    password: hp.com
+    versions:
+      - "0.84"
+    role: Administrator
+    service: http
+    notes: Runs on port 1000.
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

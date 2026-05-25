@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: xMII
+vendor: SAP
+slug: sap-xmii
+credentials:
+  - username: xmi_demo
+    password: sap123
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

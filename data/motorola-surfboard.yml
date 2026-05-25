@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SURFboard
+vendor: Motorola
+slug: motorola-surfboard
+credentials:
+  - username: technician
+    password: yZgO8Bvj
+    versions:
+      - SBG 6580
+    role: Administrator
+    service: http
+    notes: Arris
+    source: https://community.rapid7.com/Rapid7_BlogPostDetail?id=a111400000AanBsAAJ
+sources:
+  - https://cirt.net/passwords/?vendor=Motorola

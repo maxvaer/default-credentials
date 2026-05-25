@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Axis2
+vendor: SAP
+slug: sap-axis2
+credentials:
+  - username: admin
+    password: axis2
+    role: Administrator
+    notes: dswsbobje, SOAP web service deployer.
+    source: https://spl0it.wordpress.com/2010/11/23/axis2-deployer-metasploit-modules-upload-exec-via-soap/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

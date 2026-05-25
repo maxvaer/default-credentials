@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SCM
+vendor: Compualynx
+slug: compualynx-scm
+credentials:
+  - username: administrator
+    password: asecret
+    versions:
+      - All Versions
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Compualynx

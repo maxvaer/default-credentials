@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Converge Pro
+vendor: ClearOne Communications
+slug: clearone-communications-converge-pro
+credentials:
+  - username: clearone
+    password: converge
+    versions:
+      - 880/840T/TH20/8i
+    role: Administrator
+    service: http
+    source: http://pdf.textfiles.com/manuals/STARINMANUALS/ClearOne/Manuals/Archive/ConvergePro%208i,%20840T,%20880,%20TH20%20v0.91.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=ClearOne%20Communications

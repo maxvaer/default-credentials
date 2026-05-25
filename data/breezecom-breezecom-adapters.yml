@@ -1,0 +1,27 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Breezecom Adapters
+vendor: Breezecom
+slug: breezecom-breezecom-adapters
+credentials:
+  - username: N/A
+    password: laflaf
+    versions:
+      - 2.x
+    role: Administrator
+  - username: N/A
+    password: Master
+    versions:
+      - 3.x
+    role: Administrator
+  - username: N/A
+    password: Helpdesk
+    versions:
+      - 4.4.x
+    role: Administrator
+  - username: N/A
+    password: Super
+    versions:
+      - 4.x
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Breezecom

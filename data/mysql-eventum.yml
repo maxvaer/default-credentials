@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Eventum
+vendor: MySQL
+slug: mysql-eventum
+credentials:
+  - username: admin@example.com
+    password: admin
+    role: Administrator
+    service: http
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=MySQL

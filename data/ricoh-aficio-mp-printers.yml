@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Aficio MP printers
+vendor: Ricoh
+slug: ricoh-aficio-mp-printers
+credentials:
+  - username: admin
+    password: ""
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Ricoh

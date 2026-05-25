@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DG834G
+vendor: Netgear
+slug: netgear-dg834g
+credentials:
+  - username: ""
+    password: zebra
+    role: Administrator
+  - username: ""
+    password: admin
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

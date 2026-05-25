@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Gigaset SX762
+vendor: Siemens
+slug: siemens-gigaset-sx762
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens

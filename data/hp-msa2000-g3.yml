@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MSA2000 G3
+vendor: HP
+slug: hp-msa2000-g3
+credentials:
+  - username: admin
+    password: "!admin"
+    role: administrator
+sources:
+  - https://cirt.net/passwords/?vendor=HP

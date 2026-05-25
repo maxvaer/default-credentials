@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CoreBuilder
+vendor: 3COM
+slug: 3com-corebuilder
+credentials:
+  - username: debug
+    password: synnet
+    versions:
+      - 7000/6000/3500/2500
+    service: telnet
+  - username: tech
+    password: tech
+    versions:
+      - 7000/6000/3500/2500
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

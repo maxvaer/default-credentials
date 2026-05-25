@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: UPS Network Management Card 2
+vendor: APC
+slug: apc-ups-network-management-card-2
+credentials:
+  - username: readonly
+    password: apc
+    role: Read Only
+    service: http
+    source: https://www.jlab.org/Hall-D/Documents/manuals/APC%20stuff/AP9630%209631%20UPS%20Network%20Management%20Card%202%20User's%20Guide%20firmware%20V5.1.1.pdf
+  - username: device
+    password: apc
+    role: Restricted User
+    source: https://www.jlab.org/Hall-D/Documents/manuals/APC%20stuff/AP9630%209631%20UPS%20Network%20Management%20Card%202%20User's%20Guide%20firmware%20V5.1.1.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=APC

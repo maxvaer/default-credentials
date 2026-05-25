@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 4602 SIP Telephone
+vendor: Avaya
+slug: avaya-4602-sip-telephone
+credentials:
+  - username: admin
+    password: barney
+    versions:
+      - "1.1"
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NICELog
+vendor: NICE Systems Ltd.
+slug: nice-systems-ltd-nicelog
+credentials:
+  - username: Nice-admin
+    password: nicecti
+    role: Administrator
+    notes: This is the renamed Administrator account.
+  - username: Administrator
+    password: nicecti
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=NICE%20Systems%20Ltd.

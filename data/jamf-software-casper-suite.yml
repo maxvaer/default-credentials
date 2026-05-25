@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Casper Suite
+vendor: JAMF Software
+slug: jamf-software-casper-suite
+credentials:
+  - username: jamfsoftware
+    password: jamfsw03
+    role: Administrator
+    source: http://resources.jamfsoftware.com/archive/Casper_Suite_Administrators_Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=JAMF%20Software

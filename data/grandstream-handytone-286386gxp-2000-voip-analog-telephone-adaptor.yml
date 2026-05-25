@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HandyTone 286/386/GXP-2000 VoIP Analog Telephone Adaptor
+vendor: GrandStream
+slug: grandstream-handytone-286386gxp-2000-voip-analog-telephone-adaptor
+credentials:
+  - username: End User
+    password: 123 (or blank)
+    service: http
+  - username: Administrator
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=GrandStream

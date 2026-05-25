@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebPAM
+vendor: Promise Technology, Inc.
+slug: promise-technology-inc-webpam
+credentials:
+  - username: administrator
+    password: password
+    role: Administrator
+    source: http://www.promise.com/media_bank/Download%20Bank/Manual/1_WebPAM%20User%20Manual%20v1.4.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Promise%20Technology%2C%20Inc.

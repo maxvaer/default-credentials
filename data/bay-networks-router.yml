@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Router
+vendor: Bay Networks
+slug: bay-networks-router
+credentials:
+  - username: Manager
+    password: ""
+    role: Administrator
+    service: telnet
+  - username: User
+    password: ""
+    role: User
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Bay%20Networks

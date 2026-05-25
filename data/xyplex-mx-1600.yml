@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MX-1600
+vendor: Xyplex
+slug: xyplex-mx-1600
+credentials:
+  - username: setpriv
+    password: system
+sources:
+  - https://cirt.net/passwords/?vendor=Xyplex

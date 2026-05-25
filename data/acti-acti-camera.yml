@@ -1,0 +1,10 @@
+product: Acti Camera
+vendor: Acti
+slug: acti-acti-camera
+credentials:
+  - username: admin
+    password: 12345,admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/acti/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/acti/ftp_default_creds.py

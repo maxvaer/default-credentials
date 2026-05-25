@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AX
+vendor: Tridium
+slug: tridium-ax
+credentials:
+  - username: tridium
+    password: niagara
+    role: Administrator
+    source: https://www.tridium.com/~/media/tridium/library/documents/niagara%20ax%20hardening%20guide.ashx?la=en
+sources:
+  - https://cirt.net/passwords/?vendor=Tridium

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sun Java System Access Manager
+vendor: Oracle
+slug: oracle-sun-java-system-access-manager
+credentials:
+  - username: admin
+    password: adminadmin
+    role: Administrator
+    service: http
+    notes: Application Server Administration Console
+    source: http://www.oracle.com/technetwork/java/install-139173.html
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Routers
+vendor: MikroTik
+slug: mikrotik-routers
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+    notes: May also work for telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=MikroTik

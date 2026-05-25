@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Mad.Thought
+vendor: Tim Schaab
+slug: tim-schaab-madthought
+credentials:
+  - username: theman
+    password: changeit
+    versions:
+      - 2.0.1
+    role: Administrator
+    service: http
+    source: http://freshmeat.net/projects/madthought/
+sources:
+  - https://cirt.net/passwords/?vendor=Tim%20Schaab

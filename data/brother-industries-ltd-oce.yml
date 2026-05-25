@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Oce
+vendor: Brother Industries Ltd.
+slug: brother-industries-ltd-oce
+credentials:
+  - username: admin
+    password: access
+    versions:
+      - fx3000
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Brother%20Industries%20Ltd.

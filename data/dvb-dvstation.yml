@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DVstation
+vendor: DVB
+slug: dvb-dvstation
+credentials:
+  - username: dvstation
+    password: dvst10n
+    role: Administrator
+  - username: root
+    password: pixmet2003
+    role: Administrator
+    service: ssh
+sources:
+  - https://cirt.net/passwords/?vendor=DVB

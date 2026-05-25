@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Slackware
+vendor: Linux
+slug: linux-slackware
+credentials:
+  - username: gonzo
+    password: ""
+    role: User
+  - username: satan
+    password: ""
+    role: User
+  - username: snake
+    password: ""
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Linux

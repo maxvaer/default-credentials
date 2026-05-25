@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NXA-ENET24
+vendor: AMX
+slug: amx-nxa-enet24
+credentials:
+  - username: guest
+    password: guest
+    role: Guest
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+  - username: Admin
+    password: "1988"
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

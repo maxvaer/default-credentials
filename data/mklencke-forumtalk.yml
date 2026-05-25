@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Forumtalk
+vendor: mklencke
+slug: mklencke-forumtalk
+credentials:
+  - username: root
+    password: blablabla
+    versions:
+      - 1.0rc2
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=mklencke

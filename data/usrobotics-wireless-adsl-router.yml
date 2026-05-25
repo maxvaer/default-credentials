@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless ADSL Router
+vendor: USRobotics
+slug: usrobotics-wireless-adsl-router
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    notes: "Default IP: 192.168.1.1"
+    source: http://www.usr.com/support/doc-popup-template.asp?url=faqs/networking/wireless-security-07/wireless-security-07.htm&loc=unst
+    verified: true
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=USRobotics

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Integrated Management Database (IMD)
+vendor: Avaya
+slug: avaya-integrated-management-database-imd
+credentials:
+  - username: admin
+    password: admin123
+    role: Administrator
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Avaya

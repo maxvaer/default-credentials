@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Nac 3000
+vendor: Optivision
+slug: optivision-nac-3000
+credentials:
+  - username: root
+    password: mpegvideo
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Optivision

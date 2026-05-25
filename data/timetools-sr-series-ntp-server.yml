@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SR Series NTP Server
+vendor: TimeTools
+slug: timetools-sr-series-ntp-server
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    notes: For HTTP, only a password is required.
+sources:
+  - https://cirt.net/passwords/?vendor=TimeTools

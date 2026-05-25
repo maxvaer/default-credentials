@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Extranet Switches
+vendor: Nortel
+slug: nortel-extranet-switches
+credentials:
+  - username: admin
+    password: setup
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

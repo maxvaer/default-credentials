@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BIOS
+vendor: Acer
+slug: acer-bios
+credentials:
+  - username: ""
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Acer

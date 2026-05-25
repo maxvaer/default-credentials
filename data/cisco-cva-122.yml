@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CVA 122
+vendor: Cisco
+slug: cisco-cva-122
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

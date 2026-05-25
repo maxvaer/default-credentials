@@ -1,0 +1,16 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ClickShare
+vendor: Barco, Inc.
+slug: barco-inc-clickshare
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: https://www.barco.com/tde/(2331390682231610)/R5900004/08/Barco_InstallationManual_R5900004_08__ClickShare-CSC-1-Installation-Guide.pdf
+  - username: ""
+    password: clickshare
+    notes: "SSID: clickshare-serialnumber"
+    source: https://www.barco.com/tde/(2331390682231610)/R5900004/08/Barco_InstallationManual_R5900004_08__ClickShare-CSC-1-Installation-Guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Barco%2C%20Inc.

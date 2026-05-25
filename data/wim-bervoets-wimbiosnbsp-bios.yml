@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WIMBIOSnbsp BIOS
+vendor: Wim Bervoets
+slug: wim-bervoets-wimbiosnbsp-bios
+credentials:
+  - username: N/A
+    password: Compleri
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Wim%20Bervoets

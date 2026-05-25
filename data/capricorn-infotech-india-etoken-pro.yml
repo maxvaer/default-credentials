@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: eToken Pro
+vendor: Capricorn Infotech India
+slug: capricorn-infotech-india-etoken-pro
+credentials:
+  - username: ""
+    password: "1234567890"
+    role: Administrator
+    source: http://www.isecurity.info/downloads/eToken_Basic_Operation_Guide_1.0.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Capricorn%20Infotech%20India

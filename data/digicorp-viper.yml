@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Viper
+vendor: Digicorp
+slug: digicorp-viper
+credentials:
+  - username: N/A
+    password: BRIDGE
+    role: Administrator
+    service: telnet
+  - username: N/A
+    password: password
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Digicorp

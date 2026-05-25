@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VPN 5000
+vendor: Cisco
+slug: cisco-vpn-5000
+credentials:
+  - username: ""
+    password: letmein
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

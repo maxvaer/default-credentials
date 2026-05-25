@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RACF
+vendor: IBM
+slug: ibm-racf
+credentials:
+  - username: IBMUSER
+    password: SYS1
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

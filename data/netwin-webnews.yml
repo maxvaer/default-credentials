@@ -1,0 +1,27 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebNews
+vendor: NetWin
+slug: netwin-webnews
+credentials:
+  - username: testweb
+    password: newstest
+    role: Administrator
+    service: http
+    source: https://www.securityfocus.com/bid/4156/discuss
+  - username: alwn3845
+    password: imaptest
+    role: Administrator
+    service: http
+    source: https://www.securityfocus.com/bid/4156/discuss
+  - username: alwi3845
+    password: wtest3452
+    role: Administrator
+    service: http
+    source: https://www.securityfocus.com/bid/4156/discuss
+  - username: testweb2
+    password: wtest4879
+    role: Administrator
+    service: http
+    source: https://www.securityfocus.com/bid/4156/discuss
+sources:
+  - https://cirt.net/passwords/?vendor=NetWin

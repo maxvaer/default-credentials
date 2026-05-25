@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Forums
+vendor: Web Wiz
+slug: web-wiz-forums
+credentials:
+  - username: Administrator
+    password: letmein
+    versions:
+      - 7.x
+    role: Administrator
+    service: http
+    source: http://www.webwizguide.info/web_wiz_forums/default.asp
+sources:
+  - https://cirt.net/passwords/?vendor=Web%20Wiz

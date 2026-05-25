@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vigor3300v
+vendor: Draytek
+slug: draytek-vigor3300v
+credentials:
+  - username: Draytek
+    password: "1234"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Draytek

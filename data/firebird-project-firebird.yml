@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Firebird
+vendor: Firebird Project
+slug: firebird-project-firebird
+credentials:
+  - username: SYSDBA
+    password: masterkey
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Firebird%20Project

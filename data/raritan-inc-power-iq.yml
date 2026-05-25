@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Power IQ
+vendor: Raritan Inc.
+slug: raritan-inc-power-iq
+credentials:
+  - username: web_api
+    password: sl33p30F00dumass!
+    service: http
+    source: http://seclists.org/fulldisclosure/2015/Sep/33
+    verified: true
+  - username: epiq_api
+    password: raritan
+    service: http
+    source: http://seclists.org/fulldisclosure/2015/Sep/33
+    verified: true
+  - username: admin
+    password: raritan
+    role: Administrator
+    service: http
+    source: http://seclists.org/fulldisclosure/2015/Sep/33
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Raritan%20Inc.

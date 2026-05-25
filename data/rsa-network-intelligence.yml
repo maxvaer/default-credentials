@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Network Intelligence
+vendor: RSA
+slug: rsa-network-intelligence
+credentials:
+  - username: master
+    password: themaster01
+    role: Administrator
+    service: ssh
+sources:
+  - https://cirt.net/passwords/?vendor=RSA

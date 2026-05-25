@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PhoneMail
+vendor: Siemens Corp
+slug: siemens-corp-phonemail
+credentials:
+  - username: tech
+    password: tech
+  - username: sysadmin
+    password: sysadmin
+  - username: poll
+    password: tech
+  - username: system
+    password: field
+  - username: system
+    password: system
+  - username: poll
+    password: poll
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

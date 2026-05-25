@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Printers
+vendor: Samsung
+slug: samsung-printers
+credentials:
+  - username: ""
+    password: s!a@m#n$p%c
+    role: Public
+    service: snmp
+    source: http://l8security.com/post/36715280176/uv-281284-samsung-printer-snmp-backdoor
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Samsung

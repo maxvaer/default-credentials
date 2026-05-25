@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Access Manager
+vendor: RSA
+slug: rsa-access-manager
+credentials:
+  - username: admin
+    password: admin1234
+    role: Administrator
+    notes: https://twitter.com/#!/hdmoore/statuses/79034896244408320
+sources:
+  - https://cirt.net/passwords/?vendor=RSA

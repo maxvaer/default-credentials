@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ql580N
+vendor: Brother
+slug: brother-ql580n
+credentials:
+  - username: admin
+    password: access
+    role: Administrator
+    source: http://welcome.solutions.brother.com/BSC/public/us/us_ot/en/faq/faqp/000000/001300/000093/faqp001393_000.html?reg=us&c=us_ot&lang=en&prod=lpql580eus&Cat=41
+sources:
+  - https://cirt.net/passwords/?vendor=Brother

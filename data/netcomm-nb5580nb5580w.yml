@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NB5580/NB5580W
+vendor: Netcomm
+slug: netcomm-nb5580nb5580w
+credentials:
+  - username: (blank)
+    password: admin
+    role: Administrator
+    notes: |-
+      - All users are admin
+      - Any user name (or none) can be used
+sources:
+  - https://cirt.net/passwords/?vendor=Netcomm

@@ -1,0 +1,59 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: System 75
+vendor: Lucent
+slug: lucent-system-75
+credentials:
+  - username: cust
+    password: custpw
+  - username: tech
+    password: field
+  - username: support
+    password: supportpw
+  - username: rcust
+    password: rcustpw
+  - username: nms
+    password: nmspw
+  - username: maint
+    password: rwmaint
+  - username: maint
+    password: maintpw
+  - username: locate
+    password: locatepw
+  - username: init
+    password: initpw
+  - username: inads
+    password: inads
+  - username: inads
+    password: indspw
+  - username: field
+    password: support
+  - username: enquiry
+    password: enquirypw
+  - username: pw
+    password: pwpw
+  - username: craft
+    password: craftpw
+  - username: craft
+    password: craft
+  - username: browse
+    password: looker
+  - username: browse
+    password: browsepw
+  - username: blue
+    password: bluepw
+  - username: bcnas
+    password: bcnaspw
+  - username: bcms
+    password: bcmspw
+  - username: bcim
+    password: bcimpw
+  - username: bciim
+    password: bciimpw
+  - username: sysadm
+    password: syspw
+  - username: sysadm
+    password: admpw
+  - username: sysadm
+    password: sysadmpw
+sources:
+  - https://cirt.net/passwords/?vendor=Lucent

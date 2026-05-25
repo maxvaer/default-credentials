@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP 3000
+vendor: Innovaphone
+slug: innovaphone-ip-3000
+credentials:
+  - username: admin
+    password: ip3000
+    role: Administrator
+    source: http://www.annexnet.cz/New_PDF/innovaphone/gwe_manual.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Innovaphone

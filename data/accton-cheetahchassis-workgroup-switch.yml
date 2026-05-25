@@ -1,0 +1,20 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CheetahChassis Workgroup Switch
+vendor: ACCTON
+slug: accton-cheetahchassis-workgroup-switch
+credentials:
+  - username: monitor
+    password: monitor
+    versions:
+      - "3714"
+  - username: manager
+    password: manager
+    versions:
+      - "3714"
+  - username: admin
+    password: ""
+    versions:
+      - "3714"
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=ACCTON

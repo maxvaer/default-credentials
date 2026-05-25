@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Track'Em
+vendor: Seagull Scientific
+slug: seagull-scientific-trackem
+credentials:
+  - username: ADMIN
+    password: admin
+    role: Administrator
+  - username: USER
+    password: USER
+    role: user
+sources:
+  - https://cirt.net/passwords/?vendor=Seagull%20Scientific

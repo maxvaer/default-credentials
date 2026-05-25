@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Aficio 2045e
+vendor: Ricoh
+slug: ricoh-aficio-2045e
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Ricoh

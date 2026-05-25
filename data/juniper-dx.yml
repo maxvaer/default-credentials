@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DX
+vendor: Juniper
+slug: juniper-dx
+credentials:
+  - username: admin
+    password: netscreen
+    role: Administrator
+  - username: redline
+    password: redline
+sources:
+  - https://cirt.net/passwords/?vendor=Juniper

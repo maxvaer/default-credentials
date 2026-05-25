@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless AP
+vendor: 3COM
+slug: 3com-wireless-ap
+credentials:
+  - username: ""
+    password: comcomcom
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

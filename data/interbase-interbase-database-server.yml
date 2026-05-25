@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Interbase Database Server
+vendor: Interbase
+slug: interbase-interbase-database-server
+credentials:
+  - username: SYSDBA
+    password: masterkey
+    versions:
+      - All
+    role: Administrator
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Interbase

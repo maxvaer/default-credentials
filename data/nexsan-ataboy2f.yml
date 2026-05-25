@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ATABoy2F
+vendor: Nexsan
+slug: nexsan-ataboy2f
+credentials:
+  - username: ADMIN
+    password: PASSWORD
+    versions:
+      - 8.10f
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Nexsan

@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ONT4BKP
+vendor: Inova
+slug: inova-ont4bkp
+credentials:
+  - username: iclock
+    password: timely
+sources:
+  - https://cirt.net/passwords/?vendor=Inova

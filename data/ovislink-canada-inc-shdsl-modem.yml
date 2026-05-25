@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SHDSL Modem
+vendor: OvisLink Canada Inc.
+slug: ovislink-canada-inc-shdsl-modem
+credentials:
+  - username: root
+    password: root
+    versions:
+      - B5.1 5-15-2002
+    role: Administrator
+  - username: user
+    password: user
+    versions:
+      - B5.1 5-15-2002
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=OvisLink%20Canada%20Inc.

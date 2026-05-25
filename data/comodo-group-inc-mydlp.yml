@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MyDLP
+vendor: Comodo Group, Inc
+slug: comodo-group-inc-mydlp
+credentials:
+  - username: mydlp
+    password: mydlp
+    versions:
+      - "2.0"
+    role: Administrator
+    service: http
+    source: https://www.mydlp.com/wp-content/uploads/Comodo_MyDLP_Admin_guide.pdf
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Comodo%20Group%2C%20Inc

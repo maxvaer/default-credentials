@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Codec
+vendor: Cisco
+slug: cisco-codec
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - C40/C60
+    role: Administrator
+    service: http
+    source: http://www.cisco.com/en/US/docs/telepresence/endpoint/profile-series/tc4/administration_guide/profile-c60-c40_and_codec-c60-c40_administrator_guide_tc41.pdf
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

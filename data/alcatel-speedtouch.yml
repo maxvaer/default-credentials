@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Speedtouch
+vendor: Alcatel
+slug: alcatel-speedtouch
+credentials:
+  - username: ""
+    password: ""
+    versions:
+      - "510"
+    notes: Default IP 192.168.1.254/24
+    source: http://www.speedtouch.com/support.htm
+sources:
+  - https://cirt.net/passwords/?vendor=Alcatel

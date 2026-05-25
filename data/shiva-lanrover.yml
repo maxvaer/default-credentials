@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LanRover
+vendor: Shiva
+slug: shiva-lanrover
+credentials:
+  - username: root
+    password: ""
+    role: Administrator
+  - username: guest
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=Shiva

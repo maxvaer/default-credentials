@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Spectrum
+vendor: CareStream Health
+slug: carestream-health-spectrum
+credentials:
+  - username: KeyOperator
+    password: DV5800
+    role: Level 2
+    service: http
+    source: http://www.spectrumxray.com/sites/default/files/pdfs/Carestream-DryView-5800-5850.pdf
+  - username: LocalService
+    password: DV5800
+    role: Level 3
+    service: http
+    source: http://www.spectrumxray.com/sites/default/files/pdfs/Carestream-DryView-5800-5850.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=CareStream%20Health

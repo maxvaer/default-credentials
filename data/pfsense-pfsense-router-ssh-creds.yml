@@ -1,0 +1,10 @@
+product: PFSense Router SSH Creds
+vendor: Pfsense
+slug: pfsense-pfsense-router-ssh-creds
+credentials:
+  - username: admin
+    password: pfsense
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/pfsense/ssh_default_creds.py
+    verified: false
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/pfsense/ssh_default_creds.py

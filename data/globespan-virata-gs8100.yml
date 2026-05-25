@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: GS8100
+vendor: Globespan Virata
+slug: globespan-virata-gs8100
+credentials:
+  - username: DSL
+    password: DSL
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Globespan%20Virata

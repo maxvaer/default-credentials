@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ConnectReach
+vendor: Vina Technologies
+slug: vina-technologies-connectreach
+credentials:
+  - username: (blank)
+    password: ""
+sources:
+  - https://cirt.net/passwords/?vendor=Vina%20Technologies

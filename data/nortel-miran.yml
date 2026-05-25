@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MIRAN
+vendor: Nortel
+slug: nortel-miran
+credentials:
+  - username: distrib
+    password: distrib0
+  - username: admin
+    password: admin000
+  - username: user
+    password: user0000
+  - username: admin
+    password: admin000
+    versions:
+      - 3.XX
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Enovia V6
+vendor: Dassault Systemes
+slug: dassault-systemes-enovia-v6
+credentials:
+  - username: Test Everything
+    password: ""
+    source: http://public.dhe.ibm.com/partnerworld/pub/whitepaper/193d6.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Dassault%20Systemes

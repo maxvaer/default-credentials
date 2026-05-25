@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Axis Network Camera
+vendor: Axis Communications
+slug: axis-communications-axis-network-camera
+credentials:
+  - username: root
+    password: pass
+    versions:
+      - 2120, 2110, 2100, 200+, 200
+    role: Administrator
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Axis%20Communications

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Fibre Switch
+vendor: IBM
+slug: ibm-fibre-switch
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - 3534 F08
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

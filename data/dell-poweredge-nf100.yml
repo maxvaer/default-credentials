@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PowerEdge NF100
+vendor: Dell
+slug: dell-poweredge-nf100
+credentials:
+  - username: Administrator
+    password: storageserver
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

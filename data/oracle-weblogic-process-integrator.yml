@@ -1,0 +1,32 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WebLogic Process Integrator
+vendor: Oracle
+slug: oracle-weblogic-process-integrator
+credentials:
+  - username: system
+    password: security
+    versions:
+      - "2.0"
+  - username: admin
+    password: security
+    versions:
+      - "2.0"
+  - username: mary
+    password: password
+    versions:
+      - "2.0"
+  - username: joe
+    password: password
+    versions:
+      - "2.0"
+  - username: wlpisystem
+    password: wlpisystem
+    versions:
+      - "2.0"
+  - username: wlcsystem
+    password: wlcsystem
+    versions:
+      - "2.0"
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

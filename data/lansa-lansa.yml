@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LANSA
+vendor: LANSA
+slug: lansa-lansa
+credentials:
+  - username: WEBADM
+    password: password
+    versions:
+      - "9.1"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=LANSA

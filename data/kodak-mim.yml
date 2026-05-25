@@ -1,0 +1,22 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MIM
+vendor: Kodak
+slug: kodak-mim
+credentials:
+  - username: PLMIMService
+    password: NetServer
+    source: http://yeec.com/uploadimages1/forum/yingxiang/kodak/mim_service_manual_v6_1.pdf
+  - username: Service
+    password: Service
+    service: serial
+    source: http://yeec.com/uploadimages1/forum/yingxiang/kodak/mim_service_manual_v6_1.pdf
+  - username: RNIServiceManager
+    password: NetServer
+    source: http://yeec.com/uploadimages1/forum/yingxiang/kodak/mim_service_manual_v6_1.pdf
+  - username: SA
+    password: PASSWORD
+    role: Administrator
+    service: http
+    source: http://yeec.com/uploadimages1/forum/yingxiang/kodak/mim_service_manual_v6_1.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Kodak

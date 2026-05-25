@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: StorPoint CD E100
+vendor: Axis
+slug: axis-storpoint-cd-e100
+credentials:
+  - username: root
+    password: pass
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Axis

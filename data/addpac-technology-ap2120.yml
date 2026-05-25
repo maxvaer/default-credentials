@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AP2120
+vendor: AddPac Technology
+slug: addpac-technology-ap2120
+credentials:
+  - username: root
+    password: router
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=AddPac%20Technology

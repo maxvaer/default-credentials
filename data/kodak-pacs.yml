@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PACS
+vendor: Kodak
+slug: kodak-pacs
+credentials:
+  - username: PACSLinkIP
+    password: NetServer
+    source: http://yeec.com/uploadimages1/forum/yingxiang/kodak/mim_service_manual_v6_1.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Kodak

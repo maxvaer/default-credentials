@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Daewoo
+slug: daewoo-pc-bios
+credentials:
+  - username: N/A
+    password: Daewuu
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Daewoo

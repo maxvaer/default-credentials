@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WorkCentre/DocumentCentre
+vendor: Xerox
+slug: xerox-workcentredocumentcentre
+credentials:
+  - username: savelogs
+    password: crash
+sources:
+  - https://cirt.net/passwords/?vendor=Xerox

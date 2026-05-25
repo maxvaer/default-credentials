@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Go
+vendor: Magento
+slug: magento-go
+credentials:
+  - username: admin
+    password: "123123"
+    role: Administrator
+    service: http
+    source: http://www.magentocommerce.com/wiki/recover/resetting-admin-password
+sources:
+  - https://cirt.net/passwords/?vendor=Magento

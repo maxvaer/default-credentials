@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ADSL Modem
+vendor: Zoom
+slug: zoom-adsl-modem
+credentials:
+  - username: admin
+    password: zoomadsl
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Zoom

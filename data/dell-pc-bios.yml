@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Dell
+slug: dell-pc-bios
+credentials:
+  - username: N/A
+    password: Dell
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

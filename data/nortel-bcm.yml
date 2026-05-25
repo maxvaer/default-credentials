@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: BCM
+vendor: Nortel
+slug: nortel-bcm
+credentials:
+  - username: supervisor
+    password: visor
+    versions:
+      - 3.5 - 3-7
+    role: Administrator
+  - username: administrator
+    password: PlsChgMe!
+    versions:
+      - 3.5 - 3-7
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

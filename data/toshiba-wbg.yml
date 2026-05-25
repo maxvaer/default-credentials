@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WBG
+vendor: Toshiba
+slug: toshiba-wbg
+credentials:
+  - username: super
+    password: superpass
+sources:
+  - https://cirt.net/passwords/?vendor=Toshiba

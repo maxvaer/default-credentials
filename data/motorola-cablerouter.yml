@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cablerouter
+vendor: Motorola
+slug: motorola-cablerouter
+credentials:
+  - username: cablecom
+    password: router
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Motorola

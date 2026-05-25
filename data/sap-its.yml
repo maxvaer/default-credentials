@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ITS
+vendor: SAP
+slug: sap-its
+credentials:
+  - username: itsadmin
+    password: init
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

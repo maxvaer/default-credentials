@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FortiGate
+vendor: Fortinet
+slug: fortinet-fortigate
+credentials:
+  - username: maintainer
+    password: pbcpbn(add-serial-number)
+    role: Administrator
+    notes: You must have physical access to the system.
+  - username: ""
+    password: bcpb(serial number of the firewall)
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Fortinet

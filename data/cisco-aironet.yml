@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AIRONET
+vendor: Cisco
+slug: cisco-aironet
+credentials:
+  - username: Cisco
+    password: Cisco
+    role: Administrator
+  - username: ""
+    password: _Cisco
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

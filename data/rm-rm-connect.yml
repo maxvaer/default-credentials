@@ -1,0 +1,39 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RM Connect
+vendor: RM
+slug: rm-rm-connect
+credentials:
+  - username: admin2
+    password: changeme
+  - username: topicres
+    password: password
+  - username: topicnorm
+    password: password
+  - username: topicalt
+    password: password
+  - username: temp1
+    password: password
+  - username: teacher
+    password: password
+  - username: setup
+    password: changeme
+  - username: RMUser1
+    password: password
+  - username: replicator
+    password: replicator
+  - username: guest
+    password: ""
+  - username: deskres
+    password: password
+  - username: desknorm
+    password: password
+  - username: deskman
+    password: changeme
+  - username: deskalt
+    password: password
+  - username: adminstrator
+    password: changeme
+  - username: admin
+    password: rmnetlm
+sources:
+  - https://cirt.net/passwords/?vendor=RM

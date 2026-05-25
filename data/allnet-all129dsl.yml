@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ALL129DSL
+vendor: Allnet
+slug: allnet-all129dsl
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://www.allnet.de/
+sources:
+  - https://cirt.net/passwords/?vendor=Allnet

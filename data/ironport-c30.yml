@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: C30
+vendor: IronPort
+slug: ironport-c30
+credentials:
+  - username: admin
+    password: ironport
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=IronPort

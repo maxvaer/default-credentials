@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DI-524
+vendor: Edimax
+slug: edimax-di-524
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    notes: "Default IP: 192.168.0.1"
+sources:
+  - https://cirt.net/passwords/?vendor=Edimax

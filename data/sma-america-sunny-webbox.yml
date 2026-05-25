@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sunny Webbox
+vendor: SMA America
+slug: sma-america-sunny-webbox
+credentials:
+  - username: ""
+    password: sma
+    role: Installer
+    source: http://files.sma.de/dl/4253/SWebBox-BUS-eng-111033.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=SMA%20America

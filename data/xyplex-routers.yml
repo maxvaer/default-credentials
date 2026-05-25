@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Routers
+vendor: Xyplex
+slug: xyplex-routers
+credentials:
+  - username: N/A
+    password: access
+    role: User
+  - username: N/A
+    password: system
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Xyplex

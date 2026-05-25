@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Domino Go
+vendor: IBM
+slug: ibm-domino-go
+credentials:
+  - username: webadmin
+    password: webibm
+    role: Administrator
+    notes: Lotus
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

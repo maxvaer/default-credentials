@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Interlogix truVision IP Camera
+vendor: United Technologies Corporation
+slug: united-technologies-corporation-interlogix-truvision-ip-camera
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    service: http
+    source: http://www.interlogix.com/_/assets/library/1072627A%20TruVision%20IP%20Camera%20Configuration%20Manual.pdf
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=United%20Technologies%20Corporation

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ACEmanager
+vendor: Sierra Wireless
+slug: sierra-wireless-acemanager
+credentials:
+  - username: user
+    password: "12345"
+    service: http
+    notes: "Default interface: http://192.168.13.31:9191/"
+    source: http://mycusthelp.net/SIERRAWIRELESS/_cs/AnswerDetail.aspx?sSessionID=&aid=468
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Sierra%20Wireless

@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: M250
+vendor: Spider Systems
+slug: spider-systems-m250
+credentials:
+  - username: (blank)
+    password: hello
+sources:
+  - https://cirt.net/passwords/?vendor=Spider%20Systems

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DWL-700AP
+vendor: Dlink
+slug: dlink-dwl-700ap
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Dlink

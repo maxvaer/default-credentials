@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Analytics
+vendor: FatWire
+slug: fatwire-analytics
+credentials:
+  - username: fwadmin
+    password: xceladmin
+    role: Administrator
+    service: http
+    source: http://www.vvgr.demon.co.uk/FatWire_Analytics.pdf
+  - username: firstsite
+    password: firstsite
+    role: Administrator
+    service: http
+    source: http://www.vvgr.demon.co.uk/FatWire_Analytics.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=FatWire

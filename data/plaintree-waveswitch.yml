@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Waveswitch
+vendor: PlainTree
+slug: plaintree-waveswitch
+credentials:
+  - username: (blank)
+    password: default.password
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=PlainTree

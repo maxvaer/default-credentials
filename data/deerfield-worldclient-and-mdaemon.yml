@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WorldClient and MDaemon
+vendor: Deerfield
+slug: deerfield-worldclient-and-mdaemon
+credentials:
+  - username: MDaemon
+    password: MServer
+    versions:
+      - 5.0.5.0
+    notes: Can be used to send/receive email remotely.
+sources:
+  - https://cirt.net/passwords/?vendor=Deerfield

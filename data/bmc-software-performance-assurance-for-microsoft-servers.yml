@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Performance Assurance for Microsoft Servers
+vendor: BMC Software
+slug: bmc-software-performance-assurance-for-microsoft-servers
+credentials:
+  - username: Best1_User
+    password: BackupU$r
+    role: Administrator
+    notes: ftp://ftp.bmc.com/pub/perform/resolutions/15063490.pdf
+    source: http://krebsonsecurity.com/2014/01/new-clues-in-the-target-breach/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=BMC%20Software

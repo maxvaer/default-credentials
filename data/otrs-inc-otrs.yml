@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OTRS
+vendor: OTRS Inc.
+slug: otrs-inc-otrs
+credentials:
+  - username: root@localhost
+    password: root
+    role: Administrator
+    service: http
+    source: http://doc.otrs.org/2.4/en/html/c444.html
+sources:
+  - https://cirt.net/passwords/?vendor=OTRS%20Inc.

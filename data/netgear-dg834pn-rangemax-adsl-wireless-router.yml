@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DG834PN RangeMax ADSL Wireless Router
+vendor: Netgear
+slug: netgear-dg834pn-rangemax-adsl-wireless-router
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    source: http://aanet.net.au/mm/NetGear/dg834pn_ref_manual_11Nov05.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

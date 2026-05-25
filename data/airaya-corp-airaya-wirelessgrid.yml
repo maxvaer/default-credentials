@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AIRAYA WirelessGRID
+vendor: AIRAYA Corp
+slug: airaya-corp-airaya-wirelessgrid
+credentials:
+  - username: Airaya
+    password: Airaya
+    role: Administrator
+    notes: The default IP address is 192.168.1.70.
+    source: http://www.airaya.com/support/guides/WirelessGRID-Manual_O.pdf
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=AIRAYA%20Corp

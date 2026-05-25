@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MP3Mystic
+vendor: MP3Mystic
+slug: mp3mystic-mp3mystic
+credentials:
+  - username: admin
+    password: mp3mystic
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=MP3Mystic

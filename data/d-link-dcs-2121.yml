@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DCS-2121
+vendor: D-Link
+slug: d-link-dcs-2121
+credentials:
+  - username: root
+    password: admin
+    versions:
+      - "1.04"
+    role: Administrator
+    source: http://newsoft-tech.blogspot.com/2010/09/d-link-dcs-2121-and-state-of-embedded.html
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

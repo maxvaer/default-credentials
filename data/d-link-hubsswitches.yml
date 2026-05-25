@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: hubs/switches
+vendor: D-Link
+slug: d-link-hubsswitches
+credentials:
+  - username: D-Link
+    password: D-Link
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

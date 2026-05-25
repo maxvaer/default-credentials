@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CISO AIRONET 1100 SERIES
+vendor: Cisco
+slug: cisco-ciso-aironet-1100-series
+credentials:
+  - username: ""
+    password: Cisco
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

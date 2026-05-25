@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cisco Broadband Troubleshooter (CBT)
+vendor: Cisco
+slug: cisco-cisco-broadband-troubleshooter-cbt
+credentials:
+  - username: admin
+    password: changeme
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

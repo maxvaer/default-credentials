@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Hicom 150E PBX
+vendor: Siemens Corp
+slug: siemens-corp-hicom-150e-pbx
+credentials:
+  - username: "31994"
+    password: "31994"
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

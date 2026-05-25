@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Goldstream
+vendor: LGIC
+slug: lgic-goldstream
+credentials:
+  - username: LR-ISDN
+    password: LR-ISDN
+sources:
+  - https://cirt.net/passwords/?vendor=LGIC

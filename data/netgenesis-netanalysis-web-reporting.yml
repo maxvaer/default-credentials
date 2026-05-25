@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NetAnalysis Web Reporting
+vendor: NetGenesis
+slug: netgenesis-netanalysis-web-reporting
+credentials:
+  - username: naadmin
+    password: naadmin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=NetGenesis

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: StorPoint NAS 100
+vendor: Axis
+slug: axis-storpoint-nas-100
+credentials:
+  - username: root
+    password: pass
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Axis

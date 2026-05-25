@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Snap Appliance
+vendor: Snap Appliance
+slug: snap-appliance-snap-appliance
+credentials:
+  - username: admin
+    password: admin
+    service: https
+sources:
+  - https://cirt.net/passwords/?vendor=Snap%20Appliance

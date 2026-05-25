@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Beltane
+vendor: Rainer Wichmann
+slug: rainer-wichmann-beltane
+credentials:
+  - username: rainer
+    password: wichmann
+    role: Administrator
+    source: http://la-samhna.de/beltane/beltane_help/installing.html#POSTINSTALL
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Rainer%20Wichmann

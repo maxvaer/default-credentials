@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vectra
+vendor: Hewlett-Packard
+slug: hewlett-packard-vectra
+credentials:
+  - username: N/A
+    password: hewlpack
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

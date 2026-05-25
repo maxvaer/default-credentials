@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: CTX International
+slug: ctx-international-pc-bios
+credentials:
+  - username: N/A
+    password: CTX_123
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=CTX%20International

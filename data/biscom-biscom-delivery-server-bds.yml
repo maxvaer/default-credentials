@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Biscom Delivery Server (BDS)
+vendor: Biscom
+slug: biscom-biscom-delivery-server-bds
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    source: http://ticsoftware.helpserve.com/Knowledgebase/Article/GetAttachment/48/40
+sources:
+  - https://cirt.net/passwords/?vendor=Biscom

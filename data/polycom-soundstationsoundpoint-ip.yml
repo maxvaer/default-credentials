@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Soundstation/SoundPoint IP
+vendor: Polycom
+slug: polycom-soundstationsoundpoint-ip
+credentials:
+  - username: Polycom
+    password: "456"
+    role: Administrator
+    source: http://support.polycom.com/global/documents/support/technical/products/voice/SoundPointIP_Resetting_Log_Files_QT18298.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Polycom

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MSC 5100
+vendor: Colubris Networks
+slug: colubris-networks-msc-5100
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - "5100"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Colubris%20Networks

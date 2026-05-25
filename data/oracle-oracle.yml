@@ -1,0 +1,427 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Oracle
+vendor: Oracle
+slug: oracle-oracle
+credentials:
+  - username: LBACSYS
+    password: LBACSYS
+  - username: OAS_PUBLIC
+    password: OAS_PUBLIC
+  - username: MXAGENT
+    password: MXAGENT
+  - username: MTS_USER
+    password: MTS_PASSWORD
+  - username: MASTER
+    password: PASSWORD
+  - username: LIBRARIAN
+    password: SHELVES
+  - username: IMEDIA
+    password: IMEDIA
+  - username: FROSTY
+    password: SNOWMAN
+  - username: ESTOREUSER
+    password: ESTORE
+  - username: EJSADMIN
+    password: EJSADMIN
+  - username: DES
+    password: DES
+  - username: DBI
+    password: MUMBLEFRATZ
+  - username: CQSCHEMAUSER
+    password: PASSWORD
+  - username: COMPIERE
+    password: COMPIERE
+  - username: ADMIN
+    password: WELCOME
+    role: Administrator
+  - username: CISINFO
+    password: CISINFO
+  - username: CIS
+    password: CIS
+  - username: CIDS
+    password: CIDS
+  - username: BC4J
+    password: BC4J
+  - username: AQ
+    password: AQ
+  - username: CENTRA
+    password: CENTRA
+  - username: ADMIN
+    password: JETSPEED
+  - username: ADAMS
+    password: WOOD
+  - username: ADLDEMO
+    password: ADLDEMO
+  - username: APPLSYS
+    password: FND
+  - username: APPLSYSPUB
+    password: FNDPUB
+  - username: APPS
+    password: APPS
+  - username: AQDEMO
+    password: AQDEMO
+  - username: AQJAVA
+    password: AQJAVA
+  - username: AQUSER
+    password: AQUSER
+  - username: AUDIOUSER
+    password: AUDIOUSER
+  - username: AURORA$JIS$UTILITY$
+    password: ""
+  - username: AURORA$ORB$UNAUTHENTICATED
+    password: INVALID
+  - username: BLAKE
+    password: PAPER
+  - username: CATALOG
+    password: CATALOG
+  - username: CDEMO82
+    password: CDEMO82
+  - username: CDEMORID
+    password: CDEMORID
+  - username: CDEMOUCB
+    password: CDEMOUCB
+  - username: CLARK
+    password: CLOTH
+  - username: COMPANY
+    password: COMPANY
+    notes: All Privs
+  - username: CSMIG
+    password: CSMIG
+  - username: CTXDEMO
+    password: CTXDEMO
+  - username: CTXSYS
+    password: CTXSYS
+  - username: DBSNMP
+    password: DBSNMP
+  - username: MDSYS
+    password: MDSYS
+    notes: All Privileges with Admin
+  - username: DEMO9
+    password: DEMO9
+  - username: EMP
+    password: EMP
+  - username: EVENT
+    password: EVENT
+  - username: FINANCE
+    password: FINANCE
+  - username: FND
+    password: FND
+  - username: GPLD
+    password: GPLD
+  - username: GPFD
+    password: GPFD
+  - username: HLW
+    password: HLW
+  - username: HR
+    password: HR
+  - username: IMAGEUSER
+    password: IMAGEUSER
+  - username: JMUSER
+    password: JMUSER
+  - username: JONES
+    password: STEEL
+  - username: MFG
+    password: MFG
+    notes: All Privs
+  - username: MIGRATE
+    password: MIGRATE
+  - username: MILLER
+    password: MILLER
+  - username: MMO2
+    password: MMO2
+  - username: MOREAU
+    password: MOREAU
+  - username: MODTEST
+    password: YES
+  - username: MTSSYS
+    password: MTSSYS
+  - username: NAMES
+    password: NAMES
+  - username: OCITEST
+    password: OCITEST
+  - username: ODS
+    password: ODS
+  - username: OE
+    password: OE
+  - username: OLAPDBA
+    password: OLAPDBA
+  - username: PM
+    password: PM
+  - username: OLAPSVR
+    password: INSTANCE
+  - username: OLAPSYS
+    password: MANAGER
+  - username: ORACACHE
+    password: (random password)
+  - username: ORDPLUGINS
+    password: ORDPLUGINS
+  - username: ORDSYS
+    password: ORDSYS
+  - username: OSE$HTTP$ADMIN
+    password: (random password)
+  - username: OUTLN
+    password: OUTLN
+  - username: PERFSTAT
+    password: PERFSTAT
+  - username: PO
+    password: PO
+    notes: DBA
+  - username: PO7
+    password: PO7
+  - username: PORTAL30
+    password: PORTAL31
+  - username: PORTAL30_DEMO
+    password: PORTAL30_DEMO
+  - username: PORTAL30_PUBLIC
+    password: PORTAL30_PUBLIC
+  - username: PORTAL30_SSO
+    password: PORTAL30_SSO
+  - username: PORTAL30_SSO_PS
+    password: PORTAL30_SSO_PS
+  - username: PORTAL30_SSO_PUBLIC
+    password: PORTAL30_SSO_PUBLIC
+  - username: POWERCARTUSER
+    password: POWERCARTUSER
+  - username: PRIMARY
+    password: PRIMARY
+  - username: PUBSUB
+    password: PUBSUB
+    notes: DBA
+  - username: QS
+    password: QS
+  - username: QS_ADM
+    password: QS_ADM
+  - username: QS_CB
+    password: QS_CB
+  - username: QS_CBADM
+    password: QS_CBADM
+  - username: QS_CS
+    password: QS_CS
+  - username: QS_ES
+    password: QS_ES
+  - username: QS_OS
+    password: QS_OS
+  - username: QS_WS
+    password: QS_WS
+  - username: RE
+    password: RE
+  - username: REPADMIN
+    password: REPADMIN
+  - username: RMAIL
+    password: RMAIL
+  - username: RMAN
+    password: RMAN
+  - username: SAMPLE
+    password: SAMPLE
+    notes: DBA
+  - username: SECDEMO
+    password: SECDEMO
+  - username: SH
+    password: SH
+  - username: SYSADM
+    password: SYSADM
+  - username: TRACESVR
+    password: TRACE
+  - username: TSDEV
+    password: TSDEV
+  - username: TSUSER
+    password: TSUSER
+  - username: USER0
+    password: USER0
+  - username: USER1
+    password: USER1
+  - username: USER2
+    password: USER2
+  - username: USER3
+    password: USER3
+  - username: USER4
+    password: USER4
+  - username: USER5
+    password: USER5
+  - username: USER6
+    password: USER6
+  - username: USER7
+    password: USER7
+  - username: USER8
+    password: USER8
+  - username: USER9
+    password: USER9
+  - username: UTLBSTATU
+    password: UTLESTAT
+  - username: VIDEOUSER
+    password: VIDEO USER
+  - username: VIF_DEVELOPER
+    password: VIF_DEV_PWD
+  - username: VIRUSER
+    password: VIRUSER
+  - username: VRR1
+    password: VRR1
+  - username: WKSYS
+    password: WKSYS
+  - username: CTXSYS
+    password: ""
+  - username: DEMO8
+    password: DEMO8
+  - username: CDEMOCOR
+    password: CDEMOCOR
+  - username: ODSCOMMON
+    password: ODSCOMMON
+  - username: OEMADM
+    password: OEMADM
+  - username: OMWB_EMULATION
+    password: ORACLE
+  - username: OPENSPIRIT
+    password: OPENSPIRIT
+  - username: ORAREGSYS
+    password: ORAREGSYS
+  - username: OSP22
+    password: OSP22
+  - username: OWA
+    password: OWA
+  - username: OWA_PUBLIC
+    password: OWA_PUBLIC
+  - username: PANAMA
+    password: PANAMA
+  - username: PATROL
+    password: PATROL
+  - username: PLSQL
+    password: SUPERSECRET
+  - username: REP_MANAGER
+    password: DEMO
+  - username: REP_OWNER
+    password: DEMO
+  - username: REP_OWNER
+    password: REP_OWNER
+  - username: SAP
+    password: SAPR3
+  - username: SDOS_ICSAP
+    password: SDOS_ICSAP
+  - username: SITEMINDER
+    password: SITEMINDER
+  - username: SLIDE
+    password: SLIDEPW
+  - username: STARTER
+    password: STARTER
+  - username: STRAT_USER
+    password: STRAT_PASSWD
+  - username: SWPRO
+    password: SWPRO
+  - username: SWUSER
+    password: SWUSER
+  - username: SYMPA
+    password: SYMPA
+  - username: SYSMAN
+    password: OEM_TEMP
+  - username: TAHITI
+    password: TAHITI
+  - username: TDOS_ICSAP
+    password: TDOS_ICSAP
+  - username: TESTPILOT
+    password: TESTPILOT
+  - username: TRAVEL
+    password: TRAVEL
+  - username: TURBINE
+    password: TURBINE
+  - username: ULTIMATE
+    password: ULTIMATE
+  - username: USER
+    password: USER
+  - username: WEBCAL01
+    password: WEBCAL01
+  - username: WEBDB
+    password: WEBDB
+  - username: WEBREAD
+    password: WEBREAD
+  - username: WWW
+    password: WWW
+  - username: WWWUSER
+    password: WWWUSER
+  - username: XPRT
+    password: XPRT
+  - username: ADMINISTRATOR
+    password: ADMINISTRATOR
+    role: Administrator
+  - username: ADMINISTRATOR
+    password: admin
+    role: Administrator
+  - username: ANDY
+    password: SWORDFISH
+  - username: AP
+    password: AP
+  - username: APPUSER
+    password: APPUSER
+  - username: BRIO_ADMIN
+    password: BRIO_ADMIN
+  - username: DEV2000_DEMOS
+    password: DEV2000_DEMOS
+  - username: DISCOVERER_ADMIN
+    password: DISCOVERER_ADMIN
+  - username: DSGATEWAY
+    password: DSGATEWAY
+  - username: DSSYS
+    password: DSSYS
+  - username: GL
+    password: GL
+  - username: HCPARK
+    password: HCPARK
+  - username: JWARD
+    password: AIROPLANE
+  - username: L2LDEMO
+    password: L2LDEMO
+  - username: MDDEMO
+    password: MDDEMO
+  - username: MDDEMO_CLERK
+    password: CLERK
+  - username: MDDEMO_MGR
+    password: MGR
+  - username: MGWUSER
+    password: MGWUSER
+  - username: ODM
+    password: ODM
+  - username: ODM_MTR
+    password: MTRPW
+  - username: OEMREP
+    password: OEMREP
+  - username: OO
+    password: OO
+  - username: ORASSO
+    password: ORASSO
+  - username: OWNER
+    password: OWNER
+  - username: PLEX
+    password: PLEX
+  - username: PORTAL30
+    password: PORTAL30
+  - username: PUBSUB1
+    password: PUBSUB1
+  - username: QDBA
+    password: QDBA
+  - username: REPORTS_USER
+    password: OEM_TEMP
+  - username: SERVICECONSUMER1
+    password: SERVICECONSUMER1
+  - username: SYS
+    password: D_SYSPW
+  - username: SYSTEM
+    password: D_SYSTPW
+  - username: DIP
+    password: DIP
+  - username: EXFSYS
+    password: EXFSYS
+  - username: internal
+    password: oracle
+  - username: scott
+    password: tiger or tigger
+  - username: system
+    password: manager
+  - username: sys
+    password: change_on_install
+  - username: demo
+    password: demo
+  - username: oracle
+    password: oracle
+  - username: sys
+    password: sys
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

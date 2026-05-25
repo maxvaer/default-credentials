@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DSL
+vendor: Linksys
+slug: linksys-dsl
+credentials:
+  - username: N/A
+    password: admin
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Linksys

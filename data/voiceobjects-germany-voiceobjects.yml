@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VoiceObjects
+vendor: VoiceObjects Germany
+slug: voiceobjects-germany-voiceobjects
+credentials:
+  - username: voadmin
+    password: manager
+    role: Administrator
+    service: http
+    source: http://developers.voiceobjects.com/docs/en/VO9/024-voiceobjectspreferences.htm
+sources:
+  - https://cirt.net/passwords/?vendor=VoiceObjects%20Germany

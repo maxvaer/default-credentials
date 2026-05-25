@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: MachSpeed
+slug: machspeed-pc-bios
+credentials:
+  - username: N/A
+    password: sp99dd
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=MachSpeed

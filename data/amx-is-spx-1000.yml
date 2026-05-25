@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IS-SPX-1000
+vendor: AMX
+slug: amx-is-spx-1000
+credentials:
+  - username: ""
+    password: ""
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

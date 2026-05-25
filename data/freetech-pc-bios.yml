@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Freetech
+slug: freetech-pc-bios
+credentials:
+  - username: N/A
+    password: Posterie
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Freetech

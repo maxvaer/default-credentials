@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Various Switches
+vendor: Allied Telesyn
+slug: allied-telesyn-various-switches
+credentials:
+  - username: manager
+    password: manager
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Allied%20Telesyn

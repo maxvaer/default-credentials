@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Firewall
+vendor: Cyberguard
+slug: cyberguard-firewall
+credentials:
+  - username: cgadmin
+    password: cgadmin
+    role: Administrator
+    service: console
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cyberguard

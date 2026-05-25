@@ -1,0 +1,295 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Generic
+vendor: UNIX
+slug: unix-generic
+credentials:
+  - username: operator
+    password: ""
+    role: User
+  - username: sync
+    password: sync
+    role: User
+  - username: shutdown
+    password: ""
+    role: User
+  - username: shutdown
+    password: shutdown
+    role: User
+  - username: setup
+    password: setup
+    role: Administrator
+  - username: root
+    password: ""
+    role: Administrator
+  - username: root
+    password: root
+    role: Administrator
+  - username: rje
+    password: rje
+    role: User
+  - username: powerdown
+    password: powerdown
+    role: User
+  - username: postmaster
+    password: ""
+    role: User
+  - username: postmaster
+    password: postmast
+    role: User
+  - username: oracle
+    password: ""
+    role: User
+  - username: sync
+    password: ""
+    role: User
+  - username: operator
+    password: operator
+    role: User
+  - username: nuucp
+    password: ""
+    role: User
+  - username: nobody
+    password: nobody
+    role: User
+  - username: nobody
+    password: ""
+    role: User
+  - username: news
+    password: ""
+    role: User
+  - username: news
+    password: news
+    role: User
+  - username: mountsys
+    password: mountsys
+    role: Administrator
+  - username: mountfsys
+    password: mountfsys
+    role: Administrator
+  - username: mountfs
+    password: mountfs
+    role: Administrator
+  - username: me
+    password: me
+    role: User
+  - username: me
+    password: ""
+    role: User
+  - username: umountfsys
+    password: umountfsys
+    role: User
+  - username: www
+    password: www
+    role: User
+  - username: www
+    password: ""
+    role: User
+  - username: webmaster
+    password: ""
+    role: User
+  - username: webmaster
+    password: webmaster
+    role: User
+  - username: web
+    password: web
+    role: User
+  - username: web
+    password: ""
+    role: User
+  - username: uucpadm
+    password: uucpadm
+    role: User
+  - username: uucp
+    password: uucp
+    role: User
+  - username: user
+    password: user
+    role: User
+  - username: unix
+    password: unix
+    role: User
+  - username: umountsys
+    password: umountsys
+    role: User
+  - username: adm
+    password: ""
+    role: Administrator
+  - username: umountfs
+    password: umountfs
+    role: User
+  - username: trouble
+    password: trouble
+    role: User
+  - username: system_admin
+    password: system_admin
+    role: Administrator
+  - username: system_admin
+    password: ""
+    role: Administrator
+  - username: sysbin
+    password: sysbin
+    role: Administrator
+  - username: sysadmin
+    password: sysadmin
+    role: Administrator
+  - username: sysadm
+    password: admin
+    role: Administrator
+  - username: sysadm
+    password: sysadm
+    role: Administrator
+  - username: sys
+    password: bin
+    role: Administrator
+  - username: sys
+    password: system
+    role: Administrator
+  - username: sys
+    password: sys
+    role: Administrator
+  - username: daemon
+    password: daemon
+    role: User
+  - username: fax
+    password: fax
+    role: User
+  - username: fax
+    password: ""
+    role: User
+  - username: fal
+    password: fal
+    role: User
+  - username: fal
+    password: ""
+    role: User
+  - username: dni
+    password: dni
+    role: User
+  - username: dni
+    password: ""
+    role: User
+  - username: demos
+    password: ""
+    role: User
+  - username: demos
+    password: demos
+    role: User
+  - username: demo
+    password: ""
+    role: User
+  - username: demo
+    password: demo
+    role: User
+  - username: daemon
+    password: ""
+    role: User
+  - username: man
+    password: man
+    role: User
+  - username: checksys
+    password: checksys
+    role: User
+  - username: checkfsys
+    password: checkfsys
+    role: User
+  - username: checkfs
+    password: checkfs
+    role: User
+  - username: bin
+    password: sys
+    role: Administrator
+  - username: bbs
+    password: ""
+    role: User
+  - username: bbs
+    password: bbs
+    role: User
+  - username: anon
+    password: anon
+    role: User
+  - username: administrator
+    password: ""
+    role: User
+  - username: administrator
+    password: administrator
+    role: User
+  - username: admin
+    password: admin
+    role: User
+  - username: adm
+    password: adm
+    role: Administrator
+  - username: ftp
+    password: ftp
+    role: User
+  - username: man
+    password: ""
+    role: User
+  - username: mail
+    password: mail
+    role: User
+  - username: mail
+    password: ""
+    role: User
+  - username: lynx
+    password: ""
+    role: User
+  - username: lynx
+    password: lynx
+    role: User
+  - username: lpadmin
+    password: lpadmin
+    role: User
+  - username: lpadm
+    password: lpadm
+    role: User
+  - username: lp
+    password: ""
+    role: User
+  - username: lp
+    password: lineprin
+    role: User
+  - username: lp
+    password: bin
+    role: User
+  - username: lp
+    password: lp
+    role: User
+  - username: install
+    password: install
+    role: Administrator
+  - username: informix
+    password: informix
+    role: User
+  - username: halt
+    password: ""
+    role: User
+  - username: halt
+    password: halt
+    role: User
+  - username: guest
+    password: ""
+    role: User
+  - username: guest
+    password: guestgue
+    role: User
+  - username: guest
+    password: guest
+    role: User
+  - username: gropher
+    password: ""
+    role: User
+  - username: gopher
+    password: gopher
+    role: User
+  - username: games
+    password: ""
+    role: User
+  - username: games
+    password: games
+    role: User
+  - username: ftp
+    password: ""
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=UNIX

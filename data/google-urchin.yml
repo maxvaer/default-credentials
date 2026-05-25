@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Urchin
+vendor: Google
+slug: google-urchin
+credentials:
+  - username: admin
+    password: urchin
+    role: Administrator
+    service: https
+sources:
+  - https://cirt.net/passwords/?vendor=Google

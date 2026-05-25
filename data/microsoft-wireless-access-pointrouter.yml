@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Access Point/Router
+vendor: Microsoft
+slug: microsoft-wireless-access-pointrouter
+credentials:
+  - username: MSHOME
+    password: MSHOME
+    versions:
+      - MN700
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Microsoft

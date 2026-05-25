@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Flowpoint/2000 ADSL
+vendor: Flowpoint
+slug: flowpoint-flowpoint2000-adsl
+credentials:
+  - username: N/A
+    password: ""
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Flowpoint

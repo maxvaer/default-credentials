@@ -1,0 +1,10 @@
+product: VideoIQ Camera
+vendor: Videoiq
+slug: videoiq-videoiq-camera
+credentials:
+  - username: supervisor
+    password: supervisor
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/videoiq/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/videoiq/ftp_default_creds.py

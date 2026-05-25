@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Saxon
+vendor: Black Widow Web Design Ltd
+slug: black-widow-web-design-ltd-saxon
+credentials:
+  - username: admin
+    password: nimda
+    versions:
+      - "5.4"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Black%20Widow%20Web%20Design%20Ltd

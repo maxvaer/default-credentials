@@ -1,0 +1,20 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Business Connector
+vendor: SAP
+slug: sap-business-connector
+credentials:
+  - username: Developer
+    password: isdev
+    versions:
+      - "4.7"
+  - username: Replicator
+    password: iscopy
+    versions:
+      - "4.7"
+  - username: Administrator
+    password: manage
+    versions:
+      - "4.7"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

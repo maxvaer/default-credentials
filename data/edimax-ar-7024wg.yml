@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AR-7024Wg
+vendor: Edimax
+slug: edimax-ar-7024wg
+credentials:
+  - username: admin
+    password: epicrouter
+    role: Administrator
+    notes: "Default IP: 10.0.0.2"
+sources:
+  - https://cirt.net/passwords/?vendor=Edimax

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: vmXfw
+vendor: NSI
+slug: nsi-vmxfw
+credentials:
+  - username: root
+    password: nsi
+    role: Administrator
+    source: http://www.nsi.com.au/vmpfw-install.htm
+sources:
+  - https://cirt.net/passwords/?vendor=NSI

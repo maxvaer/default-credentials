@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: i.LON Multiple
+vendor: Echelon Corporation
+slug: echelon-corporation-ilon-multiple
+credentials:
+  - username: ilon
+    password: ilon
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Echelon%20Corporation

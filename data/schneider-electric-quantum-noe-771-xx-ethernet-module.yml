@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Quantum NOE 771 xx Ethernet Module
+vendor: Schneider Electric
+slug: schneider-electric-quantum-noe-771-xx-ethernet-module
+credentials:
+  - username: USER
+    password: USER
+    source: http://www.alamedaelectric.com/Modicon%20Documents/PLC%20Quantum%20PLC%20NOE771xx%20User%20Manual%20v5.0.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Schneider%20Electric

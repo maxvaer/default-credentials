@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: e Branch Survivable 1000B
+vendor: Mediant
+slug: mediant-e-branch-survivable-1000b
+credentials:
+  - username: Admin
+    password: Admin
+    role: Administrator
+    service: http
+    source: https://www.audiocodes.com/media/8029/ltrt-39103-mediant-1000b-sba-quick-guide.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Mediant

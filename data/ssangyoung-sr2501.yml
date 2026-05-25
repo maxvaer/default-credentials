@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SR2501
+vendor: Ssangyoung
+slug: ssangyoung-sr2501
+credentials:
+  - username: (blank)
+    password: "2501"
+sources:
+  - https://cirt.net/passwords/?vendor=Ssangyoung

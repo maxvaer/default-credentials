@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Experience Manager/CQ
+vendor: Adobe
+slug: adobe-experience-managercq
+credentials:
+  - username: anonymous
+    password: anonymous
+    source: http://resources.infosecinstitute.com/adobe-cq-pentesting-guide-part-1/
+  - username: replication-receiver
+    password: replication-receiver
+    source: http://resources.infosecinstitute.com/adobe-cq-pentesting-guide-part-1/
+  - username: jdoe@geometrixx.info
+    password: jdoe
+    source: http://resources.infosecinstitute.com/adobe-cq-pentesting-guide-part-1/
+  - username: aparker@geometrixx.info
+    password: aparker
+    source: http://resources.infosecinstitute.com/adobe-cq-pentesting-guide-part-1/
+sources:
+  - https://cirt.net/passwords/?vendor=Adobe

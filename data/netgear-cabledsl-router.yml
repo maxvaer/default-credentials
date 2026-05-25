@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cable/DSL Router
+vendor: Netgear
+slug: netgear-cabledsl-router
+credentials:
+  - username: admin
+    password: "1234"
+    versions:
+      - RT-314
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

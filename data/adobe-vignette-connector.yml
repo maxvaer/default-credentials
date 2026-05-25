@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Vignette Connector
+vendor: Adobe
+slug: adobe-vignette-connector
+credentials:
+  - username: vgnadmin
+    password: vgnadmin
+    role: Administrator
+    service: http
+    source: http://dev.day.com/content/docs/en/crx/connectors/vignette/current.html
+sources:
+  - https://cirt.net/passwords/?vendor=Adobe

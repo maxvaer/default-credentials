@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: OpenStage SIP Webinterface
+vendor: Siemens
+slug: siemens-openstage-sip-webinterface
+credentials:
+  - username: ""
+    password: "123456"
+    role: Administrator
+    notes: Admin Menu
+    source: http://wiki.unify.com/wiki/OpenStage_SIP_FAQ#What_are_the_default_passwords.3F
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens

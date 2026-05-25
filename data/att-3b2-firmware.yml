@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: 3B2 Firmware
+vendor: AT&T
+slug: att-3b2-firmware
+credentials:
+  - username: N/A
+    password: mcp
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=AT%26T

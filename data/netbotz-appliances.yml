@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Appliances
+vendor: NetBotz
+slug: netbotz-appliances
+credentials:
+  - username: netbotz
+    password: netbotz
+sources:
+  - https://cirt.net/passwords/?vendor=NetBotz

@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Home Theater Controller AVMHTC1B
+vendor: Control4
+slug: control4-home-theater-controller-avmhtc1b
+credentials:
+  - username: ""
+    password: ducati900ss
+    role: Administrator
+    service: telnet
+    notes: Port 5800. Password may also be ducati996.
+    source: http://www.digitalmunition.com/_/Blog/Entries/2010/10/13_Control4_gear_is_umm..._backdoored,_I_guess.html
+  - username: root
+    password: t0talc0ntr0l4!
+    role: Administrator
+    service: telnet
+    source: http://www.digitalmunition.com/_/Blog/Entries/2010/10/13_Control4_gear_is_umm..._backdoored,_I_guess.html
+sources:
+  - https://cirt.net/passwords/?vendor=Control4

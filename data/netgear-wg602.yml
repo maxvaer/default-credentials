@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WG602
+vendor: Netgear
+slug: netgear-wg602
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - "2"
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Netgear

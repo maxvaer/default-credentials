@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HiTrack
+vendor: Hitachi Systems
+slug: hitachi-systems-hitrack
+credentials:
+  - username: admin
+    password: hds
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Hitachi%20Systems

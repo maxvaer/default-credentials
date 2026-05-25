@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SmartCipher
+vendor: Covertix
+slug: covertix-smartcipher
+credentials:
+  - username: Admin
+    password: Admin
+    role: Administrator
+    source: http://www.kagoon.com/smartcipher-installation-guide-docx/main
+sources:
+  - https://cirt.net/passwords/?vendor=Covertix

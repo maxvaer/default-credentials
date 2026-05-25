@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Hyperic HQ Portal
+vendor: Hyperic, Inc.
+slug: hyperic-inc-hyperic-hq-portal
+credentials:
+  - username: hqadmin
+    password: hqadmin
+    role: Administrator
+    service: http
+    source: http://support.hyperic.com/display/DOC/QuickStart+Installation
+sources:
+  - https://cirt.net/passwords/?vendor=Hyperic%2C%20Inc.

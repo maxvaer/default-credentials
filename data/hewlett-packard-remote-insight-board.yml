@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Remote Insight Board
+vendor: Hewlett-Packard
+slug: hewlett-packard-remote-insight-board
+credentials:
+  - username: Administrator
+    password: The last eight digits of the serial number
+    role: Administrator
+    service: http
+    notes: RILOE II
+    source: http://bizsupport1.austin.hp.com/bizsupport/TechSupport/Document.jsp?objectID=c01141537&lang=en&cc=us&taskId=101&prodSeriesId=428936&prodTypeId=15351
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

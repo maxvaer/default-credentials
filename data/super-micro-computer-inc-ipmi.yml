@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IPMI
+vendor: Super Micro Computer, Inc.
+slug: super-micro-computer-inc-ipmi
+credentials:
+  - username: ADMIN
+    password: ADMIN
+    role: Administrator
+    service: http
+    notes: Also known as Supermicro.
+    source: http://www.supermicro.com/manuals/other/Onboard_BMC_IPMI.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=Super%20Micro%20Computer%2C%20Inc.

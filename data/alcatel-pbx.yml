@@ -1,0 +1,65 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PBX
+vendor: Alcatel
+slug: alcatel-pbx
+credentials:
+  - username: halt
+    password: tlah
+    versions:
+      - "4400"
+    service: telnet
+    notes: This will immediately shutdown the 4400 upon login!  Account is UID 0.
+  - username: install
+    password: llatsni
+    versions:
+      - "4400"
+    service: telnet
+    notes: This will immediately shutdown the 4400 upon login!  Account is UID 0.
+  - username: dhs3pms
+    password: dhs3pms
+    versions:
+      - "4400"
+    service: telnet
+  - username: adfexc
+    password: adfexc
+    versions:
+      - "4400"
+    service: telnet
+  - username: client
+    password: client
+    versions:
+      - "4400"
+    service: telnet
+  - username: kermit
+    password: kermit
+    versions:
+      - "4400"
+    service: telnet
+  - username: dhs3mt
+    password: dhs3mt
+    versions:
+      - "4400"
+    service: telnet
+  - username: at4400
+    password: at4400
+    versions:
+      - "4400"
+    service: telnet
+  - username: mtch
+    password: mtch
+    versions:
+      - "4400"
+    service: telnet
+  - username: mtcl
+    password: mtcl
+    versions:
+      - "4400"
+    service: telnet
+  - username: root
+    password: letacla
+    versions:
+      - "4400"
+    role: root
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Alcatel

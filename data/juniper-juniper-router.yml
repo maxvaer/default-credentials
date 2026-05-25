@@ -1,0 +1,10 @@
+product: Juniper Router
+vendor: Juniper
+slug: juniper-juniper-router
+credentials:
+  - username: admin
+    password: abc123,super
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/juniper/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/juniper/ftp_default_creds.py

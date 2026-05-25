@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "1700"
+vendor: Exinda Networks
+slug: exinda-networks-1700
+credentials:
+  - username: admin
+    password: exinda
+    role: Administrator
+    notes: "Default Login: http://172.14.1.57/"
+sources:
+  - https://cirt.net/passwords/?vendor=Exinda%20Networks

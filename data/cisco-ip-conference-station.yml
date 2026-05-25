@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP Conference Station
+vendor: Cisco
+slug: cisco-ip-conference-station
+credentials:
+  - username: End User
+    password: "7936"
+    versions:
+      - "7936"
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

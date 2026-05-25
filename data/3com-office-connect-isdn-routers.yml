@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Office Connect ISDN Routers
+vendor: 3COM
+slug: 3com-office-connect-isdn-routers
+credentials:
+  - username: N/A
+    password: PASSWORD
+    versions:
+      - 5x0
+    role: Administrator
+    service: telnet
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

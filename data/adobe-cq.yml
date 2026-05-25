@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: CQ
+vendor: Adobe
+slug: adobe-cq
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    notes: This account is used for the connection between CQ WCM and CRX.
+    source: https://docs.adobe.com/docs/v5_2/html-resources/cq5_guide_power_user/ch07s02.html#sect_default_users_and_groups
+    verified: true
+  - username: author
+    password: author
+    notes: Can be used as a webmaster as it has access to the entire /content tree.
+    source: https://docs.adobe.com/docs/v5_2/html-resources/cq5_guide_power_user/ch07s02.html#sect_default_users_and_groups
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Adobe

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TVM-1600
+vendor: AMX
+slug: amx-tvm-1600
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+    source: http://www.amx.com/techsupport/PDFs/981.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=AMX

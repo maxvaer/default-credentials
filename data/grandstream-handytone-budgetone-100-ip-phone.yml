@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HandyTone Budgetone-100 IP Phone
+vendor: GrandStream
+slug: grandstream-handytone-budgetone-100-ip-phone
+credentials:
+  - username: ""
+    password: admin
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=GrandStream

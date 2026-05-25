@@ -1,0 +1,23 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: B-NAS, B-RAS
+vendor: UTStarcom
+slug: utstarcom-b-nas-b-ras
+credentials:
+  - username: field
+    password: field
+    versions:
+      - "1000"
+  - username: guru
+    password: "*3noguru"
+    versions:
+      - "1000"
+  - username: snmp
+    password: snmp
+    versions:
+      - "1000"
+  - username: dbase
+    password: dbase
+    versions:
+      - "1000"
+sources:
+  - https://cirt.net/passwords/?vendor=UTStarcom

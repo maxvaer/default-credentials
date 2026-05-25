@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Resumix
+vendor: Resumix
+slug: resumix-resumix
+credentials:
+  - username: root
+    password: resumix
+sources:
+  - https://cirt.net/passwords/?vendor=Resumix

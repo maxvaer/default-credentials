@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MPEG Realtime Encoders
+vendor: Audioactive
+slug: audioactive-mpeg-realtime-encoders
+credentials:
+  - username: N/A
+    password: telos
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Audioactive

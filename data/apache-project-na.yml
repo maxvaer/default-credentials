@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: N/A
+vendor: Apache Project
+slug: apache-project-na
+credentials:
+  - username: jj
+    password: ""
+    versions:
+      - Apache
+    role: script
+sources:
+  - https://cirt.net/passwords/?vendor=Apache%20Project

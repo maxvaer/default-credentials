@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HP-UX Web Server Suite
+vendor: Hewlett-Packard
+slug: hewlett-packard-hp-ux-web-server-suite
+credentials:
+  - username: admin
+    password: hp.com
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Hewlett-Packard

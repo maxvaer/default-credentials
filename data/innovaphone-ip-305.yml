@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IP 305
+vendor: Innovaphone
+slug: innovaphone-ip-305
+credentials:
+  - username: admin
+    password: ip305Beheer
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Innovaphone

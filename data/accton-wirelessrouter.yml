@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wirelessrouter
+vendor: ACCTON
+slug: accton-wirelessrouter
+credentials:
+  - username: ""
+    password: "0000"
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=ACCTON

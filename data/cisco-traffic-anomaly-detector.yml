@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Traffic Anomaly Detector
+vendor: Cisco
+slug: cisco-traffic-anomaly-detector
+credentials:
+  - username: ""
+    password: riverhead
+    service: snmp
+    source: http://www.cisco.com/en/US/products/ps5888/prod_release_note09186a0080237333.html
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

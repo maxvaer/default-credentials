@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Unknown
+vendor: Arrowpoint
+slug: arrowpoint-unknown
+credentials:
+  - username: (blank)
+    password: ""
+  - username: admin
+    password: system
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Arrowpoint

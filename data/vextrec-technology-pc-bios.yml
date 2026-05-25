@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Vextrec Technology
+slug: vextrec-technology-pc-bios
+credentials:
+  - username: N/A
+    password: Vextrex
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Vextrec%20Technology

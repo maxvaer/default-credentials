@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: MX2800
+vendor: Adtran
+slug: adtran-mx2800
+credentials:
+  - username: N/A
+    password: adtran
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Adtran

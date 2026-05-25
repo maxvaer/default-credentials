@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Tasman
+vendor: Nortel
+slug: nortel-tasman
+credentials:
+  - username: tasman
+    password: tasmannet
+sources:
+  - https://cirt.net/passwords/?vendor=Nortel

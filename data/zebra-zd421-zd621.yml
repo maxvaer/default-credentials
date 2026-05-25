@@ -1,0 +1,15 @@
+product: ZD421 / ZD621 Desktop Printers
+vendor: Zebra Technologies
+slug: zebra-zd421-zd621
+aliases: [zd421, zd621, zebra desktop printer]
+category: iot
+credentials:
+  - username: admin
+    password: "1234"
+    service: http
+    role: print server admin
+    notes: Factory default for the printer's built-in print server web admin, required for some features and WiFi configuration.
+    source: https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/t-zd421-zd621-ug-connecting-your-printer-to-a-computer/r-zd620-420-ethernet-lan-rj-45/r-zd200t-ug-print-server-user-id-and-password-defaults.html
+    verified: true
+sources:
+  - https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/

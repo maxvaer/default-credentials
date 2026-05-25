@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WL-HDD2.5
+vendor: Asus
+slug: asus-wl-hdd25
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    notes: "Default IP: 192.168.1.220"
+sources:
+  - https://cirt.net/passwords/?vendor=Asus

@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Remote Desktop
+vendor: Apple Computer
+slug: apple-computer-remote-desktop
+credentials:
+  - username: (blank)
+    password: xyzzy
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Apple%20Computer

@@ -1,0 +1,27 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sambar Server
+vendor: Sambar Technologies
+slug: sambar-technologies-sambar-server
+credentials:
+  - username: admin
+    password: ""
+    role: Administrator
+    service: http
+  - username: billy-bob
+    password: ""
+    role: Administrator
+    service: http
+  - username: guest
+    password: guest
+    role: User
+    service: http
+  - username: anonymous
+    password: ""
+    role: Other
+    service: http
+  - username: ftp
+    password: ""
+    role: Other
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Sambar%20Technologies

@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: LANplex
+vendor: 3COM
+slug: 3com-lanplex
+credentials:
+  - username: tech
+    password: tech
+    versions:
+      - "2500"
+    service: telnet
+  - username: debug
+    password: synnet
+    versions:
+      - "2500"
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: glFtpD
+vendor: glFtpD
+slug: glftpd-glftpd
+credentials:
+  - username: glftpd
+    password: glftpd
+    versions:
+      - all
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=glFtpD

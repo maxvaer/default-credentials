@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netblazer
+vendor: Telebit
+slug: telebit-netblazer
+credentials:
+  - username: snmp
+    password: nopasswd
+  - username: setup
+    password: setup
+sources:
+  - https://cirt.net/passwords/?vendor=Telebit

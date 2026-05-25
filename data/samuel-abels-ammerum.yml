@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Ammerum
+vendor: Samuel Abels
+slug: samuel-abels-ammerum
+credentials:
+  - username: user
+    password: password
+    versions:
+      - 0.6-1
+sources:
+  - https://cirt.net/passwords/?vendor=Samuel%20Abels

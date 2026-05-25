@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: HomeMatic
+vendor: eQ-3
+slug: eq-3-homematic
+credentials:
+  - username: root
+    password: MuZhlo9n%8!G
+    role: Administrator
+    notes: CCU2
+sources:
+  - https://cirt.net/passwords/?vendor=eQ-3

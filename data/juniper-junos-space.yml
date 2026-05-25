@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Junos Space
+vendor: Juniper
+slug: juniper-junos-space
+credentials:
+  - username: admin
+    password: abc123
+    role: Administrator
+    service: ssh
+    source: https://kb.juniper.net/InfoCenter/index?page=content&id=KB26220&actp=search
+  - username: super
+    password: juniper123
+    role: Administrator
+    service: http
+    source: https://kb.juniper.net/InfoCenter/index?page=content&id=KB26220&actp=search
+sources:
+  - https://cirt.net/passwords/?vendor=Juniper

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Proget
+vendor: Inedo
+slug: inedo-proget
+credentials:
+  - username: Admin
+    password: Admin
+    service: http
+    source: http://inedo.com/support/tutorials/getting-started-with-proget-private-npm-registries
+sources:
+  - https://cirt.net/passwords/?vendor=Inedo

@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Sentinel-AMT
+vendor: Lindsay Electronics
+slug: lindsay-electronics-sentinel-amt
+credentials:
+  - username: ADMINISTRATOR
+    password: SENTINEL
+    role: Administrator
+  - username: SENTINEL
+    password: SENTINEL
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Lindsay%20Electronics

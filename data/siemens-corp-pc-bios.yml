@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Siemens Corp
+slug: siemens-corp-pc-bios
+credentials:
+  - username: N/A
+    password: SKY_FOX
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Siemens%20Corp

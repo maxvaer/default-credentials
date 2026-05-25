@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SWAT
+vendor: Samba
+slug: samba-swat
+credentials:
+  - username: Any
+    password: Any
+    service: http
+    notes: Log in with any valid system user account/password.
+sources:
+  - https://cirt.net/passwords/?vendor=Samba

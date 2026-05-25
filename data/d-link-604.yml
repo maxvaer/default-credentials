@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "604"
+vendor: D-Link
+slug: d-link-604
+credentials:
+  - username: Admin
+    password: ""
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=D-Link

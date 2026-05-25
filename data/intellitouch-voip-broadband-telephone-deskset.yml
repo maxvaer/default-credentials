@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VoIP Broadband Telephone Deskset
+vendor: IntelliTouch
+slug: intellitouch-voip-broadband-telephone-deskset
+credentials:
+  - username: administrator
+    password: "1234"
+    versions:
+      - ITC 3002
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=IntelliTouch

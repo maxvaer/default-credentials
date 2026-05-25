@@ -1,0 +1,37 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: DEC-10
+vendor: Digital Equipment
+slug: digital-equipment-dec-10
+credentials:
+  - username: "2"
+    password: operator
+    role: Administrator
+  - username: "7"
+    password: maintain
+    role: User
+  - username: "5"
+    password: games
+    role: User
+  - username: "30"
+    password: games
+    role: User
+  - username: "2"
+    password: manager
+    role: Administrator
+  - username: "2"
+    password: syslib
+    role: Administrator
+  - username: "2"
+    password: maintain
+    role: Administrator
+  - username: "1"
+    password: manager
+    role: Administrator
+  - username: "1"
+    password: operator
+    role: Administrator
+  - username: "1"
+    password: syslib
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Digital%20Equipment

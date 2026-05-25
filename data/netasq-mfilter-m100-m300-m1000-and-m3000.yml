@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Mfilter M100, M300, M1000 and M3000
+vendor: Netasq
+slug: netasq-mfilter-m100-m300-m1000-and-m3000
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    notes: SSH to the management IP (default 10.0.0.254), or web interface http://10.0.0.254:81
+sources:
+  - https://cirt.net/passwords/?vendor=Netasq

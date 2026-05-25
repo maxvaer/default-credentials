@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: ICECap Manager
+vendor: NetworkICE
+slug: networkice-icecap-manager
+credentials:
+  - username: iceman
+    password: ""
+    versions:
+      - 2.0.22 <
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=NetworkICE

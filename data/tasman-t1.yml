@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: T1
+vendor: Tasman
+slug: tasman-t1
+credentials:
+  - username: Tasman
+    password: Tasmannet
+    versions:
+      - 1000, 4000, 6000, and 7000 Series Systems
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Tasman

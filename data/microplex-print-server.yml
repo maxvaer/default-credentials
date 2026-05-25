@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Print Server
+vendor: Microplex
+slug: microplex-print-server
+credentials:
+  - username: root
+    password: root
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Microplex

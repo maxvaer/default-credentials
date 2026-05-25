@@ -1,0 +1,10 @@
+product: JVC Camera
+vendor: Jvc
+slug: jvc-jvc-camera
+credentials:
+  - username: admin
+    password: jvc
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/jvc/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/jvc/ftp_default_creds.py

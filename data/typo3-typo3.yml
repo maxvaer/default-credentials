@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TYPO3
+vendor: TYPO3
+slug: typo3-typo3
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - "3.6"
+    role: Administrator
+  - username: ""
+    password: joh316
+    versions:
+      - 4.2.0
+    role: Administrator
+    service: http
+    notes: For InstallTool
+sources:
+  - https://cirt.net/passwords/?vendor=TYPO3

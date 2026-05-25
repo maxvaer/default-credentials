@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Verifone Junior
+vendor: Verifone
+slug: verifone-verifone-junior
+credentials:
+  - username: ""
+    password: "166816"
+    versions:
+      - "2.05"
+sources:
+  - https://cirt.net/passwords/?vendor=Verifone

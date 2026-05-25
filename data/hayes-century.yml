@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Century
+vendor: Hayes
+slug: hayes-century
+credentials:
+  - username: system
+    password: isp
+    versions:
+      - MR200
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Hayes

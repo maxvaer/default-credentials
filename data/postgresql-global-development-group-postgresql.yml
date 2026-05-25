@@ -1,0 +1,26 @@
+product: PostgreSQL
+vendor: PostgreSQL Global Development Group
+slug: postgresql-global-development-group-postgresql
+credentials:
+  - username: postgres
+    password: postgres
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt
+    verified: false
+  - username: postgres
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt
+    verified: false
+  - username: postgres
+    password: admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt
+    verified: false
+  - username: admin
+    password: admin
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt
+    verified: false
+  - username: admin
+    password: password
+    source: https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt
+    verified: false
+sources:
+  - https://github.com/rapid7/metasploit-framework/blob/master/data/wordlists/postgres_default_userpass.txt

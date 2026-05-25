@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: Research
+slug: research-pc-bios
+credentials:
+  - username: N/A
+    password: Col2ogro2
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Research

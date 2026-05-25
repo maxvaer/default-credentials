@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Lantronics Terminal Server
+vendor: Lantronics
+slug: lantronics-lantronics-terminal-server
+credentials:
+  - username: N/A
+    password: access
+    role: Administrator
+  - username: N/A
+    password: system
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Lantronics

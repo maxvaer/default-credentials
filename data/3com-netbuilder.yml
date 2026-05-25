@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NetBuilder
+vendor: 3COM
+slug: 3com-netbuilder
+credentials:
+  - username: N/A
+    password: ANYCOM
+    service: snmp
+    notes: SNMP disabled by default
+sources:
+  - https://cirt.net/passwords/?vendor=3COM

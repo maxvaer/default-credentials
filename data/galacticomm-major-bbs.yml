@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Major BBS
+vendor: Galacticomm
+slug: galacticomm-major-bbs
+credentials:
+  - username: Sysop
+    password: Sysop
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Galacticomm

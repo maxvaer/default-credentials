@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Splunk
+vendor: Splunk
+slug: splunk-splunk
+credentials:
+  - username: admin
+    password: changeme
+    role: administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Splunk

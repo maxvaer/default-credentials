@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Printserver
+vendor: Axis Communications
+slug: axis-communications-printserver
+credentials:
+  - username: root
+    password: pass
+    versions:
+      - 540/540+
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Axis%20Communications

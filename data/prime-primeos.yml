@@ -1,0 +1,70 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PrimeOS
+vendor: Prime
+slug: prime-primeos
+credentials:
+  - username: mfd
+    password: mfd
+    role: User
+  - username: test
+    password: test
+    role: User
+  - username: tele
+    password: tele
+    role: User
+  - username: system
+    password: system
+    role: Administrator
+  - username: system
+    password: prime
+    role: Administrator
+  - username: primos_cs
+    password: prime
+    role: User
+  - username: primos_cs
+    password: primos
+    role: User
+  - username: primenet
+    password: primeos
+    role: User
+  - username: primenet
+    password: primenet
+    role: User
+  - username: prime
+    password: prime
+    role: User
+  - username: netlink
+    password: netlink
+    role: User
+  - username: dos
+    password: dos
+    role: User
+  - username: mail
+    password: mail
+    role: User
+  - username: guest1
+    password: guest1
+    role: User
+  - username: guest1
+    password: guest
+    role: User
+  - username: guest
+    password: guest
+    role: User
+  - username: primeos
+    password: primeos
+    role: User
+  - username: primeos
+    password: prime
+    role: User
+  - username: prime
+    password: primeos
+    role: User
+  - username: maint
+    password: maint
+    role: User
+  - username: fam
+    password: fam
+    role: User
+sources:
+  - https://cirt.net/passwords/?vendor=Prime

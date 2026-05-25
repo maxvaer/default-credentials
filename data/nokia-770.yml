@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "770"
+vendor: Nokia
+slug: nokia-770
+credentials:
+  - username: root
+    password: rootme
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Nokia

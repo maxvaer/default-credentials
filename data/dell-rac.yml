@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RAC
+vendor: Dell
+slug: dell-rac
+credentials:
+  - username: root
+    password: calvin
+    role: Administrator
+    notes: Remote Access Card
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RNA Sensor
+vendor: Sourcefire
+slug: sourcefire-rna-sensor
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+  - username: root
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Sourcefire

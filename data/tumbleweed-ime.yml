@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IME
+vendor: Tumbleweed
+slug: tumbleweed-ime
+credentials:
+  - username: Admin
+    password: SECRET123
+    role: Administrator
+    service: https
+    notes: Case sensitive.
+sources:
+  - https://cirt.net/passwords/?vendor=Tumbleweed

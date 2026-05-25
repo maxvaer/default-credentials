@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: IDM Application Suite
+vendor: Questra Corporation
+slug: questra-corporation-idm-application-suite
+credentials:
+  - username: questra
+    password: questra
+    role: Administrator
+    service: http
+  - username: guest
+    password: guest
+    role: Guest
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Questra%20Corporation

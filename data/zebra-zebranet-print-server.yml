@@ -1,0 +1,16 @@
+product: ZebraNet Print Server
+vendor: Zebra Technologies
+slug: zebra-zebranet-print-server
+aliases: [zebranet, zebra print server]
+category: iot
+credentials:
+  - username: admin
+    password: "1234"
+    service: http
+    role: print server admin
+    notes: Standard default for the ZebraNet wired/wireless print server web admin across Zebra's printer line. Confirmed in the official Zebra knowledge base PDF and multiple per-model user guides.
+    source: https://www.zebra.com/content/dam/external-dam/knowledge-base/000016127/ZebraNet%20Password.pdf
+    verified: true
+sources:
+  - https://www.zebra.com/content/dam/external-dam/knowledge-base/000016127/ZebraNet%20Password.pdf
+  - https://docs.zebra.com/us/en/printers/desktop/zd421-and-zd621-desktop-printers-user-guide/c-zd620-420-setup/t-zd421-zd621-ug-connecting-your-printer-to-a-computer/r-zd620-420-ethernet-lan-rj-45/r-zd200t-ug-print-server-user-id-and-password-defaults.html

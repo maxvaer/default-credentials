@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: WaveNet
+vendor: Wireless, Inc.
+slug: wireless-inc-wavenet
+credentials:
+  - username: root
+    password: rootpass
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Wireless%2C%20Inc.

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: "3600"
+vendor: Cisco
+slug: cisco-3600
+credentials:
+  - username: Administrator
+    password: admin
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

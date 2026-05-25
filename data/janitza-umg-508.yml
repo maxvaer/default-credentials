@@ -1,0 +1,29 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: UMG 508
+vendor: Janitza
+slug: janitza-umg-508
+credentials:
+  - username: admin
+    password: Janitza
+    role: Administrator
+    service: ftp
+    notes: UMG 508, 509, 511, 604, and 605
+    source: https://wiki.janitza.de/display/GRIDVIS40/UMG+604+-+Passwort
+  - username: user
+    password: Janitza
+    role: User
+    service: ftp
+    notes: UMG 508, 509, 511, 604, and 605
+    source: https://wiki.janitza.de/display/GRIDVIS40/UMG+604+-+Passwort
+  - username: guest
+    password: Janitza
+    role: Guest
+    service: ftp
+    notes: UMG 508, 509, 511, 604, and 605
+    source: https://wiki.janitza.de/display/GRIDVIS40/UMG+604+-+Passwort
+  - username: Homepage Password
+    password: 0th
+    notes: UMG 508, 509, 511, 604, and 605
+    source: https://wiki.janitza.de/display/GRIDVIS40/UMG+604+-+Passwort
+sources:
+  - https://cirt.net/passwords/?vendor=Janitza

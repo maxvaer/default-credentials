@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Document Centre 432
+vendor: Xerox
+slug: xerox-document-centre-432
+credentials:
+  - username: admin
+    password: "22222"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Xerox

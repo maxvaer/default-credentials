@@ -1,0 +1,26 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Soho Routers
+vendor: TOTOLINK
+slug: totolink-soho-routers
+credentials:
+  - username: root
+    password: "12345"
+    notes: |-
+      G150R-V1
+      G300R-V1
+      N150RH-V1
+      N301RT-V1
+    source: https://pierrekim.github.io/advisories/2015-totolink-0x03.txt
+    verified: true
+  - username: onlime_r
+    password: "12345"
+    notes: |-
+      G150R-V1
+      G300R-V1
+      N150RH-V1
+      N301RT-V1
+    source: https://pierrekim.github.io/advisories/2015-totolink-0x03.txt
+    verified: true
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=TOTOLINK

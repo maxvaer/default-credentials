@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SNMP Adapter
+vendor: APC
+slug: apc-snmp-adapter
+credentials:
+  - username: apc
+    password: apc
+    versions:
+      - 2.x
+sources:
+  - https://cirt.net/passwords/?vendor=APC

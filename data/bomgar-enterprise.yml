@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Enterprise
+vendor: Bomgar
+slug: bomgar-enterprise
+credentials:
+  - username: admin
+    password: password
+    versions:
+      - "10.4"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Bomgar

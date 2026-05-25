@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: RT
+vendor: BestPractical
+slug: bestpractical-rt
+credentials:
+  - username: root
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=BestPractical

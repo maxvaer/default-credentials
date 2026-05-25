@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: C100BRS4H
+vendor: Conceptronic
+slug: conceptronic-c100brs4h
+credentials:
+  - username: admin
+    password: "1234"
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Conceptronic

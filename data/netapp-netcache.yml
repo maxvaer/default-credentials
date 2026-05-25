@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NetCache
+vendor: NetApp
+slug: netapp-netcache
+credentials:
+  - username: admin
+    password: NetCache
+    role: Administrator
+    notes: Now owned by Blue Coat Systems.
+sources:
+  - https://cirt.net/passwords/?vendor=NetApp

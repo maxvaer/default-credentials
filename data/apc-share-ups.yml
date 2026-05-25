@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Share-UPS
+vendor: APC
+slug: apc-share-ups
+credentials:
+  - username: N/A
+    password: serial number of the Share-UPS
+    versions:
+      - AP9207
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=APC

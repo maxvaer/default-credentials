@@ -1,0 +1,17 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cyclades-TS800
+vendor: Cyclades
+slug: cyclades-cyclades-ts800
+credentials:
+  - username: root
+    password: ""
+    versions:
+      - TS800
+    role: Administrator
+  - username: root
+    password: tslinux
+    versions:
+      - TS800
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Cyclades

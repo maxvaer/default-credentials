@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Get Access Service Control Agent
+vendor: Entrust
+slug: entrust-get-access-service-control-agent
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - 4.x
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=Entrust

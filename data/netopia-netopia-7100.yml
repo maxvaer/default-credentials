@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netopia 7100
+vendor: Netopia
+slug: netopia-netopia-7100
+credentials:
+  - username: ""
+    password: ""
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Netopia

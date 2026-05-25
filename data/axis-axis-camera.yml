@@ -1,0 +1,14 @@
+product: Axis Camera
+vendor: Axis
+slug: axis-axis-camera
+credentials:
+  - username: root
+    password: pass,admin
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/axis/ftp_default_creds.py
+    verified: true
+  - username: root
+    password: pass,root
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/axis/webinterface_http_auth_default_creds.py
+    verified: false
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/axis/ftp_default_creds.py

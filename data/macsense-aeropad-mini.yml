@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AeroPad Mini
+vendor: Macsense
+slug: macsense-aeropad-mini
+credentials:
+  - username: admin
+    password: admin
+    versions:
+      - WUA-800
+    service: http
+    notes: "Default IP: 192.168.1.50"
+sources:
+  - https://cirt.net/passwords/?vendor=Macsense

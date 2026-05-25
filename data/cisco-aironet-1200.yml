@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: AIRONET 1200
+vendor: Cisco
+slug: cisco-aironet-1200
+credentials:
+  - username: root
+    password: Cisco
+    role: Administrator
+    service: http
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

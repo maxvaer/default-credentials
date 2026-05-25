@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PC BIOS
+vendor: IBM
+slug: ibm-pc-bios
+credentials:
+  - username: N/A
+    password: IBM
+    role: Administrator
+    service: console
+  - username: N/A
+    password: MBIU0
+    role: Administrator
+    service: console
+  - username: N/A
+    password: sertafu
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=IBM

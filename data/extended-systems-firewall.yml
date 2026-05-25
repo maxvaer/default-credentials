@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Firewall
+vendor: Extended Systems
+slug: extended-systems-firewall
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Extended%20Systems

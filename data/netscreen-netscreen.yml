@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Netscreen
+vendor: Netscreen
+slug: netscreen-netscreen
+credentials:
+  - username: netscreen
+    password: netscreen
+    role: Administrator
+    service: telnet
+sources:
+  - https://cirt.net/passwords/?vendor=Netscreen

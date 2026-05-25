@@ -1,0 +1,10 @@
+product: Sentry360 Camera
+vendor: Sentry360
+slug: sentry360-sentry360-camera
+credentials:
+  - username: admin
+    password: "1234"
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/sentry360/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/cameras/sentry360/ftp_default_creds.py

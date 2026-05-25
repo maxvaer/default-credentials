@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: VPN/Firewall Appliance
+vendor: Symantec
+slug: symantec-vpnfirewall-appliance
+credentials:
+  - username: admin
+    password: ""
+    versions:
+      - 100/200
+    role: Administrator
+    notes: default IP is 192.168.0.1
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Symantec

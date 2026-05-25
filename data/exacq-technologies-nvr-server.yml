@@ -1,0 +1,18 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: NVR Server
+vendor: Exacq Technologies
+slug: exacq-technologies-nvr-server
+credentials:
+  - username: admin
+    password: admin256
+    role: Administrator
+    service: http
+    source: http://d1ni7hpbick8ut.cloudfront.net/ev-desktop-IP-quickstart-0309.pdf
+  - username: user
+    password: user5710
+    role: Restricted User
+    service: http
+    source: http://d1ni7hpbick8ut.cloudfront.net/ev-desktop-IP-quickstart-0309.pdf
+category: iot
+sources:
+  - https://cirt.net/passwords/?vendor=Exacq%20Technologies

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wireless Broadband Router 11Mbps
+vendor: Surecom
+slug: surecom-wireless-broadband-router-11mbps
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+category: network
+sources:
+  - https://cirt.net/passwords/?vendor=Surecom

@@ -1,0 +1,14 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: PHPlist
+vendor: Michiel
+slug: michiel-phplist
+credentials:
+  - username: admin
+    password: phplist
+    versions:
+      - 2.6.4
+    role: Administrator
+    service: http
+    source: http://freshmeat.net/projects/phplist/
+sources:
+  - https://cirt.net/passwords/?vendor=Michiel

@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Elite IPK
+vendor: NEC
+slug: nec-elite-ipk
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+    service: http
+sources:
+  - https://cirt.net/passwords/?vendor=NEC

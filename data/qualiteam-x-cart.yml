@@ -1,0 +1,9 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: X-Cart
+vendor: QualiTeam
+slug: qualiteam-x-cart
+credentials:
+  - username: master
+    password: master
+sources:
+  - https://cirt.net/passwords/?vendor=QualiTeam

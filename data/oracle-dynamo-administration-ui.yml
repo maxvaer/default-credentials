@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Dynamo Administration UI
+vendor: Oracle
+slug: oracle-dynamo-administration-ui
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    source: http://docs.oracle.com/cd/E22630_01/Platform.1002/pdf/ATGInstallGuide.pdf
+category: database
+sources:
+  - https://cirt.net/passwords/?vendor=Oracle

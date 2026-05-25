@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Wyse Rapport
+vendor: Dell
+slug: dell-wyse-rapport
+credentials:
+  - username: rapport
+    password: r@p8p0r+
+    role: Administrator
+    service: ftp
+    source: http://www.vennercorp.com/blog/2014/09/08/what-are-the-default-wyse-admin-passwords/
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Dell

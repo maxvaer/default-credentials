@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Packetshaper
+vendor: Packeteer
+slug: packeteer-packetshaper
+credentials:
+  - username: N/A
+    password: touchpwd=
+    role: touch
+    service: console
+    notes: Resets 'touch' password.
+sources:
+  - https://cirt.net/passwords/?vendor=Packeteer

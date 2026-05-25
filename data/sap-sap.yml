@@ -1,0 +1,43 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: SAP
+vendor: SAP
+slug: sap-sap
+credentials:
+  - username: SAPCPIC
+    password: admin
+    versions:
+      - "000"
+  - username: DDIC
+    password: "19920706"
+    versions:
+      - 000, 001
+  - username: SAP*
+    password: "06071992"
+    versions:
+      - 000, 001, 066
+  - username: EARLYWATCH
+    password: SUPPORT
+    versions:
+      - "066"
+  - username: SAP*
+    password: "06071992"
+    versions:
+      - R/3
+  - username: SAPCPIC
+    password: admin
+    versions:
+      - R/3
+  - username: DDIC
+    password: "19920706"
+    versions:
+      - R/3
+  - username: EARLYWATCH
+    password: SUPPORT
+    versions:
+      - R/3
+  - username: TMSADM
+    password: ""
+    versions:
+      - R/3
+sources:
+  - https://cirt.net/passwords/?vendor=SAP

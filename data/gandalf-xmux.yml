@@ -1,0 +1,19 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: XMUX
+vendor: Gandalf
+slug: gandalf-xmux
+credentials:
+  - username: ""
+    password: gandalf
+    notes: "Also found on XMUX's are the Logger and Machine LCN's. Use ports 2 and 3 respectively to reach these. Note: only seen these on Datapac, and other X.2X networks."
+  - username: ""
+    password: console
+    notes: "Also found on XMUX's are the Logger and Machine LCN's. Use ports 2 and 3 respectively to reach these. Note: only seen these on Datapac, and other X.2X networks."
+  - username: ""
+    password: system
+    notes: "Also found on XMUX's are the Logger and Machine LCN's. Use ports 2 and 3 respectively to reach these. Note: only seen these on Datapac, and other X.2X networks."
+  - username: ""
+    password: xmux
+    notes: "Also found on XMUX's are the Logger and Machine LCN's. Use ports 2 and 3 respectively to reach these. Note: only seen these on Datapac, and other X.2X networks."
+sources:
+  - https://cirt.net/passwords/?vendor=Gandalf

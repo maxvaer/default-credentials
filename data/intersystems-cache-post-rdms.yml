@@ -1,0 +1,11 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Cache Post-RDMS
+vendor: Intersystems
+slug: intersystems-cache-post-rdms
+credentials:
+  - username: system
+    password: sys
+    role: Administrator
+    service: console
+sources:
+  - https://cirt.net/passwords/?vendor=Intersystems

@@ -1,0 +1,28 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Speedstream
+vendor: Efficient
+slug: efficient-speedstream
+credentials:
+  - username: superuser
+    password: admin
+    role: Administrator
+  - username: ""
+    password: ""
+    versions:
+      - "5200"
+    notes: Default IP 10.0.0.1/8
+  - username: ""
+    password: ""
+    versions:
+      - "5600"
+    notes: Default IP 10.0.0.1/8
+  - username: login
+    password: admin
+    versions:
+      - 57xx and 59xx Series
+    role: Administrator
+    notes: |-
+      Default IP 192.168.254.254/24
+      The serial number can be used as the password if you  push the reset button for 3 seconds.
+sources:
+  - https://cirt.net/passwords/?vendor=Efficient

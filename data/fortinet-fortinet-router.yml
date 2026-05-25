@@ -1,0 +1,10 @@
+product: Fortinet Router
+vendor: Fortinet
+slug: fortinet-fortinet-router
+credentials:
+  - username: admin
+    password: ",maintainer"
+    source: https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/fortinet/ftp_default_creds.py
+    verified: true
+sources:
+  - https://github.com/threat9/routersploit/blob/master/routersploit/modules/creds/routers/fortinet/ftp_default_creds.py

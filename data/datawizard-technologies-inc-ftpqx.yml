@@ -1,0 +1,15 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: FtpQX
+vendor: DataWizard Technologies Inc.
+slug: datawizard-technologies-inc-ftpqx
+credentials:
+  - username: test
+    password: test
+    service: ftp
+    notes: "The 'test' user has READ and WRITE permissions on the C: drive by default."
+  - username: anonymous
+    password: ""
+    service: ftp
+    notes: "The 'anonymous' user has READ access on the C: drive by default."
+sources:
+  - https://cirt.net/passwords/?vendor=DataWizard%20Technologies%20Inc.

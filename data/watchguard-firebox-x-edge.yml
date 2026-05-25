@@ -1,0 +1,13 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Firebox X Edge
+vendor: WatchGuard
+slug: watchguard-firebox-x-edge
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    notes: https://192.168.111.1/
+    source: http://www.watchguard.com/help/docs/v70FireboxXEdge_QS.pdf
+sources:
+  - https://cirt.net/passwords/?vendor=WatchGuard

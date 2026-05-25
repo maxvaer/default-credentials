@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Administration Console
+vendor: Black Duck Software, Inc.
+slug: black-duck-software-inc-administration-console
+credentials:
+  - username: admin
+    password: admin
+    role: Administrator
+    service: http
+    notes: port 7081
+sources:
+  - https://cirt.net/passwords/?vendor=Black%20Duck%20Software%2C%20Inc.

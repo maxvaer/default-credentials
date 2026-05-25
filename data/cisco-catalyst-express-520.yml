@@ -1,0 +1,12 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Catalyst Express 520
+vendor: Cisco
+slug: cisco-catalyst-express-520
+credentials:
+  - username: cisco
+    password: cisco
+    role: Administrator
+    service: http
+    source: https://www.cisco.com/en/US/docs/switches/lan/catalystexpress520/quick/start/gsgen.html
+sources:
+  - https://cirt.net/passwords/?vendor=Cisco

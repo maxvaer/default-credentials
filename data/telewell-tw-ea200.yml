@@ -1,0 +1,10 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: TW-EA200
+vendor: Telewell
+slug: telewell-tw-ea200
+credentials:
+  - username: admin
+    password: password
+    role: Administrator
+sources:
+  - https://cirt.net/passwords/?vendor=Telewell

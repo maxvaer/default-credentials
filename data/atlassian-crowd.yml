@@ -1,0 +1,28 @@
+# Imported from CIRT.net. Review fields, then drop this comment.
+product: Crowd
+vendor: Atlassian
+slug: atlassian-crowd
+credentials:
+  - username: crowdÂ­-openid-Â­server
+    password: password
+    versions:
+      - 2.6.2
+    source: http://www.commandfive.com/papers/C5_TA_2013_3925_AtlassianCrowd.pdf
+  - username: Crowd
+    password: password
+    versions:
+      - 2.6.2
+    source: http://www.commandfive.com/papers/C5_TA_2013_3925_AtlassianCrowd.pdf
+  - username: Demo
+    password: password
+    versions:
+      - 2.6.2
+    source: http://www.commandfive.com/papers/C5_TA_2013_3925_AtlassianCrowd.pdf
+  - username: Username
+    password: password
+    versions:
+      - 2.6.2
+    source: http://www.commandfive.com/papers/C5_TA_2013_3925_AtlassianCrowd.pdf
+    verified: true
+sources:
+  - https://cirt.net/passwords/?vendor=Atlassian
